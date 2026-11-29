@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-11-29T17:14:16Z",
-  "version": 3235,
+  "generated_utc": "2026-11-29T23:24:15Z",
+  "version": 3236,
   "breaking_alert": "Task & Purpose: Tracking America’s latest conflict: The Iran war timeline",
   "naval_deployments": [
     {
@@ -890,7 +890,7 @@
     "conflict_articles": 5,
     "exercise_articles": 1,
     "total_articles": 50,
-    "computed_at": "2026-11-29T17:14:11.028030+00:00",
+    "computed_at": "2026-11-29T23:24:07.407526+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
       "[Task & Purpose] Tracking America’s latest conflict: The Iran war timeline",
@@ -908,7 +908,7 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-11-29T17:14:11.028073+00:00",
+    "last_successful_update": "2026-11-29T23:24:07.407559+00:00",
     "article_count": 50,
     "categorized_count": 14,
     "freshest_source": "Task & Purpose",
