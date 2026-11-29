@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-11-29T08:01:12Z",
-  "version": 3234,
+  "generated_utc": "2026-11-29T17:14:16Z",
+  "version": 3235,
   "breaking_alert": "Task & Purpose: Tracking America’s latest conflict: The Iran war timeline",
   "naval_deployments": [
     {
@@ -603,6 +603,24 @@
       ]
     },
     {
+      "title": "Russian Navy Commissions First Tsirkon-Capable Yasen-M Submarine Perm",
+      "link": "https://www.navalnews.com/naval-news/2026/11/russian-navy-commissions-yasen-m-submarine-perm/",
+      "published": "Sun, 29 Nov 2026 08:39:03 +0000",
+      "source": "Naval News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "Russian Mediterranean Convoy Turns Back, Cryptographic Gear Abandoned",
+      "link": "https://www.navalnews.com/naval-news/2026/11/russian-mediterranean-convoy-turns-back/",
+      "published": "Sun, 29 Nov 2026 12:39:36 +0000",
+      "source": "Naval News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
       "title": "Euronaval 2026: Euroatlas and EvoLogics Move Greyshark AUV into Series Production",
       "link": "https://www.navalnews.com/event-news/euronaval-2026/2026/11/euronaval-2026-euroatlas-evologics-greyshark-uuv-series-production/",
       "published": "Thu, 26 Nov 2026 08:53:59 +0000",
@@ -653,15 +671,6 @@
       "link": "https://www.militarytimes.com/news/your-military/2026/11/25/all-carrier-strike-group-5-sailors-returning-from-deployment-to-be-provided-ashore-accommodations/",
       "published": "Wed, 25 Nov 2026 17:11:29 +0000",
       "source": "Military Times",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "Australia Receives First Virginia-Class Submarine Simulator at HMAS Stirling",
-      "link": "https://www.navalnews.com/naval-news/2026/11/australia-first-virginia-class-submarine-simulator-hmas-stirling/",
-      "published": "Wed, 25 Nov 2026 20:45:58 +0000",
-      "source": "Naval News",
       "categories": [
         "deployment"
       ]
@@ -819,15 +828,6 @@
   },
   "_conflict_news_refs": [
     {
-      "title": "Indonesian Navy Takes Delivery of 58-Knot Missile-Capable USV",
-      "link": "https://www.navalnews.com/naval-news/2026/11/indonesian-navy-ksr-x33-missile-usv/",
-      "published": "Thu, 26 Nov 2026 00:29:00 +0000",
-      "source": "Naval News",
-      "categories": [
-        "conflict"
-      ]
-    },
-    {
       "title": "Taiwan Navy Receives Last Tuo Chiang-class Missile Corvettes",
       "link": "https://news.usni.org/2026/11/26/taiwan-navy-receives-last-tuo-chiang-class-missile-corvettes",
       "published": "Thu, 26 Nov 2026 18:19:28 +0000",
@@ -862,6 +862,15 @@
       "categories": [
         "conflict"
       ]
+    },
+    {
+      "title": "Estimates of Russians killed in Ukraine surpass all combined US war deaths since WWI",
+      "link": "https://www.militarytimes.com/flashpoints/ukraine/2026/11/25/estimates-of-russians-killed-in-ukraine-surpass-all-combined-us-war-deaths-since-wwi/",
+      "published": "Wed, 25 Nov 2026 18:27:12 +0000",
+      "source": "Military Times",
+      "categories": [
+        "conflict"
+      ]
     }
   ],
   "_exercise_news_refs": [
@@ -877,18 +886,18 @@
     }
   ],
   "_threat_indicators": {
-    "deployment_articles": 8,
-    "conflict_articles": 6,
+    "deployment_articles": 9,
+    "conflict_articles": 5,
     "exercise_articles": 1,
     "total_articles": 50,
-    "computed_at": "2026-11-29T08:01:10.754827+00:00",
+    "computed_at": "2026-11-29T17:14:11.028030+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
       "[Task & Purpose] Tracking America’s latest conflict: The Iran war timeline",
-      "[Naval News] Indonesian Navy Takes Delivery of 58-Knot Missile-Capable USV",
+      "[Naval News] Russian Navy Commissions First Tsirkon-Capable Yasen-M Submarine Perm",
+      "[Naval News] Russian Mediterranean Convoy Turns Back, Cryptographic Gear Abandoned",
       "[Naval News] Euronaval 2026: Euroatlas and EvoLogics Move Greyshark AUV into Series Production",
-      "[Naval News] UK MOD Awards Babcock Record £8.7B ‘Gateway’ Submarine Support Deal",
-      "[USNI News] Taiwan Navy Receives Last Tuo Chiang-class Missile Corvettes"
+      "[Naval News] UK MOD Awards Babcock Record £8.7B ‘Gateway’ Submarine Support Deal"
     ]
   },
   "ground_intel": {
@@ -899,7 +908,7 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-11-29T08:01:10.754867+00:00",
+    "last_successful_update": "2026-11-29T17:14:11.028073+00:00",
     "article_count": 50,
     "categorized_count": 14,
     "freshest_source": "Task & Purpose",
