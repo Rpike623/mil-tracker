@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-11-30T04:41:27Z",
-  "version": 3237,
+  "generated_utc": "2026-11-30T16:18:56Z",
+  "version": 3238,
   "breaking_alert": "Task & Purpose: Tracking America’s latest conflict: The Iran war timeline",
   "naval_deployments": [
     {
@@ -596,7 +596,7 @@
     {
       "title": "Tracking America’s latest conflict: The Iran war timeline",
       "link": "https://taskandpurpose.com/news/iran-war-timeline/",
-      "published": "Mon, 23 Nov 2026 12:53:41 -0500",
+      "published": "Mon, 30 Nov 2026 09:15:40 -0500",
       "source": "Task & Purpose",
       "categories": [
         "deployment"
@@ -621,15 +621,6 @@
       ]
     },
     {
-      "title": "Euronaval 2026: Euroatlas and EvoLogics Move Greyshark AUV into Series Production",
-      "link": "https://www.navalnews.com/event-news/euronaval-2026/2026/11/euronaval-2026-euroatlas-evologics-greyshark-uuv-series-production/",
-      "published": "Thu, 26 Nov 2026 08:53:59 +0000",
-      "source": "Naval News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
       "title": "UK MOD Awards Babcock Record £8.7B ‘Gateway’ Submarine Support Deal",
       "link": "https://www.navalnews.com/naval-news/2026/11/uk-mod-awards-babcock-record-8-7b-gateway-submarine-support-deal/",
       "published": "Thu, 26 Nov 2026 14:09:34 +0000",
@@ -648,29 +639,10 @@
       ]
     },
     {
-      "title": "Buried in Italy’s budget, officials see Rome meeting NATO spending target",
-      "link": "https://www.defensenews.com/global/europe/2026/11/25/buried-in-italys-budget-officials-see-rome-meeting-nato-spending-target/",
-      "published": "Wed, 25 Nov 2026 10:22:51 +0000",
-      "source": "Defense News",
-      "categories": [
-        "deployment",
-        "exercise"
-      ]
-    },
-    {
       "title": "Marine Corps Trials Portable 5G Network for Deployments",
       "link": "https://news.usni.org/2026/11/25/marine-corps-trials-portable-5g-network-for-deployments",
       "published": "Wed, 25 Nov 2026 17:03:15 +0000",
       "source": "USNI News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "All USS George Washington CSG sailors returning from deployment to be provided ashore accommodations",
-      "link": "https://www.militarytimes.com/news/your-military/2026/11/25/all-carrier-strike-group-5-sailors-returning-from-deployment-to-be-provided-ashore-accommodations/",
-      "published": "Wed, 25 Nov 2026 17:11:29 +0000",
-      "source": "Military Times",
       "categories": [
         "deployment"
       ]
@@ -873,31 +845,20 @@
       ]
     }
   ],
-  "_exercise_news_refs": [
-    {
-      "title": "Buried in Italy’s budget, officials see Rome meeting NATO spending target",
-      "link": "https://www.defensenews.com/global/europe/2026/11/25/buried-in-italys-budget-officials-see-rome-meeting-nato-spending-target/",
-      "published": "Wed, 25 Nov 2026 10:22:51 +0000",
-      "source": "Defense News",
-      "categories": [
-        "deployment",
-        "exercise"
-      ]
-    }
-  ],
+  "_exercise_news_refs": [],
   "_threat_indicators": {
-    "deployment_articles": 9,
+    "deployment_articles": 6,
     "conflict_articles": 5,
-    "exercise_articles": 1,
+    "exercise_articles": 0,
     "total_articles": 50,
-    "computed_at": "2026-11-30T04:41:24.345007+00:00",
+    "computed_at": "2026-11-30T16:18:48.453126+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
       "[Task & Purpose] Tracking America’s latest conflict: The Iran war timeline",
       "[Naval News] Russian Navy Commissions First Tsirkon-Capable Yasen-M Submarine Perm",
       "[Naval News] Russian Mediterranean Convoy Turns Back, Cryptographic Gear Abandoned",
-      "[Naval News] Euronaval 2026: Euroatlas and EvoLogics Move Greyshark AUV into Series Production",
-      "[Naval News] UK MOD Awards Babcock Record £8.7B ‘Gateway’ Submarine Support Deal"
+      "[Naval News] UK MOD Awards Babcock Record £8.7B ‘Gateway’ Submarine Support Deal",
+      "[USNI News] Taiwan Navy Receives Last Tuo Chiang-class Missile Corvettes"
     ]
   },
   "ground_intel": {
@@ -908,12 +869,12 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-11-30T04:41:24.345041+00:00",
+    "last_successful_update": "2026-11-30T16:18:48.453155+00:00",
     "article_count": 50,
-    "categorized_count": 14,
+    "categorized_count": 11,
     "freshest_source": "Task & Purpose",
     "freshest_title": "Tracking America’s latest conflict: The Iran war timeline",
-    "freshest_published": "Mon, 23 Nov 2026 12:53:41 -0500"
+    "freshest_published": "Mon, 30 Nov 2026 09:15:40 -0500"
   },
   "_firms_hotspots": []
 }
