@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-02T05:04:03Z",
-  "version": 3240,
+  "generated_utc": "2026-12-03T05:43:29Z",
+  "version": 3241,
   "breaking_alert": "Task & Purpose: Tracking America’s latest conflict: The Iran war timeline",
   "naval_deployments": [
     {
@@ -612,16 +612,6 @@
       ]
     },
     {
-      "title": "George Washington Carrier Strike Group Now in the South China Sea",
-      "link": "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea",
-      "published": "Mon, 30 Nov 2026 16:48:12 +0000",
-      "source": "USNI News",
-      "categories": [
-        "deployment",
-        "conflict"
-      ]
-    },
-    {
       "title": "USNI News Fleet and Marine Tracker: Nov. 30, 2026",
       "link": "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026",
       "published": "Mon, 30 Nov 2026 17:22:45 +0000",
@@ -635,24 +625,6 @@
       "link": "https://news.usni.org/2026/11/30/marines-sailors-prepare-to-deploy-as-the-kearsarge-arg-meu",
       "published": "Mon, 30 Nov 2026 19:00:12 +0000",
       "source": "USNI News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "Russian Mediterranean Convoy Turns Back, Cryptographic Gear Abandoned",
-      "link": "https://www.navalnews.com/naval-news/2026/11/russian-mediterranean-convoy-turns-back/",
-      "published": "Sun, 29 Nov 2026 12:39:36 +0000",
-      "source": "Naval News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "AUKUS: Australian Maintainers Complete First Virginia-class Submarine Maintenance",
-      "link": "https://www.navalnews.com/naval-news/2026/12/aukus-first-australian-virginia-class-submarine-maintenance/",
-      "published": "Tue, 01 Dec 2026 07:53:02 +0000",
-      "source": "Naval News",
       "categories": [
         "deployment"
       ]
@@ -683,6 +655,35 @@
       "source": "USNI News",
       "categories": [
         "deployment"
+      ]
+    },
+    {
+      "title": "USS Colorado completes maintenance at HMAS Stirling, paving way for SRF-West",
+      "link": "https://www.militarytimes.com/news/your-military/2026/12/01/uss-colorado-completes-maintenance-at-hmas-stirling-paving-way-for-srf-west/",
+      "published": "Tue, 01 Dec 2026 23:43:12 +0000",
+      "source": "Military Times",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "Operation ATALANTA Boards First Russian Shadow Fleet Tanker",
+      "link": "https://www.navalnews.com/naval-news/2026/12/operation-atalanta-boards-first-russian-shadow-fleet-tanker/",
+      "published": "Wed, 02 Dec 2026 10:30:40 +0000",
+      "source": "Naval News",
+      "categories": [
+        "deployment",
+        "exercise"
+      ]
+    },
+    {
+      "title": "How drones and hypersonic missiles are shaping naval radar design",
+      "link": "https://www.defensenews.com/global/europe/2026/12/02/how-drones-and-hypersonic-missiles-are-shaping-naval-radar-design/",
+      "published": "Wed, 02 Dec 2026 11:10:14 +0000",
+      "source": "Defense News",
+      "categories": [
+        "deployment",
+        "conflict"
       ]
     }
   ],
@@ -838,29 +839,10 @@
   },
   "_conflict_news_refs": [
     {
-      "title": "George Washington Carrier Strike Group Now in the South China Sea",
-      "link": "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea",
-      "published": "Mon, 30 Nov 2026 16:48:12 +0000",
-      "source": "USNI News",
-      "categories": [
-        "deployment",
-        "conflict"
-      ]
-    },
-    {
       "title": "ArianeGroup Unveils B-Strike 1000 Anti-Ship Ballistic Missile",
       "link": "https://www.navalnews.com/naval-news/2026/12/arianegroup-unveils-b-strike-1000-anti-ship-ballistic-missile/",
       "published": "Tue, 01 Dec 2026 13:24:39 +0000",
       "source": "Naval News",
-      "categories": [
-        "conflict"
-      ]
-    },
-    {
-      "title": "Boeing’s Ghost Bat combat drone executes its first air-to-ground strike",
-      "link": "https://www.defensenews.com/video/2026/12/01/boeings-ghost-bat-combat-drone-executes-its-first-air-to-ground-strike/",
-      "published": "Tue, 01 Dec 2026 15:34:25 +0000",
-      "source": "Defense News",
       "categories": [
         "conflict"
       ]
@@ -875,25 +857,35 @@
       ]
     },
     {
-      "title": "Boeing’s MQ-28 Ghost Bat drops its first bomb in strike test",
-      "link": "https://www.militarytimes.com/news/your-military/2026/12/01/boeings-mq-28-ghost-bat-drops-its-first-bomb-in-strike-test/",
-      "published": "Tue, 01 Dec 2026 17:45:06 +0000",
-      "source": "Military Times",
+      "title": "Attack Boat USS Colorado Wraps Repair Period in Australia",
+      "link": "https://news.usni.org/2026/12/01/attack-boat-uss-colorado-wraps-repair-period-in-australia",
+      "published": "Tue, 01 Dec 2026 18:02:44 +0000",
+      "source": "USNI News",
+      "categories": [
+        "deployment",
+        "conflict"
+      ]
+    },
+    {
+      "title": "First U.S. Strike in Over a Month on Alleged Drug Boat Kills 6",
+      "link": "https://news.usni.org/2026/12/01/first-u-s-strike-in-over-a-month-on-alleged-drug-boat-kills-6",
+      "published": "Tue, 01 Dec 2026 19:41:08 +0000",
+      "source": "USNI News",
+      "categories": [
+        "conflict"
+      ]
+    },
+    {
+      "title": "U.S. Stealthy Anti-Ship Missile Program Delivers 500th LRASM",
+      "link": "https://www.navalnews.com/naval-news/2026/12/u-s-stealthy-anti-ship-missile-program-delivers-500th-lrasm/",
+      "published": "Tue, 01 Dec 2026 20:53:47 +0000",
+      "source": "Naval News",
       "categories": [
         "conflict"
       ]
     }
   ],
   "_exercise_news_refs": [
-    {
-      "title": "NATO’s new Arctic force drills with Finnish troops for first time",
-      "link": "https://www.defensenews.com/global/europe/2026/12/01/natos-new-arctic-force-drills-with-finnish-troops-for-first-time/",
-      "published": "Tue, 01 Dec 2026 16:20:48 +0000",
-      "source": "Defense News",
-      "categories": [
-        "exercise"
-      ]
-    },
     {
       "title": "New NATO Arctic force launches inaugural drills with Finnish troops",
       "link": "https://www.defensenews.com/video/2026/12/01/new-nato-arctic-force-launches-inaugural-drills-with-finnish-troops/",
@@ -911,21 +903,31 @@
       "categories": [
         "exercise"
       ]
+    },
+    {
+      "title": "Operation ATALANTA Boards First Russian Shadow Fleet Tanker",
+      "link": "https://www.navalnews.com/naval-news/2026/12/operation-atalanta-boards-first-russian-shadow-fleet-tanker/",
+      "published": "Wed, 02 Dec 2026 10:30:40 +0000",
+      "source": "Naval News",
+      "categories": [
+        "deployment",
+        "exercise"
+      ]
     }
   ],
   "_threat_indicators": {
-    "deployment_articles": 11,
-    "conflict_articles": 8,
+    "deployment_articles": 12,
+    "conflict_articles": 6,
     "exercise_articles": 3,
     "total_articles": 50,
-    "computed_at": "2026-12-02T05:04:01.578567+00:00",
-    "manual_override": "DEFCON_2",
+    "computed_at": "2026-12-03T05:43:27.131864+00:00",
+    "manual_override": "DEFCON_3",
     "breaking_events": [
       "[Task & Purpose] Tracking America’s latest conflict: The Iran war timeline",
       "[Task & Purpose] Trump-class battleship could cost almost as much as an aircraft carrier",
-      "[USNI News] George Washington Carrier Strike Group Now in the South China Sea",
       "[USNI News] USNI News Fleet and Marine Tracker: Nov. 30, 2026",
-      "[USNI News] Marines, Sailors Prepare to Deploy as the Kearsarge ARG/MEU"
+      "[USNI News] Marines, Sailors Prepare to Deploy as the Kearsarge ARG/MEU",
+      "[Naval News] ArianeGroup Unveils B-Strike 1000 Anti-Ship Ballistic Missile"
     ]
   },
   "ground_intel": {
@@ -936,9 +938,9 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-02T05:04:01.578606+00:00",
+    "last_successful_update": "2026-12-03T05:43:27.131907+00:00",
     "article_count": 50,
-    "categorized_count": 20,
+    "categorized_count": 18,
     "freshest_source": "Task & Purpose",
     "freshest_title": "Tracking America’s latest conflict: The Iran war timeline",
     "freshest_published": "Mon, 30 Nov 2026 09:15:40 -0500"
