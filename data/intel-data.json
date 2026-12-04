@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-03T05:43:29Z",
-  "version": 3241,
-  "breaking_alert": "Task & Purpose: Tracking America’s latest conflict: The Iran war timeline",
+  "generated_utc": "2026-12-04T06:26:25Z",
+  "version": 3242,
+  "breaking_alert": "Task & Purpose: Trump-class battleship could cost almost as much as an aircraft carrier",
   "naval_deployments": [
     {
       "name": "CSG-3 — USS Abraham Lincoln (CVN-72)",
@@ -594,15 +594,6 @@
   ],
   "_naval_news_refs": [
     {
-      "title": "Tracking America’s latest conflict: The Iran war timeline",
-      "link": "https://taskandpurpose.com/news/iran-war-timeline/",
-      "published": "Mon, 30 Nov 2026 09:15:40 -0500",
-      "source": "Task & Purpose",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
       "title": "Trump-class battleship could cost almost as much as an aircraft carrier",
       "link": "https://taskandpurpose.com/news/trump-class-battleships-cost-report-navy/",
       "published": "Mon, 30 Nov 2026 15:13:53 -0500",
@@ -612,28 +603,55 @@
       ]
     },
     {
-      "title": "USNI News Fleet and Marine Tracker: Nov. 30, 2026",
-      "link": "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026",
-      "published": "Mon, 30 Nov 2026 17:22:45 +0000",
+      "title": "CNO Caudle’s ‘Navy Deterrence Concept’ C-Note to the Fleet",
+      "link": "https://news.usni.org/2026/12/03/cno-caudles-navy-deterrence-concept-c-note-to-the-fleet",
+      "published": "Thu, 03 Dec 2026 14:14:33 +0000",
       "source": "USNI News",
       "categories": [
         "deployment"
       ]
     },
     {
-      "title": "Marines, Sailors Prepare to Deploy as the Kearsarge ARG/MEU",
-      "link": "https://news.usni.org/2026/11/30/marines-sailors-prepare-to-deploy-as-the-kearsarge-arg-meu",
-      "published": "Mon, 30 Nov 2026 19:00:12 +0000",
-      "source": "USNI News",
+      "title": "How deepening ties between Russian-Chinese submarines could impact the US military",
+      "link": "https://www.defensenews.com/global/asia-pacific/2026/12/03/how-deepening-ties-between-russian-chinese-submarines-could-impact-the-us-military/",
+      "published": "Thu, 03 Dec 2026 17:16:00 +0000",
+      "source": "Defense News",
       "categories": [
         "deployment"
       ]
     },
     {
-      "title": "Report to Congress on Venezuela’s Post-Maduro Political Transition and U.S. Policy",
-      "link": "https://news.usni.org/2026/12/01/report-to-congress-on-venezuelas-post-maduro-political-transition-and-u-s-policy",
-      "published": "Tue, 01 Dec 2026 14:54:19 +0000",
-      "source": "USNI News",
+      "title": "Naval Group and ASMAR sign MoU to collaborate on naval autonomous systems",
+      "link": "https://www.navalnews.com/naval-news/2026/12/naval-group-and-asmar-sign-mou-to-collaborate-on-naval-autonomous-systems/",
+      "published": "Thu, 03 Dec 2026 18:38:42 +0000",
+      "source": "Naval News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "US general outlines Gaza peacekeeping deployment of 500 troops",
+      "link": "https://www.defensenews.com/global/mideast-africa/2026/12/03/us-general-outlines-gaza-peacekeeping-deployment-of-500-troops/",
+      "published": "Thu, 03 Dec 2026 20:28:11 +0000",
+      "source": "Defense News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "US general outlines Gaza peacekeeping deployment of 500 troops",
+      "link": "https://www.militarytimes.com/news/2026/12/03/us-general-outlines-gaza-peacekeeping-deployment-of-500-troops/",
+      "published": "Thu, 03 Dec 2026 20:28:11 +0000",
+      "source": "Military Times",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "Indonesia Conducts First Open-Water Torpedo Test from KSOT Submarine",
+      "link": "https://www.navalnews.com/naval-news/2026/12/indonesia-first-open-water-torpedo-test-ksot-submarine/",
+      "published": "Thu, 03 Dec 2026 21:39:13 +0000",
+      "source": "Naval News",
       "categories": [
         "deployment"
       ]
@@ -658,32 +676,12 @@
       ]
     },
     {
-      "title": "USS Colorado completes maintenance at HMAS Stirling, paving way for SRF-West",
-      "link": "https://www.militarytimes.com/news/your-military/2026/12/01/uss-colorado-completes-maintenance-at-hmas-stirling-paving-way-for-srf-west/",
-      "published": "Tue, 01 Dec 2026 23:43:12 +0000",
-      "source": "Military Times",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "Operation ATALANTA Boards First Russian Shadow Fleet Tanker",
-      "link": "https://www.navalnews.com/naval-news/2026/12/operation-atalanta-boards-first-russian-shadow-fleet-tanker/",
-      "published": "Wed, 02 Dec 2026 10:30:40 +0000",
+      "title": "Hanwha Ocean Unveils OCEAN 2000 LAFKEN Submarine and FRIGATE 4000 at ExpoNaval 2026",
+      "link": "https://www.navalnews.com/naval-news/2026/12/hanwha-ocean-unveils-ocean-2000-frigate-4000-exponaval-2026/",
+      "published": "Wed, 02 Dec 2026 14:45:47 +0000",
       "source": "Naval News",
       "categories": [
-        "deployment",
-        "exercise"
-      ]
-    },
-    {
-      "title": "How drones and hypersonic missiles are shaping naval radar design",
-      "link": "https://www.defensenews.com/global/europe/2026/12/02/how-drones-and-hypersonic-missiles-are-shaping-naval-radar-design/",
-      "published": "Wed, 02 Dec 2026 11:10:14 +0000",
-      "source": "Defense News",
-      "categories": [
-        "deployment",
-        "conflict"
+        "deployment"
       ]
     }
   ],
@@ -839,19 +837,19 @@
   },
   "_conflict_news_refs": [
     {
-      "title": "ArianeGroup Unveils B-Strike 1000 Anti-Ship Ballistic Missile",
-      "link": "https://www.navalnews.com/naval-news/2026/12/arianegroup-unveils-b-strike-1000-anti-ship-ballistic-missile/",
-      "published": "Tue, 01 Dec 2026 13:24:39 +0000",
-      "source": "Naval News",
+      "title": "2 soldiers killed in noncombat vehicle accident in Jordan",
+      "link": "https://taskandpurpose.com/news/us-army-deaths-jordan/",
+      "published": "Thu, 03 Dec 2026 17:40:54 -0500",
+      "source": "Task & Purpose",
       "categories": [
         "conflict"
       ]
     },
     {
-      "title": "Boeing’s MQ-28 Ghost Bat drops its first bomb in strike test",
-      "link": "https://www.defensenews.com/unmanned/2026/12/01/boeings-mq-28-ghost-bat-drops-its-first-bomb-in-strike-test/",
-      "published": "Tue, 01 Dec 2026 17:45:06 +0000",
-      "source": "Defense News",
+      "title": "Brazil Conducts First MANSUP-ER Anti-Ship Missile Launch",
+      "link": "https://www.navalnews.com/naval-news/2026/12/brazil-conducts-first-mansup-er-anti-ship-missile-launch/",
+      "published": "Thu, 03 Dec 2026 20:43:58 +0000",
+      "source": "Naval News",
       "categories": [
         "conflict"
       ]
@@ -874,60 +872,50 @@
       "categories": [
         "conflict"
       ]
-    },
-    {
-      "title": "U.S. Stealthy Anti-Ship Missile Program Delivers 500th LRASM",
-      "link": "https://www.navalnews.com/naval-news/2026/12/u-s-stealthy-anti-ship-missile-program-delivers-500th-lrasm/",
-      "published": "Tue, 01 Dec 2026 20:53:47 +0000",
-      "source": "Naval News",
-      "categories": [
-        "conflict"
-      ]
     }
   ],
   "_exercise_news_refs": [
     {
-      "title": "New NATO Arctic force launches inaugural drills with Finnish troops",
-      "link": "https://www.defensenews.com/video/2026/12/01/new-nato-arctic-force-launches-inaugural-drills-with-finnish-troops/",
-      "published": "Tue, 01 Dec 2026 22:02:13 +0000",
+      "title": "NATO commanders see multi-domain operations as antidote to Russian way of war",
+      "link": "https://www.defensenews.com/global/europe/2026/12/03/nato-commanders-see-multi-domain-operations-as-antidote-to-russian-way-of-war/",
+      "published": "Thu, 03 Dec 2026 16:10:12 +0000",
       "source": "Defense News",
       "categories": [
         "exercise"
       ]
     },
     {
-      "title": "New NATO Arctic force launches inaugural drills with Finnish troops",
-      "link": "https://www.militarytimes.com/video/2026/12/01/new-nato-arctic-force-launches-inaugural-drills-with-finnish-troops/",
-      "published": "Tue, 01 Dec 2026 22:02:13 +0000",
-      "source": "Military Times",
+      "title": "Polar Star Heads to Antarctica for Annual Operation Deep Freeze",
+      "link": "https://news.usni.org/2026/12/03/polar-star-heads-to-antarctica-for-annual-operation-deep-freeze",
+      "published": "Thu, 03 Dec 2026 17:07:12 +0000",
+      "source": "USNI News",
       "categories": [
         "exercise"
       ]
     },
     {
-      "title": "Operation ATALANTA Boards First Russian Shadow Fleet Tanker",
-      "link": "https://www.navalnews.com/naval-news/2026/12/operation-atalanta-boards-first-russian-shadow-fleet-tanker/",
-      "published": "Wed, 02 Dec 2026 10:30:40 +0000",
-      "source": "Naval News",
+      "title": "Pentagon turns cybersecurity focus to weapons systems, operational technology",
+      "link": "https://www.defensenews.com/digital-show-dailies/landeuro/2026/12/03/pentagon-turns-cybersecurity-focus-to-weapons-systems-operational-technology/",
+      "published": "Thu, 03 Dec 2026 17:26:22 +0000",
+      "source": "Defense News",
       "categories": [
-        "deployment",
         "exercise"
       ]
     }
   ],
   "_threat_indicators": {
-    "deployment_articles": 12,
-    "conflict_articles": 6,
+    "deployment_articles": 11,
+    "conflict_articles": 4,
     "exercise_articles": 3,
     "total_articles": 50,
-    "computed_at": "2026-12-03T05:43:27.131864+00:00",
+    "computed_at": "2026-12-04T06:26:23.488802+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
-      "[Task & Purpose] Tracking America’s latest conflict: The Iran war timeline",
       "[Task & Purpose] Trump-class battleship could cost almost as much as an aircraft carrier",
-      "[USNI News] USNI News Fleet and Marine Tracker: Nov. 30, 2026",
-      "[USNI News] Marines, Sailors Prepare to Deploy as the Kearsarge ARG/MEU",
-      "[Naval News] ArianeGroup Unveils B-Strike 1000 Anti-Ship Ballistic Missile"
+      "[USNI News] CNO Caudle’s ‘Navy Deterrence Concept’ C-Note to the Fleet",
+      "[Defense News] NATO commanders see multi-domain operations as antidote to Russian way of war",
+      "[USNI News] Polar Star Heads to Antarctica for Annual Operation Deep Freeze",
+      "[Defense News] How deepening ties between Russian-Chinese submarines could impact the US military"
     ]
   },
   "ground_intel": {
@@ -938,12 +926,12 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-03T05:43:27.131907+00:00",
+    "last_successful_update": "2026-12-04T06:26:23.488841+00:00",
     "article_count": 50,
-    "categorized_count": 18,
+    "categorized_count": 17,
     "freshest_source": "Task & Purpose",
-    "freshest_title": "Tracking America’s latest conflict: The Iran war timeline",
-    "freshest_published": "Mon, 30 Nov 2026 09:15:40 -0500"
+    "freshest_title": "Trump-class battleship could cost almost as much as an aircraft carrier",
+    "freshest_published": "Mon, 30 Nov 2026 15:13:53 -0500"
   },
   "_firms_hotspots": []
 }
