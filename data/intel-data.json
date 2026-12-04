@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-04T15:26:28Z",
-  "version": 3243,
+  "generated_utc": "2026-12-04T22:48:56Z",
+  "version": 3244,
   "breaking_alert": "Naval News: French Navy Stands Up SLAM-F Naval Drone Flotilla in Brest",
   "naval_deployments": [
     {
@@ -639,10 +639,10 @@
       ]
     },
     {
-      "title": "Trump-class battleship could cost almost as much as an aircraft carrier",
-      "link": "https://taskandpurpose.com/news/trump-class-battleships-cost-report-navy/",
-      "published": "Mon, 30 Nov 2026 15:13:53 -0500",
-      "source": "Task & Purpose",
+      "title": "Nearly A Third Of Ships Sailing Through ‘Tehran Tollbooth’ Aren’t Linked to Iran",
+      "link": "https://news.usni.org/2026/12/04/nearly-a-third-of-ships-sailing-through-tehran-tollbooth-arent-linked-to-iran",
+      "published": "Fri, 04 Dec 2026 21:53:41 +0000",
+      "source": "USNI News",
       "categories": [
         "deployment"
       ]
@@ -666,19 +666,19 @@
       ]
     },
     {
-      "title": "US general outlines Gaza peacekeeping deployment of 500 troops",
-      "link": "https://www.defensenews.com/global/mideast-africa/2026/12/03/us-general-outlines-gaza-peacekeeping-deployment-of-500-troops/",
-      "published": "Thu, 03 Dec 2026 20:28:11 +0000",
-      "source": "Defense News",
+      "title": "Indonesia Conducts First Open-Water Torpedo Test from KSOT Submarine",
+      "link": "https://www.navalnews.com/naval-news/2026/12/indonesia-first-open-water-torpedo-test-ksot-submarine/",
+      "published": "Thu, 03 Dec 2026 21:39:13 +0000",
+      "source": "Naval News",
       "categories": [
         "deployment"
       ]
     },
     {
-      "title": "Indonesia Conducts First Open-Water Torpedo Test from KSOT Submarine",
-      "link": "https://www.navalnews.com/naval-news/2026/12/indonesia-first-open-water-torpedo-test-ksot-submarine/",
-      "published": "Thu, 03 Dec 2026 21:39:13 +0000",
-      "source": "Naval News",
+      "title": "EU Forces Stop Russian Shadow Tanker in the Arabian Sea",
+      "link": "https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea",
+      "published": "Wed, 02 Dec 2026 17:48:17 +0000",
+      "source": "USNI News",
       "categories": [
         "deployment"
       ]
@@ -852,25 +852,6 @@
       "categories": [
         "conflict"
       ]
-    },
-    {
-      "title": "Attack Boat USS Colorado Wraps Repair Period in Australia",
-      "link": "https://news.usni.org/2026/12/01/attack-boat-uss-colorado-wraps-repair-period-in-australia",
-      "published": "Tue, 01 Dec 2026 18:02:44 +0000",
-      "source": "USNI News",
-      "categories": [
-        "deployment",
-        "conflict"
-      ]
-    },
-    {
-      "title": "First U.S. Strike in Over a Month on Alleged Drug Boat Kills 6",
-      "link": "https://news.usni.org/2026/12/01/first-u-s-strike-in-over-a-month-on-alleged-drug-boat-kills-6",
-      "published": "Tue, 01 Dec 2026 19:41:08 +0000",
-      "source": "USNI News",
-      "categories": [
-        "conflict"
-      ]
     }
   ],
   "_exercise_news_refs": [
@@ -891,23 +872,14 @@
       "categories": [
         "exercise"
       ]
-    },
-    {
-      "title": "Pentagon turns cybersecurity focus to weapons systems, operational technology",
-      "link": "https://www.defensenews.com/digital-show-dailies/landeuro/2026/12/03/pentagon-turns-cybersecurity-focus-to-weapons-systems-operational-technology/",
-      "published": "Thu, 03 Dec 2026 17:26:22 +0000",
-      "source": "Defense News",
-      "categories": [
-        "exercise"
-      ]
     }
   ],
   "_threat_indicators": {
-    "deployment_articles": 13,
-    "conflict_articles": 4,
-    "exercise_articles": 3,
+    "deployment_articles": 10,
+    "conflict_articles": 2,
+    "exercise_articles": 2,
     "total_articles": 50,
-    "computed_at": "2026-12-04T15:26:26.500003+00:00",
+    "computed_at": "2026-12-04T22:48:54.350918+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
       "[Naval News] French Navy Stands Up SLAM-F Naval Drone Flotilla in Brest",
@@ -925,9 +897,9 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-04T15:26:26.500067+00:00",
+    "last_successful_update": "2026-12-04T22:48:54.350953+00:00",
     "article_count": 50,
-    "categorized_count": 19,
+    "categorized_count": 14,
     "freshest_source": "Naval News",
     "freshest_title": "French Navy Stands Up SLAM-F Naval Drone Flotilla in Brest",
     "freshest_published": "Fri, 04 Dec 2026 09:28:54 +0000"
