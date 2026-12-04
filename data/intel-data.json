@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-04T06:26:25Z",
-  "version": 3242,
-  "breaking_alert": "Task & Purpose: Trump-class battleship could cost almost as much as an aircraft carrier",
+  "generated_utc": "2026-12-04T15:26:28Z",
+  "version": 3243,
+  "breaking_alert": "Naval News: French Navy Stands Up SLAM-F Naval Drone Flotilla in Brest",
   "naval_deployments": [
     {
       "name": "CSG-3 — USS Abraham Lincoln (CVN-72)",
@@ -594,6 +594,51 @@
   ],
   "_naval_news_refs": [
     {
+      "title": "French Navy Stands Up SLAM-F Naval Drone Flotilla in Brest",
+      "link": "https://www.navalnews.com/naval-news/2026/12/french-navy-slam-f-naval-drone-flotilla-thales-brest/",
+      "published": "Fri, 04 Dec 2026 09:28:54 +0000",
+      "source": "Naval News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "Fincantieri signs contract with Albanian Ministry of Defence for one new naval vessel",
+      "link": "https://www.navalnews.com/naval-news/2026/12/fincantieri-signs-contract-with-albanian-ministry-of-defence-for-one-new-naval-vessel/",
+      "published": "Fri, 04 Dec 2026 10:29:16 +0000",
+      "source": "Naval News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "Fifth Poseidon submarine hunter lands in Germany, completing Berlin’s first batch",
+      "link": "https://www.defensenews.com/global/europe/2026/12/04/fifth-poseidon-submarine-hunter-lands-in-germany-completing-berlins-first-batch/",
+      "published": "Fri, 04 Dec 2026 12:42:58 +0000",
+      "source": "Defense News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "UK and Norway Advance 13-Ship Type 26 ASW Fleet and AW101 Plans",
+      "link": "https://www.navalnews.com/naval-news/2026/12/uk-norway-type-26-asw-fleet-aw101-plans/",
+      "published": "Fri, 04 Dec 2026 12:55:37 +0000",
+      "source": "Naval News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "France, UK, and 17 Partner Nations Pledge Stepped-Up Naval Boardings Against Russia’s Shadow Fleet",
+      "link": "https://www.navalnews.com/naval-news/2026/12/france-uk-allies-naval-boardings-russian-shadow-fleet/",
+      "published": "Fri, 04 Dec 2026 14:49:52 +0000",
+      "source": "Naval News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
       "title": "Trump-class battleship could cost almost as much as an aircraft carrier",
       "link": "https://taskandpurpose.com/news/trump-class-battleships-cost-report-navy/",
       "published": "Mon, 30 Nov 2026 15:13:53 -0500",
@@ -607,15 +652,6 @@
       "link": "https://news.usni.org/2026/12/03/cno-caudles-navy-deterrence-concept-c-note-to-the-fleet",
       "published": "Thu, 03 Dec 2026 14:14:33 +0000",
       "source": "USNI News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "How deepening ties between Russian-Chinese submarines could impact the US military",
-      "link": "https://www.defensenews.com/global/asia-pacific/2026/12/03/how-deepening-ties-between-russian-chinese-submarines-could-impact-the-us-military/",
-      "published": "Thu, 03 Dec 2026 17:16:00 +0000",
-      "source": "Defense News",
       "categories": [
         "deployment"
       ]
@@ -639,46 +675,9 @@
       ]
     },
     {
-      "title": "US general outlines Gaza peacekeeping deployment of 500 troops",
-      "link": "https://www.militarytimes.com/news/2026/12/03/us-general-outlines-gaza-peacekeeping-deployment-of-500-troops/",
-      "published": "Thu, 03 Dec 2026 20:28:11 +0000",
-      "source": "Military Times",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
       "title": "Indonesia Conducts First Open-Water Torpedo Test from KSOT Submarine",
       "link": "https://www.navalnews.com/naval-news/2026/12/indonesia-first-open-water-torpedo-test-ksot-submarine/",
       "published": "Thu, 03 Dec 2026 21:39:13 +0000",
-      "source": "Naval News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "Attack Boat USS Colorado Wraps Repair Period in Australia",
-      "link": "https://news.usni.org/2026/12/01/attack-boat-uss-colorado-wraps-repair-period-in-australia",
-      "published": "Tue, 01 Dec 2026 18:02:44 +0000",
-      "source": "USNI News",
-      "categories": [
-        "deployment",
-        "conflict"
-      ]
-    },
-    {
-      "title": "At the Pier, Off the Grid: Carrier John F. Kennedy’s Nuclear Reactors Power Naval Station Norfolk",
-      "link": "https://news.usni.org/2026/12/01/at-the-pier-off-the-grid-carrier-john-f-kennedys-nuclear-reactors-power-naval-station-norfolk",
-      "published": "Tue, 01 Dec 2026 20:58:26 +0000",
-      "source": "USNI News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "Hanwha Ocean Unveils OCEAN 2000 LAFKEN Submarine and FRIGATE 4000 at ExpoNaval 2026",
-      "link": "https://www.navalnews.com/naval-news/2026/12/hanwha-ocean-unveils-ocean-2000-frigate-4000-exponaval-2026/",
-      "published": "Wed, 02 Dec 2026 14:45:47 +0000",
       "source": "Naval News",
       "categories": [
         "deployment"
@@ -876,9 +875,9 @@
   ],
   "_exercise_news_refs": [
     {
-      "title": "NATO commanders see multi-domain operations as antidote to Russian way of war",
-      "link": "https://www.defensenews.com/global/europe/2026/12/03/nato-commanders-see-multi-domain-operations-as-antidote-to-russian-way-of-war/",
-      "published": "Thu, 03 Dec 2026 16:10:12 +0000",
+      "title": "NATO to launch counter-drone eastern flank deterrence initiative next year",
+      "link": "https://www.defensenews.com/global/europe/2026/12/04/nato-to-launch-counter-drone-eastern-flank-deterrence-initiative-next-year/",
+      "published": "Fri, 04 Dec 2026 10:34:46 +0000",
       "source": "Defense News",
       "categories": [
         "exercise"
@@ -904,18 +903,18 @@
     }
   ],
   "_threat_indicators": {
-    "deployment_articles": 11,
+    "deployment_articles": 13,
     "conflict_articles": 4,
     "exercise_articles": 3,
     "total_articles": 50,
-    "computed_at": "2026-12-04T06:26:23.488802+00:00",
+    "computed_at": "2026-12-04T15:26:26.500003+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
-      "[Task & Purpose] Trump-class battleship could cost almost as much as an aircraft carrier",
-      "[USNI News] CNO Caudle’s ‘Navy Deterrence Concept’ C-Note to the Fleet",
-      "[Defense News] NATO commanders see multi-domain operations as antidote to Russian way of war",
-      "[USNI News] Polar Star Heads to Antarctica for Annual Operation Deep Freeze",
-      "[Defense News] How deepening ties between Russian-Chinese submarines could impact the US military"
+      "[Naval News] French Navy Stands Up SLAM-F Naval Drone Flotilla in Brest",
+      "[Naval News] Fincantieri signs contract with Albanian Ministry of Defence for one new naval vessel",
+      "[Defense News] NATO to launch counter-drone eastern flank deterrence initiative next year",
+      "[Defense News] Fifth Poseidon submarine hunter lands in Germany, completing Berlin’s first batch",
+      "[Naval News] UK and Norway Advance 13-Ship Type 26 ASW Fleet and AW101 Plans"
     ]
   },
   "ground_intel": {
@@ -926,12 +925,12 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-04T06:26:23.488841+00:00",
+    "last_successful_update": "2026-12-04T15:26:26.500067+00:00",
     "article_count": 50,
-    "categorized_count": 17,
-    "freshest_source": "Task & Purpose",
-    "freshest_title": "Trump-class battleship could cost almost as much as an aircraft carrier",
-    "freshest_published": "Mon, 30 Nov 2026 15:13:53 -0500"
+    "categorized_count": 19,
+    "freshest_source": "Naval News",
+    "freshest_title": "French Navy Stands Up SLAM-F Naval Drone Flotilla in Brest",
+    "freshest_published": "Fri, 04 Dec 2026 09:28:54 +0000"
   },
   "_firms_hotspots": []
 }
