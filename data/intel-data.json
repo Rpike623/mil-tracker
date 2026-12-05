@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-05T03:55:04Z",
-  "version": 3245,
+  "generated_utc": "2026-12-05T12:43:16Z",
+  "version": 3246,
   "breaking_alert": "Naval News: French Navy Stands Up SLAM-F Naval Drone Flotilla in Brest",
   "naval_deployments": [
     {
@@ -666,19 +666,19 @@
       ]
     },
     {
-      "title": "CNO Caudle’s ‘Navy Deterrence Concept’ C-Note to the Fleet",
-      "link": "https://news.usni.org/2026/12/03/cno-caudles-navy-deterrence-concept-c-note-to-the-fleet",
-      "published": "Thu, 03 Dec 2026 14:14:33 +0000",
-      "source": "USNI News",
+      "title": "Video: Kership Unveils SV70 DC Drone Carrier",
+      "link": "https://www.navalnews.com/naval-news/2026/12/video-kership-unveils-sv70-dc-drone-carrier/",
+      "published": "Sat, 05 Dec 2026 09:37:16 +0000",
+      "source": "Naval News",
       "categories": [
         "deployment"
       ]
     },
     {
-      "title": "Naval Group and ASMAR sign MoU to collaborate on naval autonomous systems",
-      "link": "https://www.navalnews.com/naval-news/2026/12/naval-group-and-asmar-sign-mou-to-collaborate-on-naval-autonomous-systems/",
-      "published": "Thu, 03 Dec 2026 18:38:42 +0000",
-      "source": "Naval News",
+      "title": "CNO Caudle’s ‘Navy Deterrence Concept’ C-Note to the Fleet",
+      "link": "https://news.usni.org/2026/12/03/cno-caudles-navy-deterrence-concept-c-note-to-the-fleet",
+      "published": "Thu, 03 Dec 2026 14:14:33 +0000",
+      "source": "USNI News",
       "categories": [
         "deployment"
       ]
@@ -875,11 +875,11 @@
     }
   ],
   "_threat_indicators": {
-    "deployment_articles": 12,
+    "deployment_articles": 13,
     "conflict_articles": 2,
     "exercise_articles": 2,
     "total_articles": 50,
-    "computed_at": "2026-12-05T03:55:02.997658+00:00",
+    "computed_at": "2026-12-05T12:43:14.591501+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
       "[Naval News] French Navy Stands Up SLAM-F Naval Drone Flotilla in Brest",
@@ -897,9 +897,9 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-05T03:55:02.997692+00:00",
+    "last_successful_update": "2026-12-05T12:43:14.591537+00:00",
     "article_count": 50,
-    "categorized_count": 16,
+    "categorized_count": 17,
     "freshest_source": "Naval News",
     "freshest_title": "French Navy Stands Up SLAM-F Naval Drone Flotilla in Brest",
     "freshest_published": "Fri, 04 Dec 2026 09:28:54 +0000"
