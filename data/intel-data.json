@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-04T22:48:56Z",
-  "version": 3244,
+  "generated_utc": "2026-12-05T03:55:04Z",
+  "version": 3245,
   "breaking_alert": "Naval News: French Navy Stands Up SLAM-F Naval Drone Flotilla in Brest",
   "naval_deployments": [
     {
@@ -648,6 +648,24 @@
       ]
     },
     {
+      "title": "US F-16 goes down near Iran, pilot rescued by drone boat",
+      "link": "https://www.defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/",
+      "published": "Fri, 04 Dec 2026 23:58:22 +0000",
+      "source": "Defense News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "US F-16 goes down near Iran, pilot rescued by drone boat",
+      "link": "https://www.militarytimes.com/news/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/",
+      "published": "Fri, 04 Dec 2026 23:58:22 +0000",
+      "source": "Military Times",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
       "title": "CNO Caudle’s ‘Navy Deterrence Concept’ C-Note to the Fleet",
       "link": "https://news.usni.org/2026/12/03/cno-caudles-navy-deterrence-concept-c-note-to-the-fleet",
       "published": "Thu, 03 Dec 2026 14:14:33 +0000",
@@ -661,24 +679,6 @@
       "link": "https://www.navalnews.com/naval-news/2026/12/naval-group-and-asmar-sign-mou-to-collaborate-on-naval-autonomous-systems/",
       "published": "Thu, 03 Dec 2026 18:38:42 +0000",
       "source": "Naval News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "Indonesia Conducts First Open-Water Torpedo Test from KSOT Submarine",
-      "link": "https://www.navalnews.com/naval-news/2026/12/indonesia-first-open-water-torpedo-test-ksot-submarine/",
-      "published": "Thu, 03 Dec 2026 21:39:13 +0000",
-      "source": "Naval News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "EU Forces Stop Russian Shadow Tanker in the Arabian Sea",
-      "link": "https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea",
-      "published": "Wed, 02 Dec 2026 17:48:17 +0000",
-      "source": "USNI News",
       "categories": [
         "deployment"
       ]
@@ -875,11 +875,11 @@
     }
   ],
   "_threat_indicators": {
-    "deployment_articles": 10,
+    "deployment_articles": 12,
     "conflict_articles": 2,
     "exercise_articles": 2,
     "total_articles": 50,
-    "computed_at": "2026-12-04T22:48:54.350918+00:00",
+    "computed_at": "2026-12-05T03:55:02.997658+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
       "[Naval News] French Navy Stands Up SLAM-F Naval Drone Flotilla in Brest",
@@ -897,9 +897,9 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-04T22:48:54.350953+00:00",
+    "last_successful_update": "2026-12-05T03:55:02.997692+00:00",
     "article_count": 50,
-    "categorized_count": 14,
+    "categorized_count": 16,
     "freshest_source": "Naval News",
     "freshest_title": "French Navy Stands Up SLAM-F Naval Drone Flotilla in Brest",
     "freshest_published": "Fri, 04 Dec 2026 09:28:54 +0000"
