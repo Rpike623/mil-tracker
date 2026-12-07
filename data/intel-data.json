@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-07T09:07:45Z",
-  "version": 3252,
-  "breaking_alert": "Naval News: French Navy Stands Up SLAM-F Naval Drone Flotilla in Brest",
+  "generated_utc": "2026-12-07T23:25:18Z",
+  "version": 3253,
+  "breaking_alert": "Naval News: UK and Norway Advance 13-Ship Type 26 ASW Fleet and AW101 Plans",
   "naval_deployments": [
     {
       "name": "CSG-3 — USS Abraham Lincoln (CVN-72)",
@@ -594,33 +594,6 @@
   ],
   "_naval_news_refs": [
     {
-      "title": "French Navy Stands Up SLAM-F Naval Drone Flotilla in Brest",
-      "link": "https://www.navalnews.com/naval-news/2026/12/french-navy-slam-f-naval-drone-flotilla-thales-brest/",
-      "published": "Fri, 04 Dec 2026 09:28:54 +0000",
-      "source": "Naval News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "Fincantieri signs contract with Albanian Ministry of Defence for one new naval vessel",
-      "link": "https://www.navalnews.com/naval-news/2026/12/fincantieri-signs-contract-with-albanian-ministry-of-defence-for-one-new-naval-vessel/",
-      "published": "Fri, 04 Dec 2026 10:29:16 +0000",
-      "source": "Naval News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "Fifth Poseidon submarine hunter lands in Germany, completing Berlin’s first batch",
-      "link": "https://www.defensenews.com/global/europe/2026/12/04/fifth-poseidon-submarine-hunter-lands-in-germany-completing-berlins-first-batch/",
-      "published": "Fri, 04 Dec 2026 12:42:58 +0000",
-      "source": "Defense News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
       "title": "UK and Norway Advance 13-Ship Type 26 ASW Fleet and AW101 Plans",
       "link": "https://www.navalnews.com/naval-news/2026/12/uk-norway-type-26-asw-fleet-aw101-plans/",
       "published": "Fri, 04 Dec 2026 12:55:37 +0000",
@@ -657,28 +630,55 @@
       ]
     },
     {
-      "title": "US F-16 goes down near Iran, pilot rescued by drone boat",
-      "link": "https://www.militarytimes.com/news/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/",
-      "published": "Fri, 04 Dec 2026 23:58:22 +0000",
-      "source": "Military Times",
+      "title": "Tracking America’s latest conflict: The Iran war timeline",
+      "link": "https://taskandpurpose.com/news/iran-war-timeline/",
+      "published": "Mon, 07 Dec 2026 07:03:20 -0500",
+      "source": "Task & Purpose",
       "categories": [
         "deployment"
       ]
     },
     {
-      "title": "Video: Kership Unveils SV70 DC Drone Carrier",
-      "link": "https://www.navalnews.com/naval-news/2026/12/video-kership-unveils-sv70-dc-drone-carrier/",
-      "published": "Sat, 05 Dec 2026 09:37:16 +0000",
+      "title": "French Navy Pushes CUES Update at Pacific Naval Summit in Papeete",
+      "link": "https://www.navalnews.com/features/2026/12/french-navy-cues-update-wpns-papeete/",
+      "published": "Mon, 07 Dec 2026 09:28:29 +0000",
       "source": "Naval News",
       "categories": [
         "deployment"
       ]
     },
     {
-      "title": "HII Lays Keel of Aircraft Carrier Doris Miller (CVN 81)",
-      "link": "https://www.navalnews.com/naval-news/2026/12/hii-lays-keel-of-aircraft-carrier-doris-miller-cvn-81/",
-      "published": "Sat, 05 Dec 2026 21:36:02 +0000",
+      "title": "Royal Navy to Trial Northrop Grumman’s Talon CCA from Carrier in 2027",
+      "link": "https://www.navalnews.com/naval-news/2026/12/royal-navy-northrop-grumman-talon-cca-carrier-trials-2027/",
+      "published": "Mon, 07 Dec 2026 13:20:20 +0000",
       "source": "Naval News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "Refining layered drone defense: commanders discuss how to ‘stop the swarm’",
+      "link": "https://www.defensenews.com/news/2026/12/07/refining-layered-drone-defense-commanders-discuss-how-to-stop-the-swarm/",
+      "published": "Mon, 07 Dec 2026 15:46:59 +0000",
+      "source": "Defense News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "British Navy to launch Northrop’s ‘Talon’ combat drone from aircraft carrier",
+      "link": "https://www.defensenews.com/global/europe/2026/12/07/british-navy-to-launch-northrops-talon-combat-drone-from-aircraft-carrier/",
+      "published": "Mon, 07 Dec 2026 17:19:32 +0000",
+      "source": "Defense News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "USNI News Fleet and Marine Tracker: Dec. 7, 2026",
+      "link": "https://news.usni.org/2026/12/07/usni-news-fleet-and-marine-tracker-dec-7-2026",
+      "published": "Mon, 07 Dec 2026 18:20:03 +0000",
+      "source": "USNI News",
       "categories": [
         "deployment"
       ]
@@ -836,6 +836,43 @@
   },
   "_conflict_news_refs": [
     {
+      "title": "U.S. Navy Chief Reviews Blackbeard Hypersonic Maritime Strike Missile",
+      "link": "https://www.navalnews.com/naval-news/2026/12/us-navy-chief-reviews-blackbeard-hypersonic-missile/",
+      "published": "Mon, 07 Dec 2026 10:55:10 +0000",
+      "source": "Naval News",
+      "categories": [
+        "conflict"
+      ]
+    },
+    {
+      "title": "Army identifies one of two soldiers killed in Jordan vehicle accident",
+      "link": "https://www.militarytimes.com/news/your-military/2026/12/07/army-identifies-one-of-two-soldiers-killed-in-jordan-vehicle-accident/",
+      "published": "Mon, 07 Dec 2026 16:09:20 +0000",
+      "source": "Military Times",
+      "categories": [
+        "conflict"
+      ]
+    },
+    {
+      "title": "U.S. Forces Kill 2 in Strike on Alleged Drug Boat in the Caribbean",
+      "link": "https://news.usni.org/2026/12/07/u-s-forces-kill-2-instrike-on-alleged-drug-boat-in-caribbean",
+      "published": "Mon, 07 Dec 2026 16:16:12 +0000",
+      "source": "USNI News",
+      "categories": [
+        "conflict"
+      ]
+    },
+    {
+      "title": "14 sailors died by suicide across carrier strike groups since beginning of Iran war",
+      "link": "https://www.militarytimes.com/news/your-military/2026/12/07/14-sailors-died-by-suicide-across-carrier-strike-groups-since-beginning-of-iran-war/",
+      "published": "Mon, 07 Dec 2026 22:30:57 +0000",
+      "source": "Military Times",
+      "categories": [
+        "deployment",
+        "conflict"
+      ]
+    },
+    {
       "title": "Army identifies two killed in vehicle accident in Jordan",
       "link": "https://taskandpurpose.com/news/army-identifies-dead-jordan-noncombat/",
       "published": "Sun, 06 Dec 2026 15:04:51 -0500",
@@ -843,27 +880,18 @@
       "categories": [
         "conflict"
       ]
-    },
-    {
-      "title": "2 soldiers killed in noncombat vehicle accident in Jordan",
-      "link": "https://taskandpurpose.com/news/us-army-deaths-jordan/",
-      "published": "Thu, 03 Dec 2026 17:40:54 -0500",
-      "source": "Task & Purpose",
-      "categories": [
-        "conflict"
-      ]
-    },
-    {
-      "title": "Brazil Conducts First MANSUP-ER Anti-Ship Missile Launch",
-      "link": "https://www.navalnews.com/naval-news/2026/12/brazil-conducts-first-mansup-er-anti-ship-missile-launch/",
-      "published": "Thu, 03 Dec 2026 20:43:58 +0000",
-      "source": "Naval News",
-      "categories": [
-        "conflict"
-      ]
     }
   ],
   "_exercise_news_refs": [
+    {
+      "title": "US Army officials want unique ‘data backbone’ to power NATO eastern defense",
+      "link": "https://www.defensenews.com/global/europe/2026/12/07/us-army-officials-want-unique-data-backbone-to-power-nato-eastern-defense/",
+      "published": "Mon, 07 Dec 2026 13:06:22 +0000",
+      "source": "Defense News",
+      "categories": [
+        "exercise"
+      ]
+    },
     {
       "title": "Polar Star Heads to Antarctica for Annual Operation Deep Freeze",
       "link": "https://news.usni.org/2026/12/03/polar-star-heads-to-antarctica-for-annual-operation-deep-freeze",
@@ -875,18 +903,18 @@
     }
   ],
   "_threat_indicators": {
-    "deployment_articles": 15,
-    "conflict_articles": 3,
-    "exercise_articles": 1,
+    "deployment_articles": 17,
+    "conflict_articles": 6,
+    "exercise_articles": 2,
     "total_articles": 50,
-    "computed_at": "2026-12-07T09:07:31.818467+00:00",
+    "computed_at": "2026-12-07T23:25:15.025076+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
-      "[Naval News] French Navy Stands Up SLAM-F Naval Drone Flotilla in Brest",
-      "[Naval News] Fincantieri signs contract with Albanian Ministry of Defence for one new naval vessel",
-      "[Defense News] Fifth Poseidon submarine hunter lands in Germany, completing Berlin’s first batch",
       "[Naval News] UK and Norway Advance 13-Ship Type 26 ASW Fleet and AW101 Plans",
-      "[Naval News] France, UK, and 17 Partner Nations Pledge Stepped-Up Naval Boardings Against Russia’s Shadow Fleet"
+      "[Naval News] France, UK, and 17 Partner Nations Pledge Stepped-Up Naval Boardings Against Russia’s Shadow Fleet",
+      "[USNI News] Nearly A Third Of Ships Sailing Through ‘Tehran Tollbooth’ Aren’t Linked to Iran",
+      "[Defense News] US F-16 goes down near Iran, pilot rescued by drone boat",
+      "[Task & Purpose] Tracking America’s latest conflict: The Iran war timeline"
     ]
   },
   "ground_intel": {
@@ -897,12 +925,12 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-07T09:07:31.818507+00:00",
+    "last_successful_update": "2026-12-07T23:25:15.025118+00:00",
     "article_count": 50,
-    "categorized_count": 19,
+    "categorized_count": 24,
     "freshest_source": "Naval News",
-    "freshest_title": "French Navy Stands Up SLAM-F Naval Drone Flotilla in Brest",
-    "freshest_published": "Fri, 04 Dec 2026 09:28:54 +0000"
+    "freshest_title": "UK and Norway Advance 13-Ship Type 26 ASW Fleet and AW101 Plans",
+    "freshest_published": "Fri, 04 Dec 2026 12:55:37 +0000"
   },
   "_firms_hotspots": []
 }
