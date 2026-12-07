@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-06T18:26:58Z",
-  "version": 3250,
+  "generated_utc": "2026-12-07T00:44:54Z",
+  "version": 3251,
   "breaking_alert": "Naval News: French Navy Stands Up SLAM-F Naval Drone Flotilla in Brest",
   "naval_deployments": [
     {
@@ -836,6 +836,15 @@
   },
   "_conflict_news_refs": [
     {
+      "title": "Army identifies two killed in vehicle accident in Jordan",
+      "link": "https://taskandpurpose.com/news/army-identifies-dead-jordan-noncombat/",
+      "published": "Sun, 06 Dec 2026 15:04:51 -0500",
+      "source": "Task & Purpose",
+      "categories": [
+        "conflict"
+      ]
+    },
+    {
       "title": "2 soldiers killed in noncombat vehicle accident in Jordan",
       "link": "https://taskandpurpose.com/news/us-army-deaths-jordan/",
       "published": "Thu, 03 Dec 2026 17:40:54 -0500",
@@ -856,15 +865,6 @@
   ],
   "_exercise_news_refs": [
     {
-      "title": "NATO to launch counter-drone eastern flank deterrence initiative next year",
-      "link": "https://www.defensenews.com/global/europe/2026/12/04/nato-to-launch-counter-drone-eastern-flank-deterrence-initiative-next-year/",
-      "published": "Fri, 04 Dec 2026 10:34:46 +0000",
-      "source": "Defense News",
-      "categories": [
-        "exercise"
-      ]
-    },
-    {
       "title": "Polar Star Heads to Antarctica for Annual Operation Deep Freeze",
       "link": "https://news.usni.org/2026/12/03/polar-star-heads-to-antarctica-for-annual-operation-deep-freeze",
       "published": "Thu, 03 Dec 2026 17:07:12 +0000",
@@ -875,18 +875,18 @@
     }
   ],
   "_threat_indicators": {
-    "deployment_articles": 13,
-    "conflict_articles": 2,
-    "exercise_articles": 2,
+    "deployment_articles": 15,
+    "conflict_articles": 3,
+    "exercise_articles": 1,
     "total_articles": 50,
-    "computed_at": "2026-12-06T18:26:57.094443+00:00",
+    "computed_at": "2026-12-07T00:44:50.531061+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
       "[Naval News] French Navy Stands Up SLAM-F Naval Drone Flotilla in Brest",
       "[Naval News] Fincantieri signs contract with Albanian Ministry of Defence for one new naval vessel",
-      "[Defense News] NATO to launch counter-drone eastern flank deterrence initiative next year",
       "[Defense News] Fifth Poseidon submarine hunter lands in Germany, completing Berlin’s first batch",
-      "[Naval News] UK and Norway Advance 13-Ship Type 26 ASW Fleet and AW101 Plans"
+      "[Naval News] UK and Norway Advance 13-Ship Type 26 ASW Fleet and AW101 Plans",
+      "[Naval News] France, UK, and 17 Partner Nations Pledge Stepped-Up Naval Boardings Against Russia’s Shadow Fleet"
     ]
   },
   "ground_intel": {
@@ -897,9 +897,9 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-06T18:26:57.094477+00:00",
+    "last_successful_update": "2026-12-07T00:44:50.531107+00:00",
     "article_count": 50,
-    "categorized_count": 17,
+    "categorized_count": 19,
     "freshest_source": "Naval News",
     "freshest_title": "French Navy Stands Up SLAM-F Naval Drone Flotilla in Brest",
     "freshest_published": "Fri, 04 Dec 2026 09:28:54 +0000"
