@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-07T23:25:18Z",
-  "version": 3253,
+  "generated_utc": "2026-12-08T08:46:03Z",
+  "version": 3254,
   "breaking_alert": "Naval News: UK and Norway Advance 13-Ship Type 26 ASW Fleet and AW101 Plans",
   "naval_deployments": [
     {
@@ -873,11 +873,12 @@
       ]
     },
     {
-      "title": "Army identifies two killed in vehicle accident in Jordan",
-      "link": "https://taskandpurpose.com/news/army-identifies-dead-jordan-noncombat/",
-      "published": "Sun, 06 Dec 2026 15:04:51 -0500",
-      "source": "Task & Purpose",
+      "title": "14 sailors died by suicide across carrier strike groups since beginning of Iran war",
+      "link": "https://www.militarytimes.com/video/2026/12/07/14-sailors-died-by-suicide-across-carrier-strike-groups-since-beginning-of-iran-war-2/",
+      "published": "Mon, 07 Dec 2026 23:26:08 +0000",
+      "source": "Military Times",
       "categories": [
+        "deployment",
         "conflict"
       ]
     }
@@ -903,12 +904,12 @@
     }
   ],
   "_threat_indicators": {
-    "deployment_articles": 17,
-    "conflict_articles": 6,
+    "deployment_articles": 19,
+    "conflict_articles": 8,
     "exercise_articles": 2,
     "total_articles": 50,
-    "computed_at": "2026-12-07T23:25:15.025076+00:00",
-    "manual_override": "DEFCON_3",
+    "computed_at": "2026-12-08T08:45:59.660469+00:00",
+    "manual_override": "DEFCON_2",
     "breaking_events": [
       "[Naval News] UK and Norway Advance 13-Ship Type 26 ASW Fleet and AW101 Plans",
       "[Naval News] France, UK, and 17 Partner Nations Pledge Stepped-Up Naval Boardings Against Russia’s Shadow Fleet",
@@ -925,9 +926,9 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-07T23:25:15.025118+00:00",
+    "last_successful_update": "2026-12-08T08:45:59.660517+00:00",
     "article_count": 50,
-    "categorized_count": 24,
+    "categorized_count": 26,
     "freshest_source": "Naval News",
     "freshest_title": "UK and Norway Advance 13-Ship Type 26 ASW Fleet and AW101 Plans",
     "freshest_published": "Fri, 04 Dec 2026 12:55:37 +0000"
