@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-09T05:17:02Z",
-  "version": 3256,
-  "breaking_alert": "USNI News: Nearly A Third Of Ships Sailing Through ‘Tehran Tollbooth’ Aren’t Linked to Iran",
+  "generated_utc": "2026-12-09T19:30:16Z",
+  "version": 3257,
+  "breaking_alert": "Task & Purpose: Tracking America’s latest conflict: The Iran war timeline",
   "naval_deployments": [
     {
       "name": "CSG-3 — USS Abraham Lincoln (CVN-72)",
@@ -594,55 +594,10 @@
   ],
   "_naval_news_refs": [
     {
-      "title": "Nearly A Third Of Ships Sailing Through ‘Tehran Tollbooth’ Aren’t Linked to Iran",
-      "link": "https://news.usni.org/2026/12/04/nearly-a-third-of-ships-sailing-through-tehran-tollbooth-arent-linked-to-iran",
-      "published": "Fri, 04 Dec 2026 21:53:41 +0000",
-      "source": "USNI News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
       "title": "Tracking America’s latest conflict: The Iran war timeline",
       "link": "https://taskandpurpose.com/news/iran-war-timeline/",
       "published": "Mon, 07 Dec 2026 07:03:20 -0500",
       "source": "Task & Purpose",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "French Navy Pushes CUES Update at Pacific Naval Summit in Papeete",
-      "link": "https://www.navalnews.com/features/2026/12/french-navy-cues-update-wpns-papeete/",
-      "published": "Mon, 07 Dec 2026 09:28:29 +0000",
-      "source": "Naval News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "Royal Navy to Trial Northrop Grumman’s Talon CCA from Carrier in 2027",
-      "link": "https://www.navalnews.com/naval-news/2026/12/royal-navy-northrop-grumman-talon-cca-carrier-trials-2027/",
-      "published": "Mon, 07 Dec 2026 13:20:20 +0000",
-      "source": "Naval News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "Refining layered drone defense: commanders discuss how to ‘stop the swarm’",
-      "link": "https://www.defensenews.com/news/2026/12/07/refining-layered-drone-defense-commanders-discuss-how-to-stop-the-swarm/",
-      "published": "Mon, 07 Dec 2026 15:46:59 +0000",
-      "source": "Defense News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "British Navy to launch Northrop’s ‘Talon’ combat drone from aircraft carrier",
-      "link": "https://www.defensenews.com/global/europe/2026/12/07/british-navy-to-launch-northrops-talon-combat-drone-from-aircraft-carrier/",
-      "published": "Mon, 07 Dec 2026 17:19:32 +0000",
-      "source": "Defense News",
       "categories": [
         "deployment"
       ]
@@ -666,19 +621,68 @@
       ]
     },
     {
-      "title": "HII Lays Keel of Aircraft Carrier Doris Miller (CVN 81)",
-      "link": "https://www.navalnews.com/naval-news/2026/12/hii-lays-keel-of-aircraft-carrier-doris-miller-cvn-81/",
-      "published": "Sat, 05 Dec 2026 21:36:02 +0000",
+      "title": "F-16 that crashed in Strait of Hormuz went down after ‘incorrect targeting’ by another US aircraft",
+      "link": "https://taskandpurpose.com/news/f-16-strait-of-hormuz-friendly-fire/",
+      "published": "Sun, 06 Dec 2026 16:31:43 -0500",
+      "source": "Task & Purpose",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "Navy Promises to Recover More Killed in Pearl Harbor Attack, IDs 2 USS Arizona Sailors",
+      "link": "https://news.usni.org/2026/12/07/navy-promises-to-recover-more-killed-in-pearl-harbor-attack-ids-2-uss-arizona-sailors",
+      "published": "Tue, 08 Dec 2026 00:30:01 +0000",
+      "source": "USNI News",
+      "categories": [
+        "deployment",
+        "conflict"
+      ]
+    },
+    {
+      "title": "UK Royal Navy Readies Project ‘Mako’ Autonomous Mine Neutralisation System for Deployment",
+      "link": "https://www.navalnews.com/naval-news/2026/12/uk-royal-navy-project-mako-autonomous-mcm/",
+      "published": "Tue, 08 Dec 2026 10:51:51 +0000",
       "source": "Naval News",
       "categories": [
         "deployment"
       ]
     },
     {
-      "title": "Military doctors’ report reveals details on Iran war casualties",
-      "link": "https://taskandpurpose.com/news/iran-war-casualties-medical-findings/",
-      "published": "Sun, 06 Dec 2026 15:27:41 -0500",
-      "source": "Task & Purpose",
+      "title": "U.S. Navy Accelerates SSN(X) Next Generation Nuclear Attack Submarine Program",
+      "link": "https://www.navalnews.com/naval-news/2026/12/us-navy-accelerates-ssnx-attack-submarine-program/",
+      "published": "Tue, 08 Dec 2026 16:44:32 +0000",
+      "source": "Naval News",
+      "categories": [
+        "deployment",
+        "conflict"
+      ]
+    },
+    {
+      "title": "Carrier USS George Washington Drills Near Japan Following Middle East Deployment",
+      "link": "https://news.usni.org/2026/12/08/carrier-uss-george-washington-drills-near-japan-following-middle-east-deployment",
+      "published": "Tue, 08 Dec 2026 19:54:27 +0000",
+      "source": "USNI News",
+      "categories": [
+        "deployment",
+        "exercise"
+      ]
+    },
+    {
+      "title": "Non-deployed Strike Groups See More Sailor Suicide Attempts in 2026, Say Navy Stats",
+      "link": "https://news.usni.org/2026/12/08/non-deployed-strike-groups-see-more-sailor-suicide-attempts-in-2026-say-navy-stats",
+      "published": "Tue, 08 Dec 2026 22:26:21 +0000",
+      "source": "USNI News",
+      "categories": [
+        "deployment",
+        "conflict"
+      ]
+    },
+    {
+      "title": "South Korea Approves Basic Acquisition Strategy for Jangbogo-N Nuclear-Powered Submarine",
+      "link": "https://www.navalnews.com/naval-news/2026/12/south-korea-approves-jangbogo-n-nuclear-submarine-strategy/",
+      "published": "Wed, 09 Dec 2026 06:29:00 +0000",
+      "source": "Naval News",
       "categories": [
         "deployment"
       ]
@@ -836,15 +840,6 @@
   },
   "_conflict_news_refs": [
     {
-      "title": "U.S. Navy Chief Reviews Blackbeard Hypersonic Maritime Strike Missile",
-      "link": "https://www.navalnews.com/naval-news/2026/12/us-navy-chief-reviews-blackbeard-hypersonic-missile/",
-      "published": "Mon, 07 Dec 2026 10:55:10 +0000",
-      "source": "Naval News",
-      "categories": [
-        "conflict"
-      ]
-    },
-    {
       "title": "U.S. Forces Kill 2 in Strike on Alleged Drug Boat in the Caribbean",
       "link": "https://news.usni.org/2026/12/07/u-s-forces-kill-2-instrike-on-alleged-drug-boat-in-caribbean",
       "published": "Mon, 07 Dec 2026 16:16:12 +0000",
@@ -881,6 +876,16 @@
       "categories": [
         "conflict"
       ]
+    },
+    {
+      "title": "U.S. Navy Accelerates SSN(X) Next Generation Nuclear Attack Submarine Program",
+      "link": "https://www.navalnews.com/naval-news/2026/12/us-navy-accelerates-ssnx-attack-submarine-program/",
+      "published": "Tue, 08 Dec 2026 16:44:32 +0000",
+      "source": "Naval News",
+      "categories": [
+        "deployment",
+        "conflict"
+      ]
     }
   ],
   "_exercise_news_refs": [
@@ -903,21 +908,50 @@
         "deployment",
         "exercise"
       ]
+    },
+    {
+      "title": "Romania joins Germany in buying air-defense tech for Black Sea operations",
+      "link": "https://www.defensenews.com/global/europe/2026/12/09/romania-joins-germany-in-buying-air-defense-tech-for-black-sea-operations/",
+      "published": "Wed, 09 Dec 2026 12:17:16 +0000",
+      "source": "Defense News",
+      "categories": [
+        "exercise"
+      ]
+    },
+    {
+      "title": "US Navy successfully tests new missile launcher to boost NATO’s power at sea",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/09/us-navy-successfully-tests-new-missile-launcher-to-boost-natos-power-at-sea/",
+      "published": "Wed, 09 Dec 2026 14:35:14 +0000",
+      "source": "Defense News",
+      "categories": [
+        "exercise",
+        "conflict"
+      ]
+    },
+    {
+      "title": "US Navy successfully tests new missile launcher to boost NATO’s power at sea",
+      "link": "https://www.militarytimes.com/industry/techwatch/2026/12/09/us-navy-successfully-tests-new-missile-launcher-to-boost-natos-power-at-sea/",
+      "published": "Wed, 09 Dec 2026 14:35:14 +0000",
+      "source": "Military Times",
+      "categories": [
+        "exercise",
+        "conflict"
+      ]
     }
   ],
   "_threat_indicators": {
     "deployment_articles": 18,
-    "conflict_articles": 8,
-    "exercise_articles": 2,
+    "conflict_articles": 11,
+    "exercise_articles": 6,
     "total_articles": 50,
-    "computed_at": "2026-12-09T05:16:56.778579+00:00",
+    "computed_at": "2026-12-09T19:30:13.827306+00:00",
     "manual_override": "DEFCON_2",
     "breaking_events": [
-      "[USNI News] Nearly A Third Of Ships Sailing Through ‘Tehran Tollbooth’ Aren’t Linked to Iran",
       "[Task & Purpose] Tracking America’s latest conflict: The Iran war timeline",
-      "[Naval News] French Navy Pushes CUES Update at Pacific Naval Summit in Papeete",
-      "[Naval News] U.S. Navy Chief Reviews Blackbeard Hypersonic Maritime Strike Missile",
-      "[Naval News] Royal Navy to Trial Northrop Grumman’s Talon CCA from Carrier in 2027"
+      "[USNI News] U.S. Forces Kill 2 in Strike on Alleged Drug Boat in the Caribbean",
+      "[USNI News] USNI News Fleet and Marine Tracker: Dec. 7, 2026",
+      "[USNI News] UPDATED: USS Zumwalt Back to Navy After 3 Year Modernization",
+      "[Task & Purpose] F-16 that crashed in Strait of Hormuz went down after ‘incorrect targeting’ by another US aircraft"
     ]
   },
   "ground_intel": {
@@ -928,12 +962,12 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-09T05:16:56.778622+00:00",
+    "last_successful_update": "2026-12-09T19:30:13.827349+00:00",
     "article_count": 50,
-    "categorized_count": 23,
-    "freshest_source": "USNI News",
-    "freshest_title": "Nearly A Third Of Ships Sailing Through ‘Tehran Tollbooth’ Aren’t Linked to Iran",
-    "freshest_published": "Fri, 04 Dec 2026 21:53:41 +0000"
+    "categorized_count": 27,
+    "freshest_source": "Task & Purpose",
+    "freshest_title": "Tracking America’s latest conflict: The Iran war timeline",
+    "freshest_published": "Mon, 07 Dec 2026 07:03:20 -0500"
   },
   "_firms_hotspots": []
 }
