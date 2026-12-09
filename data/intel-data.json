@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-08T20:58:38Z",
-  "version": 3255,
+  "generated_utc": "2026-12-09T05:17:02Z",
+  "version": 3256,
   "breaking_alert": "USNI News: Nearly A Third Of Ships Sailing Through ‘Tehran Tollbooth’ Aren’t Linked to Iran",
   "naval_deployments": [
     {
@@ -657,30 +657,28 @@
       ]
     },
     {
-      "title": "14 sailors died by suicide across carrier strike groups since beginning of Iran war",
-      "link": "https://www.militarytimes.com/news/your-military/2026/12/07/14-sailors-died-by-suicide-across-carrier-strike-groups-since-beginning-of-iran-war/",
-      "published": "Mon, 07 Dec 2026 22:30:57 +0000",
-      "source": "Military Times",
-      "categories": [
-        "deployment",
-        "conflict"
-      ]
-    },
-    {
-      "title": "14 sailors died by suicide across carrier strike groups since beginning of Iran war",
-      "link": "https://www.militarytimes.com/video/2026/12/07/14-sailors-died-by-suicide-across-carrier-strike-groups-since-beginning-of-iran-war-2/",
-      "published": "Mon, 07 Dec 2026 23:26:08 +0000",
-      "source": "Military Times",
-      "categories": [
-        "deployment",
-        "conflict"
-      ]
-    },
-    {
       "title": "UPDATED: USS Zumwalt Back to Navy After 3 Year Modernization",
       "link": "https://news.usni.org/2026/12/07/uss-zumwalt-back-to-navy-after-3-year-modernization-now-underway-in-the-caribbean",
       "published": "Mon, 07 Dec 2026 23:26:10 +0000",
       "source": "USNI News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "HII Lays Keel of Aircraft Carrier Doris Miller (CVN 81)",
+      "link": "https://www.navalnews.com/naval-news/2026/12/hii-lays-keel-of-aircraft-carrier-doris-miller-cvn-81/",
+      "published": "Sat, 05 Dec 2026 21:36:02 +0000",
+      "source": "Naval News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "Military doctors’ report reveals details on Iran war casualties",
+      "link": "https://taskandpurpose.com/news/iran-war-casualties-medical-findings/",
+      "published": "Sun, 06 Dec 2026 15:27:41 -0500",
+      "source": "Task & Purpose",
       "categories": [
         "deployment"
       ]
@@ -856,26 +854,6 @@
       ]
     },
     {
-      "title": "14 sailors died by suicide across carrier strike groups since beginning of Iran war",
-      "link": "https://www.militarytimes.com/news/your-military/2026/12/07/14-sailors-died-by-suicide-across-carrier-strike-groups-since-beginning-of-iran-war/",
-      "published": "Mon, 07 Dec 2026 22:30:57 +0000",
-      "source": "Military Times",
-      "categories": [
-        "deployment",
-        "conflict"
-      ]
-    },
-    {
-      "title": "14 sailors died by suicide across carrier strike groups since beginning of Iran war",
-      "link": "https://www.militarytimes.com/video/2026/12/07/14-sailors-died-by-suicide-across-carrier-strike-groups-since-beginning-of-iran-war-2/",
-      "published": "Mon, 07 Dec 2026 23:26:08 +0000",
-      "source": "Military Times",
-      "categories": [
-        "deployment",
-        "conflict"
-      ]
-    },
-    {
       "title": "Navy Promises to Recover More Killed in Pearl Harbor Attack, IDs 2 USS Arizona Sailors",
       "link": "https://news.usni.org/2026/12/07/navy-promises-to-recover-more-killed-in-pearl-harbor-attack-ids-2-uss-arizona-sailors",
       "published": "Tue, 08 Dec 2026 00:30:01 +0000",
@@ -884,18 +862,28 @@
         "deployment",
         "conflict"
       ]
+    },
+    {
+      "title": "Retired Army colonel recognized as ‘lynchpin’ of an operation during the US invasion of Panama",
+      "link": "https://taskandpurpose.com/news/retired-army-bronze-star-invasion-panama/",
+      "published": "Tue, 08 Dec 2026 08:00:00 -0500",
+      "source": "Task & Purpose",
+      "categories": [
+        "exercise",
+        "conflict"
+      ]
+    },
+    {
+      "title": "Army long-range missile unit created to deploy to Europe moves to the Pacific",
+      "link": "https://taskandpurpose.com/news/army-missile-battalion-shifts-pacific/",
+      "published": "Tue, 08 Dec 2026 13:13:43 -0500",
+      "source": "Task & Purpose",
+      "categories": [
+        "conflict"
+      ]
     }
   ],
   "_exercise_news_refs": [
-    {
-      "title": "US Army officials want unique ‘data backbone’ to power NATO eastern defense",
-      "link": "https://www.defensenews.com/global/europe/2026/12/07/us-army-officials-want-unique-data-backbone-to-power-nato-eastern-defense/",
-      "published": "Mon, 07 Dec 2026 13:06:22 +0000",
-      "source": "Defense News",
-      "categories": [
-        "exercise"
-      ]
-    },
     {
       "title": "Retired Army colonel recognized as ‘lynchpin’ of an operation during the US invasion of Panama",
       "link": "https://taskandpurpose.com/news/retired-army-bronze-star-invasion-panama/",
@@ -918,18 +906,18 @@
     }
   ],
   "_threat_indicators": {
-    "deployment_articles": 19,
-    "conflict_articles": 9,
-    "exercise_articles": 3,
+    "deployment_articles": 18,
+    "conflict_articles": 8,
+    "exercise_articles": 2,
     "total_articles": 50,
-    "computed_at": "2026-12-08T20:58:29.724994+00:00",
+    "computed_at": "2026-12-09T05:16:56.778579+00:00",
     "manual_override": "DEFCON_2",
     "breaking_events": [
       "[USNI News] Nearly A Third Of Ships Sailing Through ‘Tehran Tollbooth’ Aren’t Linked to Iran",
       "[Task & Purpose] Tracking America’s latest conflict: The Iran war timeline",
       "[Naval News] French Navy Pushes CUES Update at Pacific Naval Summit in Papeete",
       "[Naval News] U.S. Navy Chief Reviews Blackbeard Hypersonic Maritime Strike Missile",
-      "[Defense News] US Army officials want unique ‘data backbone’ to power NATO eastern defense"
+      "[Naval News] Royal Navy to Trial Northrop Grumman’s Talon CCA from Carrier in 2027"
     ]
   },
   "ground_intel": {
@@ -940,9 +928,9 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-08T20:58:29.725028+00:00",
+    "last_successful_update": "2026-12-09T05:16:56.778622+00:00",
     "article_count": 50,
-    "categorized_count": 25,
+    "categorized_count": 23,
     "freshest_source": "USNI News",
     "freshest_title": "Nearly A Third Of Ships Sailing Through ‘Tehran Tollbooth’ Aren’t Linked to Iran",
     "freshest_published": "Fri, 04 Dec 2026 21:53:41 +0000"
