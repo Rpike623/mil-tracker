@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-09T19:30:16Z",
-  "version": 3257,
+  "generated_utc": "2026-12-10T08:37:23Z",
+  "version": 3258,
   "breaking_alert": "Task & Purpose: Tracking America’s latest conflict: The Iran war timeline",
   "naval_deployments": [
     {
@@ -840,15 +840,6 @@
   },
   "_conflict_news_refs": [
     {
-      "title": "U.S. Forces Kill 2 in Strike on Alleged Drug Boat in the Caribbean",
-      "link": "https://news.usni.org/2026/12/07/u-s-forces-kill-2-instrike-on-alleged-drug-boat-in-caribbean",
-      "published": "Mon, 07 Dec 2026 16:16:12 +0000",
-      "source": "USNI News",
-      "categories": [
-        "conflict"
-      ]
-    },
-    {
       "title": "Navy Promises to Recover More Killed in Pearl Harbor Attack, IDs 2 USS Arizona Sailors",
       "link": "https://news.usni.org/2026/12/07/navy-promises-to-recover-more-killed-in-pearl-harbor-attack-ids-2-uss-arizona-sailors",
       "published": "Tue, 08 Dec 2026 00:30:01 +0000",
@@ -882,6 +873,16 @@
       "link": "https://www.navalnews.com/naval-news/2026/12/us-navy-accelerates-ssnx-attack-submarine-program/",
       "published": "Tue, 08 Dec 2026 16:44:32 +0000",
       "source": "Naval News",
+      "categories": [
+        "deployment",
+        "conflict"
+      ]
+    },
+    {
+      "title": "Non-deployed Strike Groups See More Sailor Suicide Attempts in 2026, Say Navy Stats",
+      "link": "https://news.usni.org/2026/12/08/non-deployed-strike-groups-see-more-sailor-suicide-attempts-in-2026-say-navy-stats",
+      "published": "Tue, 08 Dec 2026 22:26:21 +0000",
+      "source": "USNI News",
       "categories": [
         "deployment",
         "conflict"
@@ -927,31 +928,21 @@
         "exercise",
         "conflict"
       ]
-    },
-    {
-      "title": "US Navy successfully tests new missile launcher to boost NATO’s power at sea",
-      "link": "https://www.militarytimes.com/industry/techwatch/2026/12/09/us-navy-successfully-tests-new-missile-launcher-to-boost-natos-power-at-sea/",
-      "published": "Wed, 09 Dec 2026 14:35:14 +0000",
-      "source": "Military Times",
-      "categories": [
-        "exercise",
-        "conflict"
-      ]
     }
   ],
   "_threat_indicators": {
-    "deployment_articles": 18,
-    "conflict_articles": 11,
-    "exercise_articles": 6,
+    "deployment_articles": 19,
+    "conflict_articles": 9,
+    "exercise_articles": 4,
     "total_articles": 50,
-    "computed_at": "2026-12-09T19:30:13.827306+00:00",
+    "computed_at": "2026-12-10T08:37:21.322014+00:00",
     "manual_override": "DEFCON_2",
     "breaking_events": [
       "[Task & Purpose] Tracking America’s latest conflict: The Iran war timeline",
-      "[USNI News] U.S. Forces Kill 2 in Strike on Alleged Drug Boat in the Caribbean",
       "[USNI News] USNI News Fleet and Marine Tracker: Dec. 7, 2026",
       "[USNI News] UPDATED: USS Zumwalt Back to Navy After 3 Year Modernization",
-      "[Task & Purpose] F-16 that crashed in Strait of Hormuz went down after ‘incorrect targeting’ by another US aircraft"
+      "[Task & Purpose] F-16 that crashed in Strait of Hormuz went down after ‘incorrect targeting’ by another US aircraft",
+      "[USNI News] Navy Promises to Recover More Killed in Pearl Harbor Attack, IDs 2 USS Arizona Sailors"
     ]
   },
   "ground_intel": {
@@ -962,9 +953,9 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-09T19:30:13.827349+00:00",
+    "last_successful_update": "2026-12-10T08:37:21.322049+00:00",
     "article_count": 50,
-    "categorized_count": 27,
+    "categorized_count": 25,
     "freshest_source": "Task & Purpose",
     "freshest_title": "Tracking America’s latest conflict: The Iran war timeline",
     "freshest_published": "Mon, 07 Dec 2026 07:03:20 -0500"
