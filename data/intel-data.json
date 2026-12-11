@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-10T08:37:23Z",
-  "version": 3258,
-  "breaking_alert": "Task & Purpose: Tracking America’s latest conflict: The Iran war timeline",
+  "generated_utc": "2026-12-11T02:05:29Z",
+  "version": 3259,
+  "breaking_alert": "Defense News: BAE wins 10-year, £3.85 billion contract to sustain UK’s Typhoon fleet",
   "naval_deployments": [
     {
       "name": "CSG-3 — USS Abraham Lincoln (CVN-72)",
@@ -594,68 +594,78 @@
   ],
   "_naval_news_refs": [
     {
-      "title": "Tracking America’s latest conflict: The Iran war timeline",
-      "link": "https://taskandpurpose.com/news/iran-war-timeline/",
-      "published": "Mon, 07 Dec 2026 07:03:20 -0500",
-      "source": "Task & Purpose",
+      "title": "BAE wins 10-year, £3.85 billion contract to sustain UK’s Typhoon fleet",
+      "link": "https://www.defensenews.com/global/europe/2026/12/10/bae-wins-10-year-3-85-billion-contract-to-sustain-uks-typhoon-fleet/",
+      "published": "Fri, 11 Dec 2026 00:01:00 +0000",
+      "source": "Defense News",
       "categories": [
         "deployment"
       ]
     },
     {
-      "title": "USNI News Fleet and Marine Tracker: Dec. 7, 2026",
-      "link": "https://news.usni.org/2026/12/07/usni-news-fleet-and-marine-tracker-dec-7-2026",
-      "published": "Mon, 07 Dec 2026 18:20:03 +0000",
-      "source": "USNI News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "UPDATED: USS Zumwalt Back to Navy After 3 Year Modernization",
-      "link": "https://news.usni.org/2026/12/07/uss-zumwalt-back-to-navy-after-3-year-modernization-now-underway-in-the-caribbean",
-      "published": "Mon, 07 Dec 2026 23:26:10 +0000",
-      "source": "USNI News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "F-16 that crashed in Strait of Hormuz went down after ‘incorrect targeting’ by another US aircraft",
-      "link": "https://taskandpurpose.com/news/f-16-strait-of-hormuz-friendly-fire/",
-      "published": "Sun, 06 Dec 2026 16:31:43 -0500",
-      "source": "Task & Purpose",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "Navy Promises to Recover More Killed in Pearl Harbor Attack, IDs 2 USS Arizona Sailors",
-      "link": "https://news.usni.org/2026/12/07/navy-promises-to-recover-more-killed-in-pearl-harbor-attack-ids-2-uss-arizona-sailors",
-      "published": "Tue, 08 Dec 2026 00:30:01 +0000",
-      "source": "USNI News",
-      "categories": [
-        "deployment",
-        "conflict"
-      ]
-    },
-    {
-      "title": "UK Royal Navy Readies Project ‘Mako’ Autonomous Mine Neutralisation System for Deployment",
-      "link": "https://www.navalnews.com/naval-news/2026/12/uk-royal-navy-project-mako-autonomous-mcm/",
-      "published": "Tue, 08 Dec 2026 10:51:51 +0000",
+      "title": "Hanwha Ocean, Lockheed Martin, and ONEX Team Up for Future Hellenic Navy Submarines",
+      "link": "https://www.navalnews.com/naval-news/2026/12/hanwha-ocean-lockheed-martin-onex-hellenic-navy-submarines/",
+      "published": "Thu, 10 Dec 2026 08:41:49 +0000",
       "source": "Naval News",
       "categories": [
         "deployment"
       ]
     },
     {
-      "title": "U.S. Navy Accelerates SSN(X) Next Generation Nuclear Attack Submarine Program",
-      "link": "https://www.navalnews.com/naval-news/2026/12/us-navy-accelerates-ssnx-attack-submarine-program/",
-      "published": "Tue, 08 Dec 2026 16:44:32 +0000",
-      "source": "Naval News",
+      "title": "Elbit Systems sells UK drone engine plant following years of anti-Israel protests",
+      "link": "https://www.defensenews.com/global/europe/2026/12/10/elbit-systems-sells-uk-drone-engine-plant-following-years-of-anti-israel-protests/",
+      "published": "Thu, 10 Dec 2026 12:27:33 +0000",
+      "source": "Defense News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "Navy announces new 9th Fleet to lead its ballistic missile subs and ‘doomsday’ planes",
+      "link": "https://taskandpurpose.com/news/navy-9th-fleet-nuclear-submarine/",
+      "published": "Thu, 10 Dec 2026 14:08:26 -0500",
+      "source": "Task & Purpose",
       "categories": [
         "deployment",
         "conflict"
+      ]
+    },
+    {
+      "title": "CNO Caudle Announces Creation of U.S. 9th Fleet",
+      "link": "https://news.usni.org/2026/12/10/cno-caudle-announces-creation-of-u-s-9th-fleet",
+      "published": "Thu, 10 Dec 2026 17:00:40 +0000",
+      "source": "USNI News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "Navy stands up US 9th Fleet to oversee ballistic missile submarines, strategic communications",
+      "link": "https://www.defensenews.com/naval/2026/12/10/navy-stands-up-us-9th-fleet-to-oversee-ballistic-missile-submarines-nuclear-facilities/",
+      "published": "Thu, 10 Dec 2026 19:41:56 +0000",
+      "source": "Defense News",
+      "categories": [
+        "deployment",
+        "conflict"
+      ]
+    },
+    {
+      "title": "Navy stands up US 9th Fleet to oversee ballistic missile submarines, strategic communications",
+      "link": "https://www.militarytimes.com/news/your-military/2026/12/10/navy-stands-up-us-9th-fleet-to-oversee-ballistic-missile-submarines-nuclear-facilities/",
+      "published": "Thu, 10 Dec 2026 19:41:56 +0000",
+      "source": "Military Times",
+      "categories": [
+        "deployment",
+        "conflict"
+      ]
+    },
+    {
+      "title": "U.S. Navy Establishes 9th Fleet to Command Strategic Nuclear Deterrence Forces",
+      "link": "https://www.navalnews.com/naval-news/2026/12/us-navy-establishes-9th-fleet-strategic-deterrence/",
+      "published": "Thu, 10 Dec 2026 21:48:27 +0000",
+      "source": "Naval News",
+      "categories": [
+        "deployment"
       ]
     },
     {
@@ -676,15 +686,6 @@
       "categories": [
         "deployment",
         "conflict"
-      ]
-    },
-    {
-      "title": "South Korea Approves Basic Acquisition Strategy for Jangbogo-N Nuclear-Powered Submarine",
-      "link": "https://www.navalnews.com/naval-news/2026/12/south-korea-approves-jangbogo-n-nuclear-submarine-strategy/",
-      "published": "Wed, 09 Dec 2026 06:29:00 +0000",
-      "source": "Naval News",
-      "categories": [
-        "deployment"
       ]
     }
   ],
@@ -840,10 +841,39 @@
   },
   "_conflict_news_refs": [
     {
-      "title": "Navy Promises to Recover More Killed in Pearl Harbor Attack, IDs 2 USS Arizona Sailors",
-      "link": "https://news.usni.org/2026/12/07/navy-promises-to-recover-more-killed-in-pearl-harbor-attack-ids-2-uss-arizona-sailors",
-      "published": "Tue, 08 Dec 2026 00:30:01 +0000",
-      "source": "USNI News",
+      "title": "Intel officer who warned leaders about deadly Kuwait attack saved his team, Congress says",
+      "link": "https://taskandpurpose.com/news/kuwait-attack-report-contradict-soldier-testimony/",
+      "published": "Thu, 10 Dec 2026 13:46:30 -0500",
+      "source": "Task & Purpose",
+      "categories": [
+        "conflict"
+      ]
+    },
+    {
+      "title": "Navy announces new 9th Fleet to lead its ballistic missile subs and ‘doomsday’ planes",
+      "link": "https://taskandpurpose.com/news/navy-9th-fleet-nuclear-submarine/",
+      "published": "Thu, 10 Dec 2026 14:08:26 -0500",
+      "source": "Task & Purpose",
+      "categories": [
+        "deployment",
+        "conflict"
+      ]
+    },
+    {
+      "title": "Navy stands up US 9th Fleet to oversee ballistic missile submarines, strategic communications",
+      "link": "https://www.defensenews.com/naval/2026/12/10/navy-stands-up-us-9th-fleet-to-oversee-ballistic-missile-submarines-nuclear-facilities/",
+      "published": "Thu, 10 Dec 2026 19:41:56 +0000",
+      "source": "Defense News",
+      "categories": [
+        "deployment",
+        "conflict"
+      ]
+    },
+    {
+      "title": "Navy stands up US 9th Fleet to oversee ballistic missile submarines, strategic communications",
+      "link": "https://www.militarytimes.com/news/your-military/2026/12/10/navy-stands-up-us-9th-fleet-to-oversee-ballistic-missile-submarines-nuclear-facilities/",
+      "published": "Thu, 10 Dec 2026 19:41:56 +0000",
+      "source": "Military Times",
       "categories": [
         "deployment",
         "conflict"
@@ -856,35 +886,6 @@
       "source": "Task & Purpose",
       "categories": [
         "exercise",
-        "conflict"
-      ]
-    },
-    {
-      "title": "Army long-range missile unit created to deploy to Europe moves to the Pacific",
-      "link": "https://taskandpurpose.com/news/army-missile-battalion-shifts-pacific/",
-      "published": "Tue, 08 Dec 2026 13:13:43 -0500",
-      "source": "Task & Purpose",
-      "categories": [
-        "conflict"
-      ]
-    },
-    {
-      "title": "U.S. Navy Accelerates SSN(X) Next Generation Nuclear Attack Submarine Program",
-      "link": "https://www.navalnews.com/naval-news/2026/12/us-navy-accelerates-ssnx-attack-submarine-program/",
-      "published": "Tue, 08 Dec 2026 16:44:32 +0000",
-      "source": "Naval News",
-      "categories": [
-        "deployment",
-        "conflict"
-      ]
-    },
-    {
-      "title": "Non-deployed Strike Groups See More Sailor Suicide Attempts in 2026, Say Navy Stats",
-      "link": "https://news.usni.org/2026/12/08/non-deployed-strike-groups-see-more-sailor-suicide-attempts-in-2026-say-navy-stats",
-      "published": "Tue, 08 Dec 2026 22:26:21 +0000",
-      "source": "USNI News",
-      "categories": [
-        "deployment",
         "conflict"
       ]
     }
@@ -909,40 +910,21 @@
         "deployment",
         "exercise"
       ]
-    },
-    {
-      "title": "Romania joins Germany in buying air-defense tech for Black Sea operations",
-      "link": "https://www.defensenews.com/global/europe/2026/12/09/romania-joins-germany-in-buying-air-defense-tech-for-black-sea-operations/",
-      "published": "Wed, 09 Dec 2026 12:17:16 +0000",
-      "source": "Defense News",
-      "categories": [
-        "exercise"
-      ]
-    },
-    {
-      "title": "US Navy successfully tests new missile launcher to boost NATO’s power at sea",
-      "link": "https://www.defensenews.com/industry/techwatch/2026/12/09/us-navy-successfully-tests-new-missile-launcher-to-boost-natos-power-at-sea/",
-      "published": "Wed, 09 Dec 2026 14:35:14 +0000",
-      "source": "Defense News",
-      "categories": [
-        "exercise",
-        "conflict"
-      ]
     }
   ],
   "_threat_indicators": {
-    "deployment_articles": 19,
+    "deployment_articles": 15,
     "conflict_articles": 9,
-    "exercise_articles": 4,
+    "exercise_articles": 2,
     "total_articles": 50,
-    "computed_at": "2026-12-10T08:37:21.322014+00:00",
+    "computed_at": "2026-12-11T02:05:27.285547+00:00",
     "manual_override": "DEFCON_2",
     "breaking_events": [
-      "[Task & Purpose] Tracking America’s latest conflict: The Iran war timeline",
-      "[USNI News] USNI News Fleet and Marine Tracker: Dec. 7, 2026",
-      "[USNI News] UPDATED: USS Zumwalt Back to Navy After 3 Year Modernization",
-      "[Task & Purpose] F-16 that crashed in Strait of Hormuz went down after ‘incorrect targeting’ by another US aircraft",
-      "[USNI News] Navy Promises to Recover More Killed in Pearl Harbor Attack, IDs 2 USS Arizona Sailors"
+      "[Defense News] BAE wins 10-year, £3.85 billion contract to sustain UK’s Typhoon fleet",
+      "[Naval News] Hanwha Ocean, Lockheed Martin, and ONEX Team Up for Future Hellenic Navy Submarines",
+      "[Defense News] Elbit Systems sells UK drone engine plant following years of anti-Israel protests",
+      "[Task & Purpose] Intel officer who warned leaders about deadly Kuwait attack saved his team, Congress says",
+      "[Task & Purpose] Navy announces new 9th Fleet to lead its ballistic missile subs and ‘doomsday’ planes"
     ]
   },
   "ground_intel": {
@@ -953,12 +935,12 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-10T08:37:21.322049+00:00",
+    "last_successful_update": "2026-12-11T02:05:27.285584+00:00",
     "article_count": 50,
-    "categorized_count": 25,
-    "freshest_source": "Task & Purpose",
-    "freshest_title": "Tracking America’s latest conflict: The Iran war timeline",
-    "freshest_published": "Mon, 07 Dec 2026 07:03:20 -0500"
+    "categorized_count": 19,
+    "freshest_source": "Defense News",
+    "freshest_title": "BAE wins 10-year, £3.85 billion contract to sustain UK’s Typhoon fleet",
+    "freshest_published": "Fri, 11 Dec 2026 00:01:00 +0000"
   },
   "_firms_hotspots": []
 }
