@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-11T02:05:29Z",
-  "version": 3259,
+  "generated_utc": "2026-12-11T18:44:53Z",
+  "version": 3260,
   "breaking_alert": "Defense News: BAE wins 10-year, £3.85 billion contract to sustain UK’s Typhoon fleet",
   "naval_deployments": [
     {
@@ -603,19 +603,66 @@
       ]
     },
     {
-      "title": "Hanwha Ocean, Lockheed Martin, and ONEX Team Up for Future Hellenic Navy Submarines",
-      "link": "https://www.navalnews.com/naval-news/2026/12/hanwha-ocean-lockheed-martin-onex-hellenic-navy-submarines/",
-      "published": "Thu, 10 Dec 2026 08:41:49 +0000",
+      "title": "France Launches NCM Mk2 Naval Cruise Missile Program with MBDA",
+      "link": "https://www.navalnews.com/naval-news/2026/12/france-launches-ncm-mk2-naval-cruise-missile-mbda/",
+      "published": "Fri, 11 Dec 2026 09:28:10 +0000",
+      "source": "Naval News",
+      "categories": [
+        "deployment",
+        "conflict"
+      ]
+    },
+    {
+      "title": "Naval Group Pitches 2030 FDI Delivery Slot to Belgium as ASWF Delays Mount",
+      "link": "https://www.navalnews.com/features/2026/12/naval-group-pitches-fdi-frigate-belgium-2030/",
+      "published": "Fri, 11 Dec 2026 10:42:27 +0000",
       "source": "Naval News",
       "categories": [
         "deployment"
       ]
     },
     {
-      "title": "Elbit Systems sells UK drone engine plant following years of anti-Israel protests",
-      "link": "https://www.defensenews.com/global/europe/2026/12/10/elbit-systems-sells-uk-drone-engine-plant-following-years-of-anti-israel-protests/",
-      "published": "Thu, 10 Dec 2026 12:27:33 +0000",
+      "title": "Congress moves to restrict Hegseth’s travel spending without investigation of Iran school bombing, boat strikes",
+      "link": "https://www.militarytimes.com/news/pentagon-congress/2026/12/11/congress-moves-to-restrict-hegseths-travel-spending-without-investigation-of-iran-school-bombing-boat-strikes/",
+      "published": "Fri, 11 Dec 2026 12:00:00 +0000",
+      "source": "Military Times",
+      "categories": [
+        "deployment",
+        "conflict"
+      ]
+    },
+    {
+      "title": "Estonia selects CSG to build nation’s explosives plant",
+      "link": "https://www.defensenews.com/global/europe/2026/12/11/estonia-selects-csg-to-build-nations-explosives-plant/",
+      "published": "Fri, 11 Dec 2026 12:36:16 +0000",
       "source": "Defense News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "Replacing Trump-class battleships with destroyers would save $66 billion: CBO",
+      "link": "https://www.defensenews.com/naval/2026/12/11/replacing-trump-class-battleships-with-destroyers-would-save-66-billion-cbo/",
+      "published": "Fri, 11 Dec 2026 15:02:41 +0000",
+      "source": "Defense News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "Replacing Trump-class battleships with destroyers would save $66 billion: CBO",
+      "link": "https://www.militarytimes.com/news/2026/12/11/replacing-trump-class-battleships-with-destroyers-would-save-66-billion-cbo/",
+      "published": "Fri, 11 Dec 2026 15:02:41 +0000",
+      "source": "Military Times",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "Hanwha Ocean, Lockheed Martin, and ONEX Team Up for Future Hellenic Navy Submarines",
+      "link": "https://www.navalnews.com/naval-news/2026/12/hanwha-ocean-lockheed-martin-onex-hellenic-navy-submarines/",
+      "published": "Thu, 10 Dec 2026 08:41:49 +0000",
+      "source": "Naval News",
       "categories": [
         "deployment"
       ]
@@ -637,55 +684,6 @@
       "source": "USNI News",
       "categories": [
         "deployment"
-      ]
-    },
-    {
-      "title": "Navy stands up US 9th Fleet to oversee ballistic missile submarines, strategic communications",
-      "link": "https://www.defensenews.com/naval/2026/12/10/navy-stands-up-us-9th-fleet-to-oversee-ballistic-missile-submarines-nuclear-facilities/",
-      "published": "Thu, 10 Dec 2026 19:41:56 +0000",
-      "source": "Defense News",
-      "categories": [
-        "deployment",
-        "conflict"
-      ]
-    },
-    {
-      "title": "Navy stands up US 9th Fleet to oversee ballistic missile submarines, strategic communications",
-      "link": "https://www.militarytimes.com/news/your-military/2026/12/10/navy-stands-up-us-9th-fleet-to-oversee-ballistic-missile-submarines-nuclear-facilities/",
-      "published": "Thu, 10 Dec 2026 19:41:56 +0000",
-      "source": "Military Times",
-      "categories": [
-        "deployment",
-        "conflict"
-      ]
-    },
-    {
-      "title": "U.S. Navy Establishes 9th Fleet to Command Strategic Nuclear Deterrence Forces",
-      "link": "https://www.navalnews.com/naval-news/2026/12/us-navy-establishes-9th-fleet-strategic-deterrence/",
-      "published": "Thu, 10 Dec 2026 21:48:27 +0000",
-      "source": "Naval News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "Carrier USS George Washington Drills Near Japan Following Middle East Deployment",
-      "link": "https://news.usni.org/2026/12/08/carrier-uss-george-washington-drills-near-japan-following-middle-east-deployment",
-      "published": "Tue, 08 Dec 2026 19:54:27 +0000",
-      "source": "USNI News",
-      "categories": [
-        "deployment",
-        "exercise"
-      ]
-    },
-    {
-      "title": "Non-deployed Strike Groups See More Sailor Suicide Attempts in 2026, Say Navy Stats",
-      "link": "https://news.usni.org/2026/12/08/non-deployed-strike-groups-see-more-sailor-suicide-attempts-in-2026-say-navy-stats",
-      "published": "Tue, 08 Dec 2026 22:26:21 +0000",
-      "source": "USNI News",
-      "categories": [
-        "deployment",
-        "conflict"
       ]
     }
   ],
@@ -841,38 +839,28 @@
   },
   "_conflict_news_refs": [
     {
-      "title": "Intel officer who warned leaders about deadly Kuwait attack saved his team, Congress says",
-      "link": "https://taskandpurpose.com/news/kuwait-attack-report-contradict-soldier-testimony/",
-      "published": "Thu, 10 Dec 2026 13:46:30 -0500",
-      "source": "Task & Purpose",
-      "categories": [
-        "conflict"
-      ]
-    },
-    {
-      "title": "Navy announces new 9th Fleet to lead its ballistic missile subs and ‘doomsday’ planes",
-      "link": "https://taskandpurpose.com/news/navy-9th-fleet-nuclear-submarine/",
-      "published": "Thu, 10 Dec 2026 14:08:26 -0500",
-      "source": "Task & Purpose",
+      "title": "France Launches NCM Mk2 Naval Cruise Missile Program with MBDA",
+      "link": "https://www.navalnews.com/naval-news/2026/12/france-launches-ncm-mk2-naval-cruise-missile-mbda/",
+      "published": "Fri, 11 Dec 2026 09:28:10 +0000",
+      "source": "Naval News",
       "categories": [
         "deployment",
         "conflict"
       ]
     },
     {
-      "title": "Navy stands up US 9th Fleet to oversee ballistic missile submarines, strategic communications",
-      "link": "https://www.defensenews.com/naval/2026/12/10/navy-stands-up-us-9th-fleet-to-oversee-ballistic-missile-submarines-nuclear-facilities/",
-      "published": "Thu, 10 Dec 2026 19:41:56 +0000",
+      "title": "Rheinmetall unveils missile vehicle for Germany’s revived Army air defense branch",
+      "link": "https://www.defensenews.com/global/europe/2026/12/11/rheinmetall-unveils-missile-vehicle-for-germanys-revived-army-air-defense-branch/",
+      "published": "Fri, 11 Dec 2026 10:22:09 +0000",
       "source": "Defense News",
       "categories": [
-        "deployment",
         "conflict"
       ]
     },
     {
-      "title": "Navy stands up US 9th Fleet to oversee ballistic missile submarines, strategic communications",
-      "link": "https://www.militarytimes.com/news/your-military/2026/12/10/navy-stands-up-us-9th-fleet-to-oversee-ballistic-missile-submarines-nuclear-facilities/",
-      "published": "Thu, 10 Dec 2026 19:41:56 +0000",
+      "title": "Congress moves to restrict Hegseth’s travel spending without investigation of Iran school bombing, boat strikes",
+      "link": "https://www.militarytimes.com/news/pentagon-congress/2026/12/11/congress-moves-to-restrict-hegseths-travel-spending-without-investigation-of-iran-school-bombing-boat-strikes/",
+      "published": "Fri, 11 Dec 2026 12:00:00 +0000",
       "source": "Military Times",
       "categories": [
         "deployment",
@@ -880,25 +868,32 @@
       ]
     },
     {
-      "title": "Retired Army colonel recognized as ‘lynchpin’ of an operation during the US invasion of Panama",
-      "link": "https://taskandpurpose.com/news/retired-army-bronze-star-invasion-panama/",
-      "published": "Tue, 08 Dec 2026 08:00:00 -0500",
-      "source": "Task & Purpose",
+      "title": "German parliament approves €3 billion in military purchases, mostly Patriot missiles",
+      "link": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles/",
+      "published": "Fri, 11 Dec 2026 16:07:28 +0000",
+      "source": "Defense News",
       "categories": [
-        "exercise",
+        "conflict"
+      ]
+    },
+    {
+      "title": "PLA Showcases New Hypersonic, Ballistic Missiles at Chinese Air Show",
+      "link": "https://news.usni.org/2026/12/11/pla-showcases-new-hypersonic-ballistic-missiles-at-chinese-air-show",
+      "published": "Fri, 11 Dec 2026 16:45:35 +0000",
+      "source": "USNI News",
+      "categories": [
         "conflict"
       ]
     }
   ],
   "_exercise_news_refs": [
     {
-      "title": "Retired Army colonel recognized as ‘lynchpin’ of an operation during the US invasion of Panama",
-      "link": "https://taskandpurpose.com/news/retired-army-bronze-star-invasion-panama/",
-      "published": "Tue, 08 Dec 2026 08:00:00 -0500",
-      "source": "Task & Purpose",
+      "title": "Court blocks punishment of Senator Mark Kelly over troop remarks",
+      "link": "https://www.militarytimes.com/news/pentagon-congress/2026/12/11/court-blocks-punishment-of-senator-mark-kelly-over-troop-remarks/",
+      "published": "Fri, 11 Dec 2026 16:34:28 +0000",
+      "source": "Military Times",
       "categories": [
-        "exercise",
-        "conflict"
+        "exercise"
       ]
     },
     {
@@ -914,17 +909,17 @@
   ],
   "_threat_indicators": {
     "deployment_articles": 15,
-    "conflict_articles": 9,
+    "conflict_articles": 10,
     "exercise_articles": 2,
     "total_articles": 50,
-    "computed_at": "2026-12-11T02:05:27.285547+00:00",
+    "computed_at": "2026-12-11T18:44:50.280037+00:00",
     "manual_override": "DEFCON_2",
     "breaking_events": [
       "[Defense News] BAE wins 10-year, £3.85 billion contract to sustain UK’s Typhoon fleet",
-      "[Naval News] Hanwha Ocean, Lockheed Martin, and ONEX Team Up for Future Hellenic Navy Submarines",
-      "[Defense News] Elbit Systems sells UK drone engine plant following years of anti-Israel protests",
-      "[Task & Purpose] Intel officer who warned leaders about deadly Kuwait attack saved his team, Congress says",
-      "[Task & Purpose] Navy announces new 9th Fleet to lead its ballistic missile subs and ‘doomsday’ planes"
+      "[Naval News] France Launches NCM Mk2 Naval Cruise Missile Program with MBDA",
+      "[Defense News] Rheinmetall unveils missile vehicle for Germany’s revived Army air defense branch",
+      "[Naval News] Naval Group Pitches 2030 FDI Delivery Slot to Belgium as ASWF Delays Mount",
+      "[Military Times] Congress moves to restrict Hegseth’s travel spending without investigation of Iran school bombing, boat strikes"
     ]
   },
   "ground_intel": {
@@ -935,9 +930,9 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-11T02:05:27.285584+00:00",
+    "last_successful_update": "2026-12-11T18:44:50.280067+00:00",
     "article_count": 50,
-    "categorized_count": 19,
+    "categorized_count": 21,
     "freshest_source": "Defense News",
     "freshest_title": "BAE wins 10-year, £3.85 billion contract to sustain UK’s Typhoon fleet",
     "freshest_published": "Fri, 11 Dec 2026 00:01:00 +0000"
