@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-11T18:44:53Z",
-  "version": 3260,
+  "generated_utc": "2026-12-12T09:57:57Z",
+  "version": 3261,
   "breaking_alert": "Defense News: BAE wins 10-year, £3.85 billion contract to sustain UK’s Typhoon fleet",
   "naval_deployments": [
     {
@@ -622,16 +622,6 @@
       ]
     },
     {
-      "title": "Congress moves to restrict Hegseth’s travel spending without investigation of Iran school bombing, boat strikes",
-      "link": "https://www.militarytimes.com/news/pentagon-congress/2026/12/11/congress-moves-to-restrict-hegseths-travel-spending-without-investigation-of-iran-school-bombing-boat-strikes/",
-      "published": "Fri, 11 Dec 2026 12:00:00 +0000",
-      "source": "Military Times",
-      "categories": [
-        "deployment",
-        "conflict"
-      ]
-    },
-    {
       "title": "Estonia selects CSG to build nation’s explosives plant",
       "link": "https://www.defensenews.com/global/europe/2026/12/11/estonia-selects-csg-to-build-nations-explosives-plant/",
       "published": "Fri, 11 Dec 2026 12:36:16 +0000",
@@ -650,10 +640,20 @@
       ]
     },
     {
-      "title": "Replacing Trump-class battleships with destroyers would save $66 billion: CBO",
-      "link": "https://www.militarytimes.com/news/2026/12/11/replacing-trump-class-battleships-with-destroyers-would-save-66-billion-cbo/",
-      "published": "Fri, 11 Dec 2026 15:02:41 +0000",
+      "title": "NORTHCOM nominee faces questions on Iran war, deadly Port Shuaiba attack",
+      "link": "https://www.militarytimes.com/news/pentagon-congress/2026/12/11/northcom-nominee-faces-questions-on-iran-war-deadly-port-shuaiba-attack/",
+      "published": "Fri, 11 Dec 2026 21:58:14 +0000",
       "source": "Military Times",
+      "categories": [
+        "deployment",
+        "conflict"
+      ]
+    },
+    {
+      "title": "USS George Washington Returns to Japan After Nearly 7-month Patrol",
+      "link": "https://news.usni.org/2026/12/11/uss-george-washington-returns-to-japan-after-nearly-7-month-patrol",
+      "published": "Sat, 12 Dec 2026 00:01:06 +0000",
+      "source": "USNI News",
       "categories": [
         "deployment"
       ]
@@ -858,16 +858,6 @@
       ]
     },
     {
-      "title": "Congress moves to restrict Hegseth’s travel spending without investigation of Iran school bombing, boat strikes",
-      "link": "https://www.militarytimes.com/news/pentagon-congress/2026/12/11/congress-moves-to-restrict-hegseths-travel-spending-without-investigation-of-iran-school-bombing-boat-strikes/",
-      "published": "Fri, 11 Dec 2026 12:00:00 +0000",
-      "source": "Military Times",
-      "categories": [
-        "deployment",
-        "conflict"
-      ]
-    },
-    {
       "title": "German parliament approves €3 billion in military purchases, mostly Patriot missiles",
       "link": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles/",
       "published": "Fri, 11 Dec 2026 16:07:28 +0000",
@@ -884,6 +874,16 @@
       "categories": [
         "conflict"
       ]
+    },
+    {
+      "title": "NORTHCOM nominee faces questions on Iran war, deadly Port Shuaiba attack",
+      "link": "https://www.militarytimes.com/news/pentagon-congress/2026/12/11/northcom-nominee-faces-questions-on-iran-war-deadly-port-shuaiba-attack/",
+      "published": "Fri, 11 Dec 2026 21:58:14 +0000",
+      "source": "Military Times",
+      "categories": [
+        "deployment",
+        "conflict"
+      ]
     }
   ],
   "_exercise_news_refs": [
@@ -897,29 +897,37 @@
       ]
     },
     {
-      "title": "Carrier USS George Washington Drills Near Japan Following Middle East Deployment",
-      "link": "https://news.usni.org/2026/12/08/carrier-uss-george-washington-drills-near-japan-following-middle-east-deployment",
-      "published": "Tue, 08 Dec 2026 19:54:27 +0000",
-      "source": "USNI News",
+      "title": "Adversary drone cooperation expands amid new, higher casualty numbers",
+      "link": "https://www.defensenews.com/opinion/2026/12/11/adversary-drone-cooperation-expands-amid-new-higher-casualty-numbers/",
+      "published": "Fri, 11 Dec 2026 21:01:42 +0000",
+      "source": "Defense News",
       "categories": [
-        "deployment",
+        "exercise"
+      ]
+    },
+    {
+      "title": "Adversary drone cooperation expands amid new, higher casualty numbers",
+      "link": "https://www.militarytimes.com/opinion/2026/12/11/adversary-drone-cooperation-expands-amid-new-higher-casualty-numbers/",
+      "published": "Fri, 11 Dec 2026 21:01:42 +0000",
+      "source": "Military Times",
+      "categories": [
         "exercise"
       ]
     }
   ],
   "_threat_indicators": {
-    "deployment_articles": 15,
+    "deployment_articles": 13,
     "conflict_articles": 10,
-    "exercise_articles": 2,
+    "exercise_articles": 3,
     "total_articles": 50,
-    "computed_at": "2026-12-11T18:44:50.280037+00:00",
+    "computed_at": "2026-12-12T09:57:54.973204+00:00",
     "manual_override": "DEFCON_2",
     "breaking_events": [
       "[Defense News] BAE wins 10-year, £3.85 billion contract to sustain UK’s Typhoon fleet",
       "[Naval News] France Launches NCM Mk2 Naval Cruise Missile Program with MBDA",
       "[Defense News] Rheinmetall unveils missile vehicle for Germany’s revived Army air defense branch",
       "[Naval News] Naval Group Pitches 2030 FDI Delivery Slot to Belgium as ASWF Delays Mount",
-      "[Military Times] Congress moves to restrict Hegseth’s travel spending without investigation of Iran school bombing, boat strikes"
+      "[Defense News] Estonia selects CSG to build nation’s explosives plant"
     ]
   },
   "ground_intel": {
@@ -930,9 +938,9 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-11T18:44:50.280067+00:00",
+    "last_successful_update": "2026-12-12T09:57:54.973248+00:00",
     "article_count": 50,
-    "categorized_count": 21,
+    "categorized_count": 22,
     "freshest_source": "Defense News",
     "freshest_title": "BAE wins 10-year, £3.85 billion contract to sustain UK’s Typhoon fleet",
     "freshest_published": "Fri, 11 Dec 2026 00:01:00 +0000"
