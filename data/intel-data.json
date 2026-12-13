@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-12T09:57:57Z",
-  "version": 3261,
+  "generated_utc": "2026-12-13T01:44:02Z",
+  "version": 3262,
   "breaking_alert": "Defense News: BAE wins 10-year, £3.85 billion contract to sustain UK’s Typhoon fleet",
   "naval_deployments": [
     {
@@ -659,29 +659,28 @@
       ]
     },
     {
-      "title": "Hanwha Ocean, Lockheed Martin, and ONEX Team Up for Future Hellenic Navy Submarines",
-      "link": "https://www.navalnews.com/naval-news/2026/12/hanwha-ocean-lockheed-martin-onex-hellenic-navy-submarines/",
-      "published": "Thu, 10 Dec 2026 08:41:49 +0000",
+      "title": "USS Montana Operates Torpedo-Tube Launched TETRA ROV in Western Pacific",
+      "link": "https://www.navalnews.com/naval-news/2026/12/uss-montana-operates-tetra-rov-western-pacific/",
+      "published": "Sat, 12 Dec 2026 20:52:55 +0000",
       "source": "Naval News",
       "categories": [
         "deployment"
       ]
     },
     {
-      "title": "Navy announces new 9th Fleet to lead its ballistic missile subs and ‘doomsday’ planes",
-      "link": "https://taskandpurpose.com/news/navy-9th-fleet-nuclear-submarine/",
-      "published": "Thu, 10 Dec 2026 14:08:26 -0500",
-      "source": "Task & Purpose",
+      "title": "US Naval Academy’s goat mascot began with a taxidermied pet",
+      "link": "https://www.militarytimes.com/news/your-military/2026/12/12/us-naval-academys-goat-mascot-began-with-a-taxidermied-pet/",
+      "published": "Sat, 12 Dec 2026 23:19:15 +0000",
+      "source": "Military Times",
       "categories": [
-        "deployment",
-        "conflict"
+        "deployment"
       ]
     },
     {
-      "title": "CNO Caudle Announces Creation of U.S. 9th Fleet",
-      "link": "https://news.usni.org/2026/12/10/cno-caudle-announces-creation-of-u-s-9th-fleet",
-      "published": "Thu, 10 Dec 2026 17:00:40 +0000",
-      "source": "USNI News",
+      "title": "Hanwha Ocean, Lockheed Martin, and ONEX Team Up for Future Hellenic Navy Submarines",
+      "link": "https://www.navalnews.com/naval-news/2026/12/hanwha-ocean-lockheed-martin-onex-hellenic-navy-submarines/",
+      "published": "Thu, 10 Dec 2026 08:41:49 +0000",
+      "source": "Naval News",
       "categories": [
         "deployment"
       ]
@@ -888,15 +887,6 @@
   ],
   "_exercise_news_refs": [
     {
-      "title": "Court blocks punishment of Senator Mark Kelly over troop remarks",
-      "link": "https://www.militarytimes.com/news/pentagon-congress/2026/12/11/court-blocks-punishment-of-senator-mark-kelly-over-troop-remarks/",
-      "published": "Fri, 11 Dec 2026 16:34:28 +0000",
-      "source": "Military Times",
-      "categories": [
-        "exercise"
-      ]
-    },
-    {
       "title": "Adversary drone cooperation expands amid new, higher casualty numbers",
       "link": "https://www.defensenews.com/opinion/2026/12/11/adversary-drone-cooperation-expands-amid-new-higher-casualty-numbers/",
       "published": "Fri, 11 Dec 2026 21:01:42 +0000",
@@ -904,23 +894,14 @@
       "categories": [
         "exercise"
       ]
-    },
-    {
-      "title": "Adversary drone cooperation expands amid new, higher casualty numbers",
-      "link": "https://www.militarytimes.com/opinion/2026/12/11/adversary-drone-cooperation-expands-amid-new-higher-casualty-numbers/",
-      "published": "Fri, 11 Dec 2026 21:01:42 +0000",
-      "source": "Military Times",
-      "categories": [
-        "exercise"
-      ]
     }
   ],
   "_threat_indicators": {
-    "deployment_articles": 13,
+    "deployment_articles": 15,
     "conflict_articles": 10,
-    "exercise_articles": 3,
+    "exercise_articles": 1,
     "total_articles": 50,
-    "computed_at": "2026-12-12T09:57:54.973204+00:00",
+    "computed_at": "2026-12-13T01:44:00.140188+00:00",
     "manual_override": "DEFCON_2",
     "breaking_events": [
       "[Defense News] BAE wins 10-year, £3.85 billion contract to sustain UK’s Typhoon fleet",
@@ -938,7 +919,7 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-12T09:57:54.973248+00:00",
+    "last_successful_update": "2026-12-13T01:44:00.140234+00:00",
     "article_count": 50,
     "categorized_count": 22,
     "freshest_source": "Defense News",
