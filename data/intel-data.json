@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-13T01:44:02Z",
-  "version": 3262,
+  "generated_utc": "2026-12-13T15:06:54Z",
+  "version": 3263,
   "breaking_alert": "Defense News: BAE wins 10-year, £3.85 billion contract to sustain UK’s Typhoon fleet",
   "naval_deployments": [
     {
@@ -901,7 +901,7 @@
     "conflict_articles": 10,
     "exercise_articles": 1,
     "total_articles": 50,
-    "computed_at": "2026-12-13T01:44:00.140188+00:00",
+    "computed_at": "2026-12-13T15:06:49.365604+00:00",
     "manual_override": "DEFCON_2",
     "breaking_events": [
       "[Defense News] BAE wins 10-year, £3.85 billion contract to sustain UK’s Typhoon fleet",
@@ -919,7 +919,7 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-13T01:44:00.140234+00:00",
+    "last_successful_update": "2026-12-13T15:06:49.365650+00:00",
     "article_count": 50,
     "categorized_count": 22,
     "freshest_source": "Defense News",
