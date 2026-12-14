@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-13T15:06:54Z",
-  "version": 3263,
+  "generated_utc": "2026-12-14T05:57:08Z",
+  "version": 3264,
   "breaking_alert": "Defense News: BAE wins 10-year, £3.85 billion contract to sustain UK’s Typhoon fleet",
   "naval_deployments": [
     {
@@ -640,16 +640,6 @@
       ]
     },
     {
-      "title": "NORTHCOM nominee faces questions on Iran war, deadly Port Shuaiba attack",
-      "link": "https://www.militarytimes.com/news/pentagon-congress/2026/12/11/northcom-nominee-faces-questions-on-iran-war-deadly-port-shuaiba-attack/",
-      "published": "Fri, 11 Dec 2026 21:58:14 +0000",
-      "source": "Military Times",
-      "categories": [
-        "deployment",
-        "conflict"
-      ]
-    },
-    {
       "title": "USS George Washington Returns to Japan After Nearly 7-month Patrol",
       "link": "https://news.usni.org/2026/12/11/uss-george-washington-returns-to-japan-after-nearly-7-month-patrol",
       "published": "Sat, 12 Dec 2026 00:01:06 +0000",
@@ -683,6 +673,16 @@
       "source": "Naval News",
       "categories": [
         "deployment"
+      ]
+    },
+    {
+      "title": "Navy announces new 9th Fleet to lead its ballistic missile subs and ‘doomsday’ planes",
+      "link": "https://taskandpurpose.com/news/navy-9th-fleet-nuclear-submarine/",
+      "published": "Thu, 10 Dec 2026 14:08:26 -0500",
+      "source": "Task & Purpose",
+      "categories": [
+        "deployment",
+        "conflict"
       ]
     }
   ],
@@ -875,12 +875,11 @@
       ]
     },
     {
-      "title": "NORTHCOM nominee faces questions on Iran war, deadly Port Shuaiba attack",
-      "link": "https://www.militarytimes.com/news/pentagon-congress/2026/12/11/northcom-nominee-faces-questions-on-iran-war-deadly-port-shuaiba-attack/",
-      "published": "Fri, 11 Dec 2026 21:58:14 +0000",
-      "source": "Military Times",
+      "title": "U.S. Forces Kill 2 in Strike on Suspected Narco Boat in Eastern Pacific",
+      "link": "https://news.usni.org/2026/12/11/u-s-forces-kill-2-in-strike-on-suspected-narco-boat-in-eastern-pacific",
+      "published": "Fri, 11 Dec 2026 22:12:57 +0000",
+      "source": "USNI News",
       "categories": [
-        "deployment",
         "conflict"
       ]
     }
@@ -897,11 +896,11 @@
     }
   ],
   "_threat_indicators": {
-    "deployment_articles": 15,
-    "conflict_articles": 10,
+    "deployment_articles": 14,
+    "conflict_articles": 9,
     "exercise_articles": 1,
     "total_articles": 50,
-    "computed_at": "2026-12-13T15:06:49.365604+00:00",
+    "computed_at": "2026-12-14T05:57:05.435290+00:00",
     "manual_override": "DEFCON_2",
     "breaking_events": [
       "[Defense News] BAE wins 10-year, £3.85 billion contract to sustain UK’s Typhoon fleet",
@@ -919,9 +918,9 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-13T15:06:49.365650+00:00",
+    "last_successful_update": "2026-12-14T05:57:05.435338+00:00",
     "article_count": 50,
-    "categorized_count": 22,
+    "categorized_count": 21,
     "freshest_source": "Defense News",
     "freshest_title": "BAE wins 10-year, £3.85 billion contract to sustain UK’s Typhoon fleet",
     "freshest_published": "Fri, 11 Dec 2026 00:01:00 +0000"
