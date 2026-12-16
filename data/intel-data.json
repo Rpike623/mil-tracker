@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-15T19:53:05Z",
-  "version": 3266,
+  "generated_utc": "2026-12-16T09:00:15Z",
+  "version": 3267,
   "breaking_alert": "USNI News: PLA Showcases New Hypersonic, Ballistic Missiles at Chinese Air Show",
   "naval_deployments": [
     {
@@ -639,29 +639,10 @@
       ]
     },
     {
-      "title": "In a first, YFQ-44 Fury fires missile at live target",
-      "link": "https://www.militarytimes.com/news/your-military/2026/12/14/in-a-first-yfq-44-fury-fires-missile-at-live-target/",
-      "published": "Mon, 14 Dec 2026 21:58:37 +0000",
-      "source": "Military Times",
-      "categories": [
-        "deployment",
-        "conflict"
-      ]
-    },
-    {
       "title": "USS George Washington Returns to Japan After Nearly 7-month Patrol",
       "link": "https://news.usni.org/2026/12/11/uss-george-washington-returns-to-japan-after-nearly-7-month-patrol",
       "published": "Sat, 12 Dec 2026 00:01:06 +0000",
       "source": "USNI News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "USS Montana Operates Torpedo-Tube Launched TETRA ROV in Western Pacific",
-      "link": "https://www.navalnews.com/naval-news/2026/12/uss-montana-operates-tetra-rov-western-pacific/",
-      "published": "Sat, 12 Dec 2026 20:52:55 +0000",
-      "source": "Naval News",
       "categories": [
         "deployment"
       ]
@@ -683,6 +664,24 @@
       "categories": [
         "deployment",
         "conflict"
+      ]
+    },
+    {
+      "title": "Navy carrier groups are in crisis. We want to hear from you about what you’re facing",
+      "link": "https://taskandpurpose.com/news/navy-carrier-mental-health-reporting-call-to-action/",
+      "published": "Tue, 15 Dec 2026 11:45:32 -0500",
+      "source": "Task & Purpose",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "Anduril, Palantir, and SpaceX Win U.S. Contract to Orchestrate Mixed Unmanned Fleets",
+      "link": "https://www.navalnews.com/naval-news/2026/12/us-diu-autonomous-vehicle-orchestrator-winners/",
+      "published": "Tue, 15 Dec 2026 11:58:00 +0000",
+      "source": "Naval News",
+      "categories": [
+        "deployment"
       ]
     }
   ],
@@ -856,29 +855,29 @@
       ]
     },
     {
-      "title": "In a first, YFQ-44 Fury fires missile at live target",
-      "link": "https://www.militarytimes.com/news/your-military/2026/12/14/in-a-first-yfq-44-fury-fires-missile-at-live-target/",
-      "published": "Mon, 14 Dec 2026 21:58:37 +0000",
-      "source": "Military Times",
+      "title": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
+      "link": "https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses/",
+      "published": "Tue, 15 Dec 2026 08:52:47 +0000",
+      "source": "Defense News",
+      "categories": [
+        "conflict"
+      ]
+    },
+    {
+      "title": "Kongsberg’s NSM-SL Submarine Cruise Missile Takes Shape as Spain Assumes Solo Funding",
+      "link": "https://www.navalnews.com/naval-news/2026/12/kongsberg-nsm-sl-submarine-cruise-missile-spain-solo-funding/",
+      "published": "Tue, 15 Dec 2026 09:32:13 +0000",
+      "source": "Naval News",
       "categories": [
         "deployment",
         "conflict"
       ]
     },
     {
-      "title": "Japan Completes Type 12 Anti-Ship Missile Firing Tests Near Iwo Jima",
-      "link": "https://www.navalnews.com/naval-news/2026/12/japan-completes-ship-launched-upgraded-type-12-tests/",
-      "published": "Sat, 12 Dec 2026 09:30:34 +0000",
+      "title": "South Korea Approves Additional Haeryong Land Attack Missiles for FFX Frigates",
+      "link": "https://www.navalnews.com/naval-news/2026/12/south-korea-approves-additional-haeryong-land-attack-missiles-for-ffx-frigates/",
+      "published": "Tue, 15 Dec 2026 21:56:00 +0000",
       "source": "Naval News",
-      "categories": [
-        "conflict"
-      ]
-    },
-    {
-      "title": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
-      "link": "https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses/",
-      "published": "Tue, 15 Dec 2026 08:52:47 +0000",
-      "source": "Defense News",
       "categories": [
         "conflict"
       ]
@@ -902,14 +901,23 @@
       "categories": [
         "exercise"
       ]
+    },
+    {
+      "title": "U.S., Philippines Wrap South China Sea Exercise with Reduced American Footprint",
+      "link": "https://news.usni.org/2026/12/15/u-s-philippines-wrap-south-china-sea-exercise-with-reduced-american-footprint",
+      "published": "Tue, 15 Dec 2026 21:25:36 +0000",
+      "source": "USNI News",
+      "categories": [
+        "exercise"
+      ]
     }
   ],
   "_threat_indicators": {
     "deployment_articles": 14,
-    "conflict_articles": 6,
-    "exercise_articles": 2,
+    "conflict_articles": 5,
+    "exercise_articles": 3,
     "total_articles": 50,
-    "computed_at": "2026-12-15T19:53:00.569584+00:00",
+    "computed_at": "2026-12-16T08:59:54.801602+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
       "[USNI News] PLA Showcases New Hypersonic, Ballistic Missiles at Chinese Air Show",
@@ -927,9 +935,9 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-15T19:53:00.569622+00:00",
+    "last_successful_update": "2026-12-16T08:59:54.801639+00:00",
     "article_count": 50,
-    "categorized_count": 20,
+    "categorized_count": 21,
     "freshest_source": "USNI News",
     "freshest_title": "PLA Showcases New Hypersonic, Ballistic Missiles at Chinese Air Show",
     "freshest_published": "Fri, 11 Dec 2026 16:45:35 +0000"
