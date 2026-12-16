@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-16T09:00:15Z",
-  "version": 3267,
-  "breaking_alert": "USNI News: PLA Showcases New Hypersonic, Ballistic Missiles at Chinese Air Show",
+  "generated_utc": "2026-12-16T19:17:56Z",
+  "version": 3268,
+  "breaking_alert": "USNI News: U.S. Forces Kill 2 in Strike on Suspected Narco Boat in Eastern Pacific",
   "naval_deployments": [
     {
       "name": "CSG-3 — USS Abraham Lincoln (CVN-72)",
@@ -630,28 +630,10 @@
       ]
     },
     {
-      "title": "After C-130 loss in Iran, US Air Force seeks new capability for aircraft self-rescue",
-      "link": "https://www.defensenews.com/industry/techwatch/2026/12/14/after-c-130-loss-in-iran-us-air-force-seeks-new-capability-for-aircraft-self-rescue/",
-      "published": "Mon, 14 Dec 2026 21:58:25 +0000",
-      "source": "Defense News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
       "title": "USS George Washington Returns to Japan After Nearly 7-month Patrol",
       "link": "https://news.usni.org/2026/12/11/uss-george-washington-returns-to-japan-after-nearly-7-month-patrol",
       "published": "Sat, 12 Dec 2026 00:01:06 +0000",
       "source": "USNI News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "Thales Showcases Containerized Combat Systems for Hybrid Fleets at NEDS 2026",
-      "link": "https://www.navalnews.com/naval-news/2026/12/thales-maritime-modular-capability-containerized-tacticos/",
-      "published": "Tue, 15 Dec 2026 07:00:00 +0000",
-      "source": "Naval News",
       "categories": [
         "deployment"
       ]
@@ -679,6 +661,24 @@
       "title": "Anduril, Palantir, and SpaceX Win U.S. Contract to Orchestrate Mixed Unmanned Fleets",
       "link": "https://www.navalnews.com/naval-news/2026/12/us-diu-autonomous-vehicle-orchestrator-winners/",
       "published": "Tue, 15 Dec 2026 11:58:00 +0000",
+      "source": "Naval News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "USS John Finn Returns to Japan After 11 Months",
+      "link": "https://news.usni.org/2026/12/15/uss-john-finn-returns-to-japan-after-11-months",
+      "published": "Tue, 15 Dec 2026 17:20:46 +0000",
+      "source": "USNI News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "Rolls-Royce Invests £600 Million in Submarine Reactor Facilities",
+      "link": "https://www.navalnews.com/naval-news/2026/12/rolls-royce-submarine-reactor-production-aukus/",
+      "published": "Tue, 15 Dec 2026 17:25:52 +0000",
       "source": "Naval News",
       "categories": [
         "deployment"
@@ -837,28 +837,10 @@
   },
   "_conflict_news_refs": [
     {
-      "title": "PLA Showcases New Hypersonic, Ballistic Missiles at Chinese Air Show",
-      "link": "https://news.usni.org/2026/12/11/pla-showcases-new-hypersonic-ballistic-missiles-at-chinese-air-show",
-      "published": "Fri, 11 Dec 2026 16:45:35 +0000",
-      "source": "USNI News",
-      "categories": [
-        "conflict"
-      ]
-    },
-    {
       "title": "U.S. Forces Kill 2 in Strike on Suspected Narco Boat in Eastern Pacific",
       "link": "https://news.usni.org/2026/12/11/u-s-forces-kill-2-in-strike-on-suspected-narco-boat-in-eastern-pacific",
       "published": "Fri, 11 Dec 2026 22:12:57 +0000",
       "source": "USNI News",
-      "categories": [
-        "conflict"
-      ]
-    },
-    {
-      "title": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
-      "link": "https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses/",
-      "published": "Tue, 15 Dec 2026 08:52:47 +0000",
-      "source": "Defense News",
       "categories": [
         "conflict"
       ]
@@ -881,27 +863,18 @@
       "categories": [
         "conflict"
       ]
+    },
+    {
+      "title": "How a logistics genius helped turn back the Nazi offensive in the Battle of the Bulge",
+      "link": "https://www.militarytimes.com/veterans/military-history/2026/12/16/how-a-logistics-genius-helped-turn-back-the-nazi-offensive-in-the-battle-of-the-bulge/",
+      "published": "Wed, 16 Dec 2026 17:09:42 +0000",
+      "source": "Military Times",
+      "categories": [
+        "conflict"
+      ]
     }
   ],
   "_exercise_news_refs": [
-    {
-      "title": "Japan’s JS Izumo Shows Redesigned Bow for F-35B Operations",
-      "link": "https://www.navalnews.com/naval-news/2026/12/japan-js-izumo-redesigned-bow-f-35b-operations/",
-      "published": "Mon, 14 Dec 2026 08:57:47 +0000",
-      "source": "Naval News",
-      "categories": [
-        "exercise"
-      ]
-    },
-    {
-      "title": "SCHOTTEL SPJ-S: Compact auxiliary thruster for precise manoeuvring in underwater operations",
-      "link": "https://www.navalnews.com/naval-news/2026/12/schottel-spj-s-submersible-auxiliary-thruster/",
-      "published": "Mon, 14 Dec 2026 09:31:35 +0000",
-      "source": "Naval News",
-      "categories": [
-        "exercise"
-      ]
-    },
     {
       "title": "U.S., Philippines Wrap South China Sea Exercise with Reduced American Footprint",
       "link": "https://news.usni.org/2026/12/15/u-s-philippines-wrap-south-china-sea-exercise-with-reduced-american-footprint",
@@ -913,18 +886,18 @@
     }
   ],
   "_threat_indicators": {
-    "deployment_articles": 14,
-    "conflict_articles": 5,
-    "exercise_articles": 3,
+    "deployment_articles": 18,
+    "conflict_articles": 4,
+    "exercise_articles": 1,
     "total_articles": 50,
-    "computed_at": "2026-12-16T08:59:54.801602+00:00",
+    "computed_at": "2026-12-16T19:17:54.518248+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
-      "[USNI News] PLA Showcases New Hypersonic, Ballistic Missiles at Chinese Air Show",
       "[USNI News] U.S. Forces Kill 2 in Strike on Suspected Narco Boat in Eastern Pacific",
-      "[Naval News] Japan’s JS Izumo Shows Redesigned Bow for F-35B Operations",
-      "[Naval News] SCHOTTEL SPJ-S: Compact auxiliary thruster for precise manoeuvring in underwater operations",
-      "[Task & Purpose] USS John Finn is the latest ship to come home after 11-month deployment."
+      "[Task & Purpose] USS John Finn is the latest ship to come home after 11-month deployment.",
+      "[USNI News] Royal Navy Carrier Queen Elizabeth Wraps Up 3-month Underway",
+      "[USNI News] USNI News Fleet and Marine Tracker: Dec. 14, 2026",
+      "[USNI News] UPDATED: USS Zumwalt Now in the Eastern Pacific After Panama Canal Transit"
     ]
   },
   "ground_intel": {
@@ -935,12 +908,12 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-16T08:59:54.801639+00:00",
+    "last_successful_update": "2026-12-16T19:17:54.518281+00:00",
     "article_count": 50,
-    "categorized_count": 21,
+    "categorized_count": 22,
     "freshest_source": "USNI News",
-    "freshest_title": "PLA Showcases New Hypersonic, Ballistic Missiles at Chinese Air Show",
-    "freshest_published": "Fri, 11 Dec 2026 16:45:35 +0000"
+    "freshest_title": "U.S. Forces Kill 2 in Strike on Suspected Narco Boat in Eastern Pacific",
+    "freshest_published": "Fri, 11 Dec 2026 22:12:57 +0000"
   },
   "_firms_hotspots": []
 }
