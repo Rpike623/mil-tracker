@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-17T14:42:38Z",
-  "version": 3271,
-  "breaking_alert": "USNI News: Royal Navy Carrier Queen Elizabeth Wraps Up 3-month Underway",
+  "generated_utc": "2026-12-17T19:30:50Z",
+  "version": 3272,
+  "breaking_alert": "USNI News: USNI News Fleet and Marine Tracker: Dec. 14, 2026",
   "naval_deployments": [
     {
       "name": "CSG-3 — USS Abraham Lincoln (CVN-72)",
@@ -594,15 +594,6 @@
   ],
   "_naval_news_refs": [
     {
-      "title": "Royal Navy Carrier Queen Elizabeth Wraps Up 3-month Underway",
-      "link": "https://news.usni.org/2026/12/14/royal-navy-carrier-queen-elizabeth-wraps-up-3-month-underway",
-      "published": "Mon, 14 Dec 2026 16:59:58 +0000",
-      "source": "USNI News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
       "title": "USNI News Fleet and Marine Tracker: Dec. 14, 2026",
       "link": "https://news.usni.org/2026/12/14/usni-news-fleet-and-marine-tracker-dec-14-2026",
       "published": "Mon, 14 Dec 2026 19:00:33 +0000",
@@ -621,19 +612,10 @@
       ]
     },
     {
-      "title": "USS George Washington Returns to Japan After Nearly 7-month Patrol",
-      "link": "https://news.usni.org/2026/12/11/uss-george-washington-returns-to-japan-after-nearly-7-month-patrol",
-      "published": "Sat, 12 Dec 2026 00:01:06 +0000",
+      "title": "MARAD Excludes Tankers Built, Repaired in Countries Under Arms Embargoes From Its Programs",
+      "link": "https://news.usni.org/2026/12/17/marad-excludes-tankers-built-repaired-in-countries-under-arms-embargoes-from-its-programs",
+      "published": "Thu, 17 Dec 2026 18:14:32 +0000",
       "source": "USNI News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "BAE Systems secures naval gun systems contract for Sweden’s new Luleå-class frigates",
-      "link": "https://www.navalnews.com/naval-news/2026/12/bae-systems-naval-guns-sweden-lulea-class-frigates/",
-      "published": "Thu, 17 Dec 2026 12:47:14 +0000",
-      "source": "Naval News",
       "categories": [
         "deployment"
       ]
@@ -657,15 +639,6 @@
       ]
     },
     {
-      "title": "Norway Awards Contract for Two New Naval Training Vessels",
-      "link": "https://www.navalnews.com/naval-news/2026/12/norway-navy-training-vessels-contract/",
-      "published": "Wed, 16 Dec 2026 07:09:09 +0000",
-      "source": "Naval News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
       "title": "Sailor pitches extra pay for extended deployments to Navy chief",
       "link": "https://taskandpurpose.com/news/navy-extra-pay-extended-deployments/",
       "published": "Wed, 16 Dec 2026 13:12:27 -0500",
@@ -679,6 +652,33 @@
       "link": "https://taskandpurpose.com/news/navy-oiler-henry-j-kaiser-presidential-unit-citation/",
       "published": "Wed, 16 Dec 2026 13:54:27 -0500",
       "source": "Task & Purpose",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "Oiler USNS Henry J. Kaiser Receives Presidential Unit Citation for Middle East Deployment",
+      "link": "https://news.usni.org/2026/12/16/oiler-usns-henry-j-kaiser-receives-presidential-unit-citation-for-middle-east-deployment",
+      "published": "Wed, 16 Dec 2026 16:31:42 +0000",
+      "source": "USNI News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "Air Force student pilot discharged as conscientious objector to the Iran War",
+      "link": "https://taskandpurpose.com/news/air-force-conscientious-objector-iran-war/",
+      "published": "Wed, 16 Dec 2026 17:57:33 -0500",
+      "source": "Task & Purpose",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "Kearsarge Amphibious Ready Group, 26th MEU Complete 10-day Integration Training",
+      "link": "https://news.usni.org/2026/12/16/kearsarge-amphibious-ready-group-26th-meu-complete-10-day-integration-training",
+      "published": "Wed, 16 Dec 2026 20:34:59 +0000",
+      "source": "USNI News",
       "categories": [
         "deployment"
       ]
@@ -836,6 +836,15 @@
   },
   "_conflict_news_refs": [
     {
+      "title": "Air Force tests 3D-printed bunker to hold up against missiles",
+      "link": "https://taskandpurpose.com/news/air-force-3d-printed-bunker/",
+      "published": "Thu, 17 Dec 2026 12:50:20 -0500",
+      "source": "Task & Purpose",
+      "categories": [
+        "conflict"
+      ]
+    },
+    {
       "title": "Germany goes on year-end €20 billion military shopping spree: new Taurus missile and more Leopard tanks",
       "link": "https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks/",
       "published": "Thu, 17 Dec 2026 13:00:30 +0000",
@@ -843,36 +852,9 @@
       "categories": [
         "conflict"
       ]
-    },
-    {
-      "title": "South Korea Approves Additional Haeryong Land Attack Missiles for FFX Frigates",
-      "link": "https://www.navalnews.com/naval-news/2026/12/south-korea-approves-additional-haeryong-land-attack-missiles-for-ffx-frigates/",
-      "published": "Tue, 15 Dec 2026 21:56:00 +0000",
-      "source": "Naval News",
-      "categories": [
-        "conflict"
-      ]
     }
   ],
   "_exercise_news_refs": [
-    {
-      "title": "Senators prepared to work through weekend as NDAA remains unresolved",
-      "link": "https://www.defensenews.com/pentagon/2026/12/16/senators-prepared-to-work-through-weekend-as-ndaa-remains-unresolved/",
-      "published": "Thu, 17 Dec 2026 01:20:54 +0000",
-      "source": "Defense News",
-      "categories": [
-        "exercise"
-      ]
-    },
-    {
-      "title": "Senators prepared to work through weekend as NDAA remains unresolved",
-      "link": "https://www.militarytimes.com/news/pentagon-congress/2026/12/16/senators-prepared-to-work-through-weekend-as-ndaa-remains-unresolved/",
-      "published": "Thu, 17 Dec 2026 01:20:54 +0000",
-      "source": "Military Times",
-      "categories": [
-        "exercise"
-      ]
-    },
     {
       "title": "U.S., Philippines Wrap South China Sea Exercise with Reduced American Footprint",
       "link": "https://news.usni.org/2026/12/15/u-s-philippines-wrap-south-china-sea-exercise-with-reduced-american-footprint",
@@ -884,18 +866,18 @@
     }
   ],
   "_threat_indicators": {
-    "deployment_articles": 15,
+    "deployment_articles": 10,
     "conflict_articles": 2,
-    "exercise_articles": 3,
-    "total_articles": 50,
-    "computed_at": "2026-12-17T14:42:35.677587+00:00",
+    "exercise_articles": 1,
+    "total_articles": 40,
+    "computed_at": "2026-12-17T19:26:10.026016+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
-      "[USNI News] Royal Navy Carrier Queen Elizabeth Wraps Up 3-month Underway",
       "[USNI News] USNI News Fleet and Marine Tracker: Dec. 14, 2026",
       "[USNI News] UPDATED: USS Zumwalt Now in the Eastern Pacific After Panama Canal Transit",
-      "[USNI News] USS George Washington Returns to Japan After Nearly 7-month Patrol",
-      "[Defense News] Senators prepared to work through weekend as NDAA remains unresolved"
+      "[Task & Purpose] Air Force tests 3D-printed bunker to hold up against missiles",
+      "[Defense News] Germany goes on year-end €20 billion military shopping spree: new Taurus missile and more Leopard tanks",
+      "[USNI News] MARAD Excludes Tankers Built, Repaired in Countries Under Arms Embargoes From Its Programs"
     ]
   },
   "ground_intel": {
@@ -906,12 +888,12 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-17T14:42:35.677620+00:00",
-    "article_count": 50,
-    "categorized_count": 20,
+    "last_successful_update": "2026-12-17T19:26:10.026054+00:00",
+    "article_count": 40,
+    "categorized_count": 13,
     "freshest_source": "USNI News",
-    "freshest_title": "Royal Navy Carrier Queen Elizabeth Wraps Up 3-month Underway",
-    "freshest_published": "Mon, 14 Dec 2026 16:59:58 +0000"
+    "freshest_title": "USNI News Fleet and Marine Tracker: Dec. 14, 2026",
+    "freshest_published": "Mon, 14 Dec 2026 19:00:33 +0000"
   },
   "_firms_hotspots": []
 }
