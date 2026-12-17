@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-17T07:51:10Z",
-  "version": 3270,
-  "breaking_alert": "Task & Purpose: USS John Finn is the latest ship to come home after 11-month deployment.",
+  "generated_utc": "2026-12-17T14:42:38Z",
+  "version": 3271,
+  "breaking_alert": "USNI News: Royal Navy Carrier Queen Elizabeth Wraps Up 3-month Underway",
   "naval_deployments": [
     {
       "name": "CSG-3 — USS Abraham Lincoln (CVN-72)",
@@ -594,15 +594,6 @@
   ],
   "_naval_news_refs": [
     {
-      "title": "USS John Finn is the latest ship to come home after 11-month deployment.",
-      "link": "https://taskandpurpose.com/news/uss-john-finn-deployment/",
-      "published": "Mon, 14 Dec 2026 14:33:33 -0500",
-      "source": "Task & Purpose",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
       "title": "Royal Navy Carrier Queen Elizabeth Wraps Up 3-month Underway",
       "link": "https://news.usni.org/2026/12/14/royal-navy-carrier-queen-elizabeth-wraps-up-3-month-underway",
       "published": "Mon, 14 Dec 2026 16:59:58 +0000",
@@ -639,6 +630,15 @@
       ]
     },
     {
+      "title": "BAE Systems secures naval gun systems contract for Sweden’s new Luleå-class frigates",
+      "link": "https://www.navalnews.com/naval-news/2026/12/bae-systems-naval-guns-sweden-lulea-class-frigates/",
+      "published": "Thu, 17 Dec 2026 12:47:14 +0000",
+      "source": "Naval News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
       "title": "Navy carrier groups are in crisis. We want to hear from you about what you’re facing",
       "link": "https://taskandpurpose.com/news/navy-carrier-mental-health-reporting-call-to-action/",
       "published": "Tue, 15 Dec 2026 11:45:32 -0500",
@@ -657,15 +657,6 @@
       ]
     },
     {
-      "title": "Rolls-Royce Invests £600 Million in Submarine Reactor Facilities",
-      "link": "https://www.navalnews.com/naval-news/2026/12/rolls-royce-submarine-reactor-production-aukus/",
-      "published": "Tue, 15 Dec 2026 17:25:52 +0000",
-      "source": "Naval News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
       "title": "Norway Awards Contract for Two New Naval Training Vessels",
       "link": "https://www.navalnews.com/naval-news/2026/12/norway-navy-training-vessels-contract/",
       "published": "Wed, 16 Dec 2026 07:09:09 +0000",
@@ -678,6 +669,15 @@
       "title": "Sailor pitches extra pay for extended deployments to Navy chief",
       "link": "https://taskandpurpose.com/news/navy-extra-pay-extended-deployments/",
       "published": "Wed, 16 Dec 2026 13:12:27 -0500",
+      "source": "Task & Purpose",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "Oiler ship receives Presidential Unit Citation for Iran war service",
+      "link": "https://taskandpurpose.com/news/navy-oiler-henry-j-kaiser-presidential-unit-citation/",
+      "published": "Wed, 16 Dec 2026 13:54:27 -0500",
       "source": "Task & Purpose",
       "categories": [
         "deployment"
@@ -836,6 +836,15 @@
   },
   "_conflict_news_refs": [
     {
+      "title": "Germany goes on year-end €20 billion military shopping spree: new Taurus missile and more Leopard tanks",
+      "link": "https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks/",
+      "published": "Thu, 17 Dec 2026 13:00:30 +0000",
+      "source": "Defense News",
+      "categories": [
+        "conflict"
+      ]
+    },
+    {
       "title": "South Korea Approves Additional Haeryong Land Attack Missiles for FFX Frigates",
       "link": "https://www.navalnews.com/naval-news/2026/12/south-korea-approves-additional-haeryong-land-attack-missiles-for-ffx-frigates/",
       "published": "Tue, 15 Dec 2026 21:56:00 +0000",
@@ -875,18 +884,18 @@
     }
   ],
   "_threat_indicators": {
-    "deployment_articles": 16,
-    "conflict_articles": 1,
+    "deployment_articles": 15,
+    "conflict_articles": 2,
     "exercise_articles": 3,
     "total_articles": 50,
-    "computed_at": "2026-12-17T07:50:59.812175+00:00",
+    "computed_at": "2026-12-17T14:42:35.677587+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
-      "[Task & Purpose] USS John Finn is the latest ship to come home after 11-month deployment.",
       "[USNI News] Royal Navy Carrier Queen Elizabeth Wraps Up 3-month Underway",
       "[USNI News] USNI News Fleet and Marine Tracker: Dec. 14, 2026",
       "[USNI News] UPDATED: USS Zumwalt Now in the Eastern Pacific After Panama Canal Transit",
-      "[USNI News] USS George Washington Returns to Japan After Nearly 7-month Patrol"
+      "[USNI News] USS George Washington Returns to Japan After Nearly 7-month Patrol",
+      "[Defense News] Senators prepared to work through weekend as NDAA remains unresolved"
     ]
   },
   "ground_intel": {
@@ -897,12 +906,12 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-17T07:50:59.812206+00:00",
+    "last_successful_update": "2026-12-17T14:42:35.677620+00:00",
     "article_count": 50,
     "categorized_count": 20,
-    "freshest_source": "Task & Purpose",
-    "freshest_title": "USS John Finn is the latest ship to come home after 11-month deployment.",
-    "freshest_published": "Mon, 14 Dec 2026 14:33:33 -0500"
+    "freshest_source": "USNI News",
+    "freshest_title": "Royal Navy Carrier Queen Elizabeth Wraps Up 3-month Underway",
+    "freshest_published": "Mon, 14 Dec 2026 16:59:58 +0000"
   },
   "_firms_hotspots": []
 }
