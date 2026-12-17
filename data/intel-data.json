@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-17T19:30:50Z",
-  "version": 3272,
-  "breaking_alert": "USNI News: USNI News Fleet and Marine Tracker: Dec. 14, 2026",
+  "generated_utc": "2026-12-17T23:11:46Z",
+  "version": 3273,
+  "breaking_alert": "Naval News: BAE Systems secures naval gun systems contract for Sweden’s new Luleå-class frigates",
   "naval_deployments": [
     {
       "name": "CSG-3 — USS Abraham Lincoln (CVN-72)",
@@ -594,19 +594,28 @@
   ],
   "_naval_news_refs": [
     {
-      "title": "USNI News Fleet and Marine Tracker: Dec. 14, 2026",
-      "link": "https://news.usni.org/2026/12/14/usni-news-fleet-and-marine-tracker-dec-14-2026",
-      "published": "Mon, 14 Dec 2026 19:00:33 +0000",
-      "source": "USNI News",
+      "title": "BAE Systems secures naval gun systems contract for Sweden’s new Luleå-class frigates",
+      "link": "https://www.navalnews.com/naval-news/2026/12/bae-systems-naval-guns-sweden-lulea-class-frigates/",
+      "published": "Thu, 17 Dec 2026 12:47:14 +0000",
+      "source": "Naval News",
       "categories": [
         "deployment"
       ]
     },
     {
-      "title": "UPDATED: USS Zumwalt Now in the Eastern Pacific After Panama Canal Transit",
-      "link": "https://news.usni.org/2026/12/14/uss-zumwalt-now-in-the-eastern-pacific-after-panama-canal-transit",
-      "published": "Mon, 14 Dec 2026 21:56:25 +0000",
-      "source": "USNI News",
+      "title": "Tracking America’s latest conflict: The Iran war timeline",
+      "link": "https://taskandpurpose.com/news/iran-war-timeline/",
+      "published": "Thu, 17 Dec 2026 15:48:17 -0500",
+      "source": "Task & Purpose",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "Greece Receives Third FDI Frigate as Naval Group Delivers Three Ships in One Year",
+      "link": "https://www.navalnews.com/naval-news/2026/12/greece-receives-third-fdi-frigate-hs-formion/",
+      "published": "Thu, 17 Dec 2026 16:45:08 +0000",
+      "source": "Naval News",
       "categories": [
         "deployment"
       ]
@@ -621,10 +630,19 @@
       ]
     },
     {
-      "title": "Navy carrier groups are in crisis. We want to hear from you about what you’re facing",
-      "link": "https://taskandpurpose.com/news/navy-carrier-mental-health-reporting-call-to-action/",
-      "published": "Tue, 15 Dec 2026 11:45:32 -0500",
-      "source": "Task & Purpose",
+      "title": "PLAN’s New Carrier Air Wing Puts on Show for Beijing",
+      "link": "https://news.usni.org/2026/12/17/plans-new-carrier-air-wing-puts-on-show-for-beijing",
+      "published": "Thu, 17 Dec 2026 21:41:47 +0000",
+      "source": "USNI News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "Amphib USS Arlington in HII Newport News Dry Dock for Unplanned Repair",
+      "link": "https://news.usni.org/2026/12/17/amphib-uss-arlington-in-hii-newport-news-dry-dock-for-unplanned-repair",
+      "published": "Thu, 17 Dec 2026 22:13:39 +0000",
+      "source": "USNI News",
       "categories": [
         "deployment"
       ]
@@ -634,6 +652,15 @@
       "link": "https://news.usni.org/2026/12/15/uss-john-finn-returns-to-japan-after-11-months",
       "published": "Tue, 15 Dec 2026 17:20:46 +0000",
       "source": "USNI News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "Norway Awards Contract for Two New Naval Training Vessels",
+      "link": "https://www.navalnews.com/naval-news/2026/12/norway-navy-training-vessels-contract/",
+      "published": "Wed, 16 Dec 2026 07:09:09 +0000",
+      "source": "Naval News",
       "categories": [
         "deployment"
       ]
@@ -652,33 +679,6 @@
       "link": "https://taskandpurpose.com/news/navy-oiler-henry-j-kaiser-presidential-unit-citation/",
       "published": "Wed, 16 Dec 2026 13:54:27 -0500",
       "source": "Task & Purpose",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "Oiler USNS Henry J. Kaiser Receives Presidential Unit Citation for Middle East Deployment",
-      "link": "https://news.usni.org/2026/12/16/oiler-usns-henry-j-kaiser-receives-presidential-unit-citation-for-middle-east-deployment",
-      "published": "Wed, 16 Dec 2026 16:31:42 +0000",
-      "source": "USNI News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "Air Force student pilot discharged as conscientious objector to the Iran War",
-      "link": "https://taskandpurpose.com/news/air-force-conscientious-objector-iran-war/",
-      "published": "Wed, 16 Dec 2026 17:57:33 -0500",
-      "source": "Task & Purpose",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "Kearsarge Amphibious Ready Group, 26th MEU Complete 10-day Integration Training",
-      "link": "https://news.usni.org/2026/12/16/kearsarge-amphibious-ready-group-26th-meu-complete-10-day-integration-training",
-      "published": "Wed, 16 Dec 2026 20:34:59 +0000",
-      "source": "USNI News",
       "categories": [
         "deployment"
       ]
@@ -856,6 +856,42 @@
   ],
   "_exercise_news_refs": [
     {
+      "title": "Senator says Army chief’s nomination held due to lack of confidence in Hegseth",
+      "link": "https://www.defensenews.com/video/2026/12/17/senator-says-army-chiefs-nomination-held-due-to-lack-of-confidence-in-hegseth/",
+      "published": "Thu, 17 Dec 2026 20:45:09 +0000",
+      "source": "Defense News",
+      "categories": [
+        "exercise"
+      ]
+    },
+    {
+      "title": "Senator says Army chief’s nomination held due to lack of confidence in Hegseth",
+      "link": "https://www.militarytimes.com/video/2026/12/17/senator-says-army-chiefs-nomination-held-due-to-lack-of-confidence-in-hegseth/",
+      "published": "Thu, 17 Dec 2026 20:45:09 +0000",
+      "source": "Military Times",
+      "categories": [
+        "exercise"
+      ]
+    },
+    {
+      "title": "Republican senator on LaNeve nomination fail: ‘Congress is tired of the Pete Hegseth Show’",
+      "link": "https://www.militarytimes.com/news/pentagon-congress/2026/12/17/republican-senator-on-laneve-nomination-fail-congress-is-tired-of-the-pete-hegseth-show/",
+      "published": "Thu, 17 Dec 2026 20:57:46 +0000",
+      "source": "Military Times",
+      "categories": [
+        "exercise"
+      ]
+    },
+    {
+      "title": "GOP senator slams Kushner, Witkoff for refusing to say Russia invaded Ukraine",
+      "link": "https://www.defensenews.com/news/pentagon-congress/2026/12/17/gop-senator-slams-kushner-witkoff-for-refusing-to-say-russia-invaded-ukraine/",
+      "published": "Thu, 17 Dec 2026 22:49:09 +0000",
+      "source": "Defense News",
+      "categories": [
+        "exercise"
+      ]
+    },
+    {
       "title": "U.S., Philippines Wrap South China Sea Exercise with Reduced American Footprint",
       "link": "https://news.usni.org/2026/12/15/u-s-philippines-wrap-south-china-sea-exercise-with-reduced-american-footprint",
       "published": "Tue, 15 Dec 2026 21:25:36 +0000",
@@ -866,18 +902,18 @@
     }
   ],
   "_threat_indicators": {
-    "deployment_articles": 10,
+    "deployment_articles": 13,
     "conflict_articles": 2,
-    "exercise_articles": 1,
-    "total_articles": 40,
-    "computed_at": "2026-12-17T19:26:10.026016+00:00",
+    "exercise_articles": 5,
+    "total_articles": 50,
+    "computed_at": "2026-12-17T23:11:37.928524+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
-      "[USNI News] USNI News Fleet and Marine Tracker: Dec. 14, 2026",
-      "[USNI News] UPDATED: USS Zumwalt Now in the Eastern Pacific After Panama Canal Transit",
+      "[Naval News] BAE Systems secures naval gun systems contract for Sweden’s new Luleå-class frigates",
       "[Task & Purpose] Air Force tests 3D-printed bunker to hold up against missiles",
       "[Defense News] Germany goes on year-end €20 billion military shopping spree: new Taurus missile and more Leopard tanks",
-      "[USNI News] MARAD Excludes Tankers Built, Repaired in Countries Under Arms Embargoes From Its Programs"
+      "[Task & Purpose] Tracking America’s latest conflict: The Iran war timeline",
+      "[Naval News] Greece Receives Third FDI Frigate as Naval Group Delivers Three Ships in One Year"
     ]
   },
   "ground_intel": {
@@ -888,12 +924,12 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-17T19:26:10.026054+00:00",
-    "article_count": 40,
-    "categorized_count": 13,
-    "freshest_source": "USNI News",
-    "freshest_title": "USNI News Fleet and Marine Tracker: Dec. 14, 2026",
-    "freshest_published": "Mon, 14 Dec 2026 19:00:33 +0000"
+    "last_successful_update": "2026-12-17T23:11:37.928555+00:00",
+    "article_count": 50,
+    "categorized_count": 20,
+    "freshest_source": "Naval News",
+    "freshest_title": "BAE Systems secures naval gun systems contract for Sweden’s new Luleå-class frigates",
+    "freshest_published": "Thu, 17 Dec 2026 12:47:14 +0000"
   },
   "_firms_hotspots": []
 }
