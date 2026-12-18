@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-18T08:56:13Z",
-  "version": 3275,
-  "breaking_alert": "Naval News: BAE Systems secures naval gun systems contract for Sweden’s new Luleå-class frigates",
+  "generated_utc": "2026-12-18T15:28:52Z",
+  "version": 3276,
+  "breaking_alert": "Naval News: Japan to Build VLS Submarines, Consider Nuclear Propulsion and Cut Surface Fleet Target",
   "naval_deployments": [
     {
       "name": "CSG-3 — USS Abraham Lincoln (CVN-72)",
@@ -594,6 +594,24 @@
   ],
   "_naval_news_refs": [
     {
+      "title": "Japan to Build VLS Submarines, Consider Nuclear Propulsion and Cut Surface Fleet Target",
+      "link": "https://www.navalnews.com/naval-news/2026/12/japan-vls-nuclear-powered-submarines-jmsdf-fleet-cut/",
+      "published": "Fri, 18 Dec 2026 08:57:45 +0000",
+      "source": "Naval News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "USS George HW Bush deployment extended for third time",
+      "link": "https://www.militarytimes.com/news/your-military/2026/12/18/uss-george-hw-bush-deployment-extended-for-third-time/",
+      "published": "Fri, 18 Dec 2026 14:45:42 +0000",
+      "source": "Military Times",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
       "title": "BAE Systems secures naval gun systems contract for Sweden’s new Luleå-class frigates",
       "link": "https://www.navalnews.com/naval-news/2026/12/bae-systems-naval-guns-sweden-lulea-class-frigates/",
       "published": "Thu, 17 Dec 2026 12:47:14 +0000",
@@ -657,27 +675,9 @@
       ]
     },
     {
-      "title": "Norway Awards Contract for Two New Naval Training Vessels",
-      "link": "https://www.navalnews.com/naval-news/2026/12/norway-navy-training-vessels-contract/",
-      "published": "Wed, 16 Dec 2026 07:09:09 +0000",
-      "source": "Naval News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
       "title": "Sailor pitches extra pay for extended deployments to Navy chief",
       "link": "https://taskandpurpose.com/news/navy-extra-pay-extended-deployments/",
       "published": "Wed, 16 Dec 2026 13:12:27 -0500",
-      "source": "Task & Purpose",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "Oiler ship receives Presidential Unit Citation for Iran war service",
-      "link": "https://taskandpurpose.com/news/navy-oiler-henry-j-kaiser-presidential-unit-citation/",
-      "published": "Wed, 16 Dec 2026 13:54:27 -0500",
       "source": "Task & Purpose",
       "categories": [
         "deployment"
@@ -843,15 +843,6 @@
       "categories": [
         "conflict"
       ]
-    },
-    {
-      "title": "Germany goes on year-end €20 billion military shopping spree: new Taurus missile and more Leopard tanks",
-      "link": "https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks/",
-      "published": "Thu, 17 Dec 2026 13:00:30 +0000",
-      "source": "Defense News",
-      "categories": [
-        "conflict"
-      ]
     }
   ],
   "_exercise_news_refs": [
@@ -902,18 +893,18 @@
     }
   ],
   "_threat_indicators": {
-    "deployment_articles": 13,
-    "conflict_articles": 2,
+    "deployment_articles": 14,
+    "conflict_articles": 1,
     "exercise_articles": 5,
     "total_articles": 50,
-    "computed_at": "2026-12-18T08:56:08.480278+00:00",
+    "computed_at": "2026-12-18T15:28:42.104181+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
+      "[Naval News] Japan to Build VLS Submarines, Consider Nuclear Propulsion and Cut Surface Fleet Target",
+      "[Military Times] USS George HW Bush deployment extended for third time",
       "[Naval News] BAE Systems secures naval gun systems contract for Sweden’s new Luleå-class frigates",
       "[Task & Purpose] Air Force tests 3D-printed bunker to hold up against missiles",
-      "[Defense News] Germany goes on year-end €20 billion military shopping spree: new Taurus missile and more Leopard tanks",
-      "[Task & Purpose] Tracking America’s latest conflict: The Iran war timeline",
-      "[Naval News] Greece Receives Third FDI Frigate as Naval Group Delivers Three Ships in One Year"
+      "[Task & Purpose] Tracking America’s latest conflict: The Iran war timeline"
     ]
   },
   "ground_intel": {
@@ -924,12 +915,12 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-18T08:56:08.480325+00:00",
+    "last_successful_update": "2026-12-18T15:28:42.104219+00:00",
     "article_count": 50,
     "categorized_count": 20,
     "freshest_source": "Naval News",
-    "freshest_title": "BAE Systems secures naval gun systems contract for Sweden’s new Luleå-class frigates",
-    "freshest_published": "Thu, 17 Dec 2026 12:47:14 +0000"
+    "freshest_title": "Japan to Build VLS Submarines, Consider Nuclear Propulsion and Cut Surface Fleet Target",
+    "freshest_published": "Fri, 18 Dec 2026 08:57:45 +0000"
   },
   "_firms_hotspots": []
 }
