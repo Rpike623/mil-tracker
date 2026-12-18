@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-18T20:10:16Z",
-  "version": 3277,
+  "generated_utc": "2026-12-18T23:57:49Z",
+  "version": 3278,
   "breaking_alert": "Naval News: Japan to Build VLS Submarines, Consider Nuclear Propulsion and Cut Surface Fleet Target",
   "naval_deployments": [
     {
@@ -892,15 +892,6 @@
       ]
     },
     {
-      "title": "Republican senator on LaNeve nomination fail: ‘Congress is tired of the Pete Hegseth Show’",
-      "link": "https://www.militarytimes.com/news/pentagon-congress/2026/12/17/republican-senator-on-laneve-nomination-fail-congress-is-tired-of-the-pete-hegseth-show/",
-      "published": "Thu, 17 Dec 2026 20:57:46 +0000",
-      "source": "Military Times",
-      "categories": [
-        "exercise"
-      ]
-    },
-    {
       "title": "GOP senator slams Kushner, Witkoff for refusing to say Russia invaded Ukraine",
       "link": "https://www.defensenews.com/news/pentagon-congress/2026/12/17/gop-senator-slams-kushner-witkoff-for-refusing-to-say-russia-invaded-ukraine/",
       "published": "Thu, 17 Dec 2026 22:49:09 +0000",
@@ -911,11 +902,11 @@
     }
   ],
   "_threat_indicators": {
-    "deployment_articles": 16,
+    "deployment_articles": 15,
     "conflict_articles": 3,
-    "exercise_articles": 5,
+    "exercise_articles": 4,
     "total_articles": 50,
-    "computed_at": "2026-12-18T20:10:12.264343+00:00",
+    "computed_at": "2026-12-18T23:57:42.662028+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
       "[Naval News] Japan to Build VLS Submarines, Consider Nuclear Propulsion and Cut Surface Fleet Target",
@@ -933,9 +924,9 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-18T20:10:12.264383+00:00",
+    "last_successful_update": "2026-12-18T23:57:42.662057+00:00",
     "article_count": 50,
-    "categorized_count": 24,
+    "categorized_count": 22,
     "freshest_source": "Naval News",
     "freshest_title": "Japan to Build VLS Submarines, Consider Nuclear Propulsion and Cut Surface Fleet Target",
     "freshest_published": "Fri, 18 Dec 2026 08:57:45 +0000"
