@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-18T02:53:03Z",
-  "version": 3274,
+  "generated_utc": "2026-12-18T08:56:13Z",
+  "version": 3275,
   "breaking_alert": "Naval News: BAE Systems secures naval gun systems contract for Sweden’s new Luleå-class frigates",
   "naval_deployments": [
     {
@@ -906,7 +906,7 @@
     "conflict_articles": 2,
     "exercise_articles": 5,
     "total_articles": 50,
-    "computed_at": "2026-12-18T02:52:58.138057+00:00",
+    "computed_at": "2026-12-18T08:56:08.480278+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
       "[Naval News] BAE Systems secures naval gun systems contract for Sweden’s new Luleå-class frigates",
@@ -924,7 +924,7 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-18T02:52:58.138108+00:00",
+    "last_successful_update": "2026-12-18T08:56:08.480325+00:00",
     "article_count": 50,
     "categorized_count": 20,
     "freshest_source": "Naval News",
