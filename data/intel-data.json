@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-20T17:59:54Z",
-  "version": 3287,
+  "generated_utc": "2026-12-20T21:08:27Z",
+  "version": 3288,
   "breaking_alert": "Naval News: Japan to Build VLS Submarines, Consider Nuclear Propulsion and Cut Surface Fleet Target",
   "naval_deployments": [
     {
@@ -883,6 +883,15 @@
       ]
     },
     {
+      "title": "Special operations soldier convicted of wire fraud for Maduro raid bet",
+      "link": "https://taskandpurpose.com/news/soldier-van-dyke-convicted-polymarket/",
+      "published": "Sun, 20 Dec 2026 14:15:58 -0500",
+      "source": "Task & Purpose",
+      "categories": [
+        "exercise"
+      ]
+    },
+    {
       "title": "Senator says Army chief’s nomination held due to lack of confidence in Hegseth",
       "link": "https://www.defensenews.com/video/2026/12/17/senator-says-army-chiefs-nomination-held-due-to-lack-of-confidence-in-hegseth/",
       "published": "Thu, 17 Dec 2026 20:45:09 +0000",
@@ -902,11 +911,11 @@
     }
   ],
   "_threat_indicators": {
-    "deployment_articles": 15,
+    "deployment_articles": 14,
     "conflict_articles": 3,
-    "exercise_articles": 4,
+    "exercise_articles": 5,
     "total_articles": 50,
-    "computed_at": "2026-12-20T17:59:52.783673+00:00",
+    "computed_at": "2026-12-20T21:08:25.834287+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
       "[Naval News] Japan to Build VLS Submarines, Consider Nuclear Propulsion and Cut Surface Fleet Target",
@@ -924,7 +933,7 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-20T17:59:52.783713+00:00",
+    "last_successful_update": "2026-12-20T21:08:25.834314+00:00",
     "article_count": 50,
     "categorized_count": 22,
     "freshest_source": "Naval News",
