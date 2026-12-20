@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-20T13:51:50Z",
-  "version": 3286,
+  "generated_utc": "2026-12-20T17:59:54Z",
+  "version": 3287,
   "breaking_alert": "Naval News: Japan to Build VLS Submarines, Consider Nuclear Propulsion and Cut Surface Fleet Target",
   "naval_deployments": [
     {
@@ -906,7 +906,7 @@
     "conflict_articles": 3,
     "exercise_articles": 4,
     "total_articles": 50,
-    "computed_at": "2026-12-20T13:51:45.208331+00:00",
+    "computed_at": "2026-12-20T17:59:52.783673+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
       "[Naval News] Japan to Build VLS Submarines, Consider Nuclear Propulsion and Cut Surface Fleet Target",
@@ -924,7 +924,7 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-20T13:51:45.208365+00:00",
+    "last_successful_update": "2026-12-20T17:59:52.783713+00:00",
     "article_count": 50,
     "categorized_count": 22,
     "freshest_source": "Naval News",
