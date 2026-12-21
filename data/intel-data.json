@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-20T21:08:27Z",
-  "version": 3288,
+  "generated_utc": "2026-12-21T00:48:07Z",
+  "version": 3289,
   "breaking_alert": "Naval News: Japan to Build VLS Submarines, Consider Nuclear Propulsion and Cut Surface Fleet Target",
   "naval_deployments": [
     {
@@ -648,6 +648,15 @@
       ]
     },
     {
+      "title": "Navy orders commands to report any injuries from the Iran war",
+      "link": "https://taskandpurpose.com/news/navy-iran-war-injury-report/",
+      "published": "Sun, 20 Dec 2026 16:23:36 -0500",
+      "source": "Task & Purpose",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
       "title": "BAE Systems secures naval gun systems contract for Sweden’s new Luleå-class frigates",
       "link": "https://www.navalnews.com/naval-news/2026/12/bae-systems-naval-guns-sweden-lulea-class-frigates/",
       "published": "Thu, 17 Dec 2026 12:47:14 +0000",
@@ -670,15 +679,6 @@
       "link": "https://www.navalnews.com/naval-news/2026/12/greece-receives-third-fdi-frigate-hs-formion/",
       "published": "Thu, 17 Dec 2026 16:45:08 +0000",
       "source": "Naval News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "MARAD Excludes Tankers Built, Repaired in Countries Under Arms Embargoes From Its Programs",
-      "link": "https://news.usni.org/2026/12/17/marad-excludes-tankers-built-repaired-in-countries-under-arms-embargoes-from-its-programs",
-      "published": "Thu, 17 Dec 2026 18:14:32 +0000",
-      "source": "USNI News",
       "categories": [
         "deployment"
       ]
@@ -915,7 +915,7 @@
     "conflict_articles": 3,
     "exercise_articles": 5,
     "total_articles": 50,
-    "computed_at": "2026-12-20T21:08:25.834287+00:00",
+    "computed_at": "2026-12-21T00:48:05.083020+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
       "[Naval News] Japan to Build VLS Submarines, Consider Nuclear Propulsion and Cut Surface Fleet Target",
@@ -933,7 +933,7 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-20T21:08:25.834314+00:00",
+    "last_successful_update": "2026-12-21T00:48:05.083082+00:00",
     "article_count": 50,
     "categorized_count": 22,
     "freshest_source": "Naval News",
