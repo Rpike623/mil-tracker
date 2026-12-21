@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-21T06:32:20Z",
-  "version": 3290,
+  "generated_utc": "2026-12-21T16:21:59Z",
+  "version": 3291,
   "breaking_alert": "Task & Purpose: US military doctors fear lifesaving lessons of Iraq and Afghanistan are slipping away",
   "naval_deployments": [
     {
@@ -612,15 +612,6 @@
       ]
     },
     {
-      "title": "USS George HW Bush deployment extended for third time",
-      "link": "https://www.militarytimes.com/news/your-military/2026/12/18/uss-george-hw-bush-deployment-extended-for-third-time/",
-      "published": "Fri, 18 Dec 2026 14:45:42 +0000",
-      "source": "Military Times",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
       "title": "Air Force officer explains decision to become a conscientious objector amid Iran war",
       "link": "https://www.militarytimes.com/news/your-military/2026/12/18/air-force-officer-explains-decision-to-become-a-conscientious-objector-amid-iran-war/",
       "published": "Fri, 18 Dec 2026 18:35:28 +0000",
@@ -630,10 +621,19 @@
       ]
     },
     {
-      "title": "Navy orders commands to report any injuries from the Iran war",
-      "link": "https://taskandpurpose.com/news/navy-iran-war-injury-report/",
-      "published": "Sun, 20 Dec 2026 16:23:36 -0500",
-      "source": "Task & Purpose",
+      "title": "U.S. Navy Receives Virginia-Class Submarine Arkansas (SSN 800)",
+      "link": "https://www.navalnews.com/naval-news/2026/12/hii-delivers-uss-arkansas-ssn-800-us-navy/",
+      "published": "Fri, 18 Dec 2026 19:42:19 +0000",
+      "source": "Naval News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "Gaining Time at Sea: HAVELSAN’s Approach to Surface Naval Command and Control",
+      "link": "https://www.navalnews.com/naval-news/2026/12/gaining-time-at-sea-havelsans-approach-to-surface-naval-command-and-control/",
+      "published": "Mon, 21 Dec 2026 07:21:57 +0000",
+      "source": "Naval News",
       "categories": [
         "deployment"
       ]
@@ -641,7 +641,16 @@
     {
       "title": "Tracking America’s latest conflict: The Iran war timeline",
       "link": "https://taskandpurpose.com/news/iran-war-timeline/",
-      "published": "Thu, 17 Dec 2026 15:48:17 -0500",
+      "published": "Mon, 21 Dec 2026 10:47:43 -0500",
+      "source": "Task & Purpose",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "Navy orders commands to report any injuries from the Iran war",
+      "link": "https://taskandpurpose.com/news/navy-iran-war-injury-report/",
+      "published": "Sun, 20 Dec 2026 16:23:36 -0500",
       "source": "Task & Purpose",
       "categories": [
         "deployment"
@@ -669,15 +678,6 @@
       "title": "Amphib USS Arlington in HII Newport News Dry Dock for Unplanned Repair",
       "link": "https://news.usni.org/2026/12/17/amphib-uss-arlington-in-hii-newport-news-dry-dock-for-unplanned-repair",
       "published": "Thu, 17 Dec 2026 22:13:39 +0000",
-      "source": "USNI News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "Kearsarge Amphibious Ready Group, 26th MEU Complete 10-day Integration Training",
-      "link": "https://news.usni.org/2026/12/16/kearsarge-amphibious-ready-group-26th-meu-complete-10-day-integration-training",
-      "published": "Wed, 16 Dec 2026 20:34:59 +0000",
       "source": "USNI News",
       "categories": [
         "deployment"
@@ -836,15 +836,6 @@
   },
   "_conflict_news_refs": [
     {
-      "title": "RTX awards subcontract to GM for Tomahawk missile components",
-      "link": "https://www.defensenews.com/industry/techwatch/2026/12/18/rtx-awards-subcontract-to-gm-for-tomahawk-missile-components/",
-      "published": "Fri, 18 Dec 2026 16:10:00 +0000",
-      "source": "Defense News",
-      "categories": [
-        "conflict"
-      ]
-    },
-    {
       "title": "Attack Boat Arkansas Delivers to Navy, Amphib Harrisburg Completes Acceptance Trails",
       "link": "https://news.usni.org/2026/12/18/attack-boat-arkansas-delivers-to-the-u-s-navy",
       "published": "Fri, 18 Dec 2026 18:46:45 +0000",
@@ -883,6 +874,24 @@
       ]
     },
     {
+      "title": "Republican senator on what scuttled a top Army nomination: ‘Congress is tired of the Pete Hegseth show’",
+      "link": "https://www.defensenews.com/video/2026/12/21/republican-senator-on-what-scuttled-a-top-army-nomination-congress-is-tired-of-the-pete-hegseth-show/",
+      "published": "Mon, 21 Dec 2026 14:36:40 +0000",
+      "source": "Defense News",
+      "categories": [
+        "exercise"
+      ]
+    },
+    {
+      "title": "Republican senator on what scuttled a top Army nomination: ‘Congress is tired of the Pete Hegseth show’",
+      "link": "https://www.militarytimes.com/video/2026/12/21/republican-senator-on-what-scuttled-a-top-army-nomination-congress-is-tired-of-the-pete-hegseth-show/",
+      "published": "Mon, 21 Dec 2026 14:36:40 +0000",
+      "source": "Military Times",
+      "categories": [
+        "exercise"
+      ]
+    },
+    {
       "title": "Special operations soldier convicted of wire fraud for Maduro raid bet",
       "link": "https://taskandpurpose.com/news/soldier-van-dyke-convicted-polymarket/",
       "published": "Sun, 20 Dec 2026 14:15:58 -0500",
@@ -890,39 +899,21 @@
       "categories": [
         "exercise"
       ]
-    },
-    {
-      "title": "Senator says Army chief’s nomination held due to lack of confidence in Hegseth",
-      "link": "https://www.defensenews.com/video/2026/12/17/senator-says-army-chiefs-nomination-held-due-to-lack-of-confidence-in-hegseth/",
-      "published": "Thu, 17 Dec 2026 20:45:09 +0000",
-      "source": "Defense News",
-      "categories": [
-        "exercise"
-      ]
-    },
-    {
-      "title": "GOP senator slams Kushner, Witkoff for refusing to say Russia invaded Ukraine",
-      "link": "https://www.defensenews.com/news/pentagon-congress/2026/12/17/gop-senator-slams-kushner-witkoff-for-refusing-to-say-russia-invaded-ukraine/",
-      "published": "Thu, 17 Dec 2026 22:49:09 +0000",
-      "source": "Defense News",
-      "categories": [
-        "exercise"
-      ]
     }
   ],
   "_threat_indicators": {
-    "deployment_articles": 10,
-    "conflict_articles": 3,
+    "deployment_articles": 11,
+    "conflict_articles": 2,
     "exercise_articles": 5,
-    "total_articles": 40,
-    "computed_at": "2026-12-21T06:32:13.970985+00:00",
+    "total_articles": 50,
+    "computed_at": "2026-12-21T16:21:55.946955+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
       "[Task & Purpose] US military doctors fear lifesaving lessons of Iraq and Afghanistan are slipping away",
       "[Task & Purpose] USS George Bush deployment extended for the third time to support Iran war",
-      "[Military Times] USS George HW Bush deployment extended for third time",
-      "[Defense News] RTX awards subcontract to GM for Tomahawk missile components",
-      "[Defense News] President is ‘dead wrong’ for supporting Putin in Ukraine negotiations: senator"
+      "[Defense News] President is ‘dead wrong’ for supporting Putin in Ukraine negotiations: senator",
+      "[Military Times] President is ‘dead wrong’ for supporting Putin in Ukraine negotiations: senator",
+      "[Military Times] Air Force officer explains decision to become a conscientious objector amid Iran war"
     ]
   },
   "ground_intel": {
@@ -933,8 +924,8 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-21T06:32:13.971023+00:00",
-    "article_count": 40,
+    "last_successful_update": "2026-12-21T16:21:55.946984+00:00",
+    "article_count": 50,
     "categorized_count": 18,
     "freshest_source": "Task & Purpose",
     "freshest_title": "US military doctors fear lifesaving lessons of Iraq and Afghanistan are slipping away",
