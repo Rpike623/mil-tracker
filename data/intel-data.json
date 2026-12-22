@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-21T23:18:48Z",
-  "version": 3292,
+  "generated_utc": "2026-12-22T04:31:50Z",
+  "version": 3293,
   "breaking_alert": "Task & Purpose: US military doctors fear lifesaving lessons of Iraq and Afghanistan are slipping away",
   "naval_deployments": [
     {
@@ -898,7 +898,7 @@
     "conflict_articles": 2,
     "exercise_articles": 4,
     "total_articles": 50,
-    "computed_at": "2026-12-21T23:18:39.326544+00:00",
+    "computed_at": "2026-12-22T04:31:44.915565+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
       "[Task & Purpose] US military doctors fear lifesaving lessons of Iraq and Afghanistan are slipping away",
@@ -916,7 +916,7 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-21T23:18:39.326579+00:00",
+    "last_successful_update": "2026-12-22T04:31:44.915597+00:00",
     "article_count": 50,
     "categorized_count": 20,
     "freshest_source": "Task & Purpose",
