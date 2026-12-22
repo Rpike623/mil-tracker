@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-22T12:12:35Z",
-  "version": 3294,
+  "generated_utc": "2026-12-22T19:46:20Z",
+  "version": 3295,
   "breaking_alert": "Task & Purpose: US military doctors fear lifesaving lessons of Iraq and Afghanistan are slipping away",
   "naval_deployments": [
     {
@@ -612,15 +612,6 @@
       ]
     },
     {
-      "title": "Gaining Time at Sea: HAVELSAN’s Approach to Surface Naval Command and Control",
-      "link": "https://www.navalnews.com/naval-news/2026/12/gaining-time-at-sea-havelsans-approach-to-surface-naval-command-and-control/",
-      "published": "Mon, 21 Dec 2026 07:21:57 +0000",
-      "source": "Naval News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
       "title": "Tracking America’s latest conflict: The Iran war timeline",
       "link": "https://taskandpurpose.com/news/iran-war-timeline/",
       "published": "Mon, 21 Dec 2026 10:47:43 -0500",
@@ -648,15 +639,6 @@
       ]
     },
     {
-      "title": "US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
-      "link": "https://www.militarytimes.com/news/pentagon-congress/2026/12/21/us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker-says/",
-      "published": "Mon, 21 Dec 2026 16:50:03 +0000",
-      "source": "Military Times",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
       "title": "USNI News Fleet and Marine Tracker: Dec. 21, 2026",
       "link": "https://news.usni.org/2026/12/21/usni-news-fleet-and-marine-tracker-dec-21-2026",
       "published": "Mon, 21 Dec 2026 18:00:43 +0000",
@@ -675,10 +657,29 @@
       ]
     },
     {
-      "title": "Fairbanks Morse Defense’s Truflo Marine Signs MOU with Babcock to Enhance Support for Fleet Availability",
-      "link": "https://www.navalnews.com/naval-news/2026/12/fairbanks-morse-defenses-truflo-marine-signs-mou-with-babcock-to-enhance-support-for-fleet-availability/",
-      "published": "Mon, 21 Dec 2026 21:03:42 +0000",
-      "source": "Naval News",
+      "title": "USS Arlington enters dry dock for unplanned maintenance",
+      "link": "https://www.militarytimes.com/news/your-military/2026/12/21/uss-arlington-enters-dry-dock-for-unplanned-maintenance/",
+      "published": "Mon, 21 Dec 2026 21:12:20 +0000",
+      "source": "Military Times",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "Skillman Sworn in as Vice Chief of Naval Operations",
+      "link": "https://news.usni.org/2026/12/21/skillman-sworn-in-as-vice-chief-of-naval-operations",
+      "published": "Mon, 21 Dec 2026 23:08:16 +0000",
+      "source": "USNI News",
+      "categories": [
+        "deployment",
+        "exercise"
+      ]
+    },
+    {
+      "title": "Navy orders commands to report any injuries from the Iran war",
+      "link": "https://taskandpurpose.com/news/navy-iran-war-injury-report/",
+      "published": "Sun, 20 Dec 2026 16:23:36 -0500",
+      "source": "Task & Purpose",
       "categories": [
         "deployment"
       ]
@@ -845,34 +846,16 @@
       ]
     },
     {
-      "title": "Air Force tests 3D-printed bunker to hold up against missiles",
-      "link": "https://taskandpurpose.com/news/air-force-3d-printed-bunker/",
-      "published": "Thu, 17 Dec 2026 12:50:20 -0500",
-      "source": "Task & Purpose",
+      "title": "Seven Killed in Three U.S. Strikes on Alleged Drug Boats",
+      "link": "https://news.usni.org/2026/12/22/seven-killed-in-three-u-s-strikes-on-alleged-drug-boats",
+      "published": "Tue, 22 Dec 2026 17:20:08 +0000",
+      "source": "USNI News",
       "categories": [
         "conflict"
       ]
     }
   ],
   "_exercise_news_refs": [
-    {
-      "title": "Republican senator on what scuttled a top Army nomination: ‘Congress is tired of the Pete Hegseth show’",
-      "link": "https://www.defensenews.com/video/2026/12/21/republican-senator-on-what-scuttled-a-top-army-nomination-congress-is-tired-of-the-pete-hegseth-show/",
-      "published": "Mon, 21 Dec 2026 14:36:40 +0000",
-      "source": "Defense News",
-      "categories": [
-        "exercise"
-      ]
-    },
-    {
-      "title": "Republican senator on what scuttled a top Army nomination: ‘Congress is tired of the Pete Hegseth show’",
-      "link": "https://www.militarytimes.com/video/2026/12/21/republican-senator-on-what-scuttled-a-top-army-nomination-congress-is-tired-of-the-pete-hegseth-show/",
-      "published": "Mon, 21 Dec 2026 14:36:40 +0000",
-      "source": "Military Times",
-      "categories": [
-        "exercise"
-      ]
-    },
     {
       "title": "Skillman Sworn in as Vice Chief of Naval Operations",
       "link": "https://news.usni.org/2026/12/21/skillman-sworn-in-as-vice-chief-of-naval-operations",
@@ -894,18 +877,18 @@
     }
   ],
   "_threat_indicators": {
-    "deployment_articles": 16,
+    "deployment_articles": 13,
     "conflict_articles": 2,
-    "exercise_articles": 4,
-    "total_articles": 50,
-    "computed_at": "2026-12-22T12:12:34.014451+00:00",
+    "exercise_articles": 2,
+    "total_articles": 40,
+    "computed_at": "2026-12-22T19:41:39.584648+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
       "[Task & Purpose] US military doctors fear lifesaving lessons of Iraq and Afghanistan are slipping away",
       "[Task & Purpose] USS George Bush deployment extended for the third time to support Iran war",
       "[USNI News] Attack Boat Arkansas Delivers to Navy, Amphib Harrisburg Completes Acceptance Trails",
-      "[Naval News] Gaining Time at Sea: HAVELSAN’s Approach to Surface Naval Command and Control",
-      "[Task & Purpose] Tracking America’s latest conflict: The Iran war timeline"
+      "[Task & Purpose] Tracking America’s latest conflict: The Iran war timeline",
+      "[Task & Purpose] Iraq War vet who created one of the most authentic portrayals of the Marine Corps is making a movie"
     ]
   },
   "ground_intel": {
@@ -916,9 +899,9 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-22T12:12:34.014495+00:00",
-    "article_count": 50,
-    "categorized_count": 21,
+    "last_successful_update": "2026-12-22T19:41:39.584684+00:00",
+    "article_count": 40,
+    "categorized_count": 16,
     "freshest_source": "Task & Purpose",
     "freshest_title": "US military doctors fear lifesaving lessons of Iraq and Afghanistan are slipping away",
     "freshest_published": "Fri, 18 Dec 2026 12:05:05 -0500"
