@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-23T11:53:48Z",
-  "version": 3298,
-  "breaking_alert": "Task & Purpose: US military doctors fear lifesaving lessons of Iraq and Afghanistan are slipping away",
+  "generated_utc": "2026-12-23T18:17:13Z",
+  "version": 3299,
+  "breaking_alert": "Task & Purpose: USS George Bush deployment extended for the third time to support Iran war",
   "naval_deployments": [
     {
       "name": "CSG-3 — USS Abraham Lincoln (CVN-72)",
@@ -594,27 +594,9 @@
   ],
   "_naval_news_refs": [
     {
-      "title": "US military doctors fear lifesaving lessons of Iraq and Afghanistan are slipping away",
-      "link": "https://taskandpurpose.com/news/walker-dip-military-medicine-joint-trauma-system/",
-      "published": "Fri, 18 Dec 2026 12:05:05 -0500",
-      "source": "Task & Purpose",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
       "title": "USS George Bush deployment extended for the third time to support Iran war",
       "link": "https://taskandpurpose.com/news/uss-george-bush-extended-deployment/",
       "published": "Fri, 18 Dec 2026 12:30:48 -0500",
-      "source": "Task & Purpose",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "Tracking America’s latest conflict: The Iran war timeline",
-      "link": "https://taskandpurpose.com/news/iran-war-timeline/",
-      "published": "Mon, 21 Dec 2026 10:47:43 -0500",
       "source": "Task & Purpose",
       "categories": [
         "deployment"
@@ -625,15 +607,6 @@
       "link": "https://taskandpurpose.com/culture/terminal-lance-white-donkey-movie/",
       "published": "Mon, 21 Dec 2026 12:45:05 -0500",
       "source": "Task & Purpose",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
-      "link": "https://www.defensenews.com/news/2026/12/21/us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker-says/",
-      "published": "Mon, 21 Dec 2026 16:50:03 +0000",
-      "source": "Defense News",
       "categories": [
         "deployment"
       ]
@@ -666,15 +639,6 @@
       ]
     },
     {
-      "title": "USS Arlington enters dry dock for unplanned maintenance",
-      "link": "https://www.militarytimes.com/news/your-military/2026/12/21/uss-arlington-enters-dry-dock-for-unplanned-maintenance/",
-      "published": "Mon, 21 Dec 2026 21:12:20 +0000",
-      "source": "Military Times",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
       "title": "Skillman Sworn in as Vice Chief of Naval Operations",
       "link": "https://news.usni.org/2026/12/21/skillman-sworn-in-as-vice-chief-of-naval-operations",
       "published": "Mon, 21 Dec 2026 23:08:16 +0000",
@@ -682,6 +646,42 @@
       "categories": [
         "deployment",
         "exercise"
+      ]
+    },
+    {
+      "title": "Navy orders commands to report any injuries from the Iran war",
+      "link": "https://taskandpurpose.com/news/navy-iran-war-injury-report/",
+      "published": "Sun, 20 Dec 2026 16:23:36 -0500",
+      "source": "Task & Purpose",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "Vietnam Unveils ASW Corvette and Naval Weapons at VIDEX 2026",
+      "link": "https://www.navalnews.com/naval-news/2026/12/vietnam-asw-corvette-naval-weapons-videx-2026/",
+      "published": "Tue, 22 Dec 2026 09:22:39 +0000",
+      "source": "Naval News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "GAO Report on Navy Submarine Construction",
+      "link": "https://news.usni.org/2026/12/22/gao-report-on-navy-submarine-construction",
+      "published": "Tue, 22 Dec 2026 14:31:24 +0000",
+      "source": "USNI News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "US Navy’s Virginia-class submarines are 3 years behind schedule",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/22/us-navys-virginia-class-submarines-are-3-years-behind-schedule/",
+      "published": "Tue, 22 Dec 2026 15:31:28 +0000",
+      "source": "Defense News",
+      "categories": [
+        "deployment"
       ]
     }
   ],
@@ -837,18 +837,18 @@
   },
   "_conflict_news_refs": [
     {
-      "title": "Attack Boat Arkansas Delivers to Navy, Amphib Harrisburg Completes Acceptance Trails",
-      "link": "https://news.usni.org/2026/12/18/attack-boat-arkansas-delivers-to-the-u-s-navy",
-      "published": "Fri, 18 Dec 2026 18:46:45 +0000",
+      "title": "Seven Killed in Three U.S. Strikes on Alleged Drug Boats",
+      "link": "https://news.usni.org/2026/12/22/seven-killed-in-three-u-s-strikes-on-alleged-drug-boats",
+      "published": "Tue, 22 Dec 2026 17:20:08 +0000",
       "source": "USNI News",
       "categories": [
         "conflict"
       ]
     },
     {
-      "title": "Seven Killed in Three U.S. Strikes on Alleged Drug Boats",
-      "link": "https://news.usni.org/2026/12/22/seven-killed-in-three-u-s-strikes-on-alleged-drug-boats",
-      "published": "Tue, 22 Dec 2026 17:20:08 +0000",
+      "title": "2 Killed in Strike on Alleged Drug Boat",
+      "link": "https://news.usni.org/2026/12/23/2-killed-in-strike-on-alleged-drug-boat",
+      "published": "Wed, 23 Dec 2026 15:57:23 +0000",
       "source": "USNI News",
       "categories": [
         "conflict"
@@ -877,18 +877,18 @@
     }
   ],
   "_threat_indicators": {
-    "deployment_articles": 16,
+    "deployment_articles": 13,
     "conflict_articles": 2,
     "exercise_articles": 2,
     "total_articles": 50,
-    "computed_at": "2026-12-23T11:53:42.862379+00:00",
+    "computed_at": "2026-12-23T18:17:11.536840+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
-      "[Task & Purpose] US military doctors fear lifesaving lessons of Iraq and Afghanistan are slipping away",
       "[Task & Purpose] USS George Bush deployment extended for the third time to support Iran war",
-      "[USNI News] Attack Boat Arkansas Delivers to Navy, Amphib Harrisburg Completes Acceptance Trails",
-      "[Task & Purpose] Tracking America’s latest conflict: The Iran war timeline",
-      "[Task & Purpose] Iraq War vet who created one of the most authentic portrayals of the Marine Corps is making a movie"
+      "[Task & Purpose] Iraq War vet who created one of the most authentic portrayals of the Marine Corps is making a movie",
+      "[USNI News] USNI News Fleet and Marine Tracker: Dec. 21, 2026",
+      "[USNI News] Chinese Carrier Liaoning Wraps Record-Breaking Patrol",
+      "[Naval News] Fairbanks Morse Defense’s Truflo Marine Signs MOU with Babcock to Enhance Support for Fleet Availability"
     ]
   },
   "ground_intel": {
@@ -899,12 +899,12 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-23T11:53:42.862424+00:00",
+    "last_successful_update": "2026-12-23T18:17:11.536884+00:00",
     "article_count": 50,
-    "categorized_count": 19,
+    "categorized_count": 16,
     "freshest_source": "Task & Purpose",
-    "freshest_title": "US military doctors fear lifesaving lessons of Iraq and Afghanistan are slipping away",
-    "freshest_published": "Fri, 18 Dec 2026 12:05:05 -0500"
+    "freshest_title": "USS George Bush deployment extended for the third time to support Iran war",
+    "freshest_published": "Fri, 18 Dec 2026 12:30:48 -0500"
   },
   "_firms_hotspots": []
 }
