@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-23T04:46:59Z",
-  "version": 3297,
+  "generated_utc": "2026-12-23T11:53:48Z",
+  "version": 3298,
   "breaking_alert": "Task & Purpose: US military doctors fear lifesaving lessons of Iraq and Afghanistan are slipping away",
   "naval_deployments": [
     {
@@ -612,15 +612,6 @@
       ]
     },
     {
-      "title": "Gaining Time at Sea: HAVELSAN’s Approach to Surface Naval Command and Control",
-      "link": "https://www.navalnews.com/naval-news/2026/12/gaining-time-at-sea-havelsans-approach-to-surface-naval-command-and-control/",
-      "published": "Mon, 21 Dec 2026 07:21:57 +0000",
-      "source": "Naval News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
       "title": "Tracking America’s latest conflict: The Iran war timeline",
       "link": "https://taskandpurpose.com/news/iran-war-timeline/",
       "published": "Mon, 21 Dec 2026 10:47:43 -0500",
@@ -681,6 +672,16 @@
       "source": "Military Times",
       "categories": [
         "deployment"
+      ]
+    },
+    {
+      "title": "Skillman Sworn in as Vice Chief of Naval Operations",
+      "link": "https://news.usni.org/2026/12/21/skillman-sworn-in-as-vice-chief-of-naval-operations",
+      "published": "Mon, 21 Dec 2026 23:08:16 +0000",
+      "source": "USNI News",
+      "categories": [
+        "deployment",
+        "exercise"
       ]
     }
   ],
@@ -876,18 +877,18 @@
     }
   ],
   "_threat_indicators": {
-    "deployment_articles": 17,
+    "deployment_articles": 16,
     "conflict_articles": 2,
     "exercise_articles": 2,
     "total_articles": 50,
-    "computed_at": "2026-12-23T04:46:54.416473+00:00",
+    "computed_at": "2026-12-23T11:53:42.862379+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
       "[Task & Purpose] US military doctors fear lifesaving lessons of Iraq and Afghanistan are slipping away",
       "[Task & Purpose] USS George Bush deployment extended for the third time to support Iran war",
       "[USNI News] Attack Boat Arkansas Delivers to Navy, Amphib Harrisburg Completes Acceptance Trails",
-      "[Naval News] Gaining Time at Sea: HAVELSAN’s Approach to Surface Naval Command and Control",
-      "[Task & Purpose] Tracking America’s latest conflict: The Iran war timeline"
+      "[Task & Purpose] Tracking America’s latest conflict: The Iran war timeline",
+      "[Task & Purpose] Iraq War vet who created one of the most authentic portrayals of the Marine Corps is making a movie"
     ]
   },
   "ground_intel": {
@@ -898,9 +899,9 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-23T04:46:54.416518+00:00",
+    "last_successful_update": "2026-12-23T11:53:42.862424+00:00",
     "article_count": 50,
-    "categorized_count": 20,
+    "categorized_count": 19,
     "freshest_source": "Task & Purpose",
     "freshest_title": "US military doctors fear lifesaving lessons of Iraq and Afghanistan are slipping away",
     "freshest_published": "Fri, 18 Dec 2026 12:05:05 -0500"
