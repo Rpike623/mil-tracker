@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-23T18:17:13Z",
-  "version": 3299,
+  "generated_utc": "2026-12-23T23:34:25Z",
+  "version": 3300,
   "breaking_alert": "Task & Purpose: USS George Bush deployment extended for the third time to support Iran war",
   "naval_deployments": [
     {
@@ -853,6 +853,26 @@
       "categories": [
         "conflict"
       ]
+    },
+    {
+      "title": "Ukraine takes out first Russian target with homegrown ballistic missile",
+      "link": "https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile/",
+      "published": "Wed, 23 Dec 2026 22:54:56 +0000",
+      "source": "Defense News",
+      "categories": [
+        "deployment",
+        "conflict"
+      ]
+    },
+    {
+      "title": "Ukraine takes out first Russian target with homegrown ballistic missile",
+      "link": "https://www.militarytimes.com/industry/techwatch/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile/",
+      "published": "Wed, 23 Dec 2026 22:54:56 +0000",
+      "source": "Military Times",
+      "categories": [
+        "deployment",
+        "conflict"
+      ]
     }
   ],
   "_exercise_news_refs": [
@@ -877,11 +897,11 @@
     }
   ],
   "_threat_indicators": {
-    "deployment_articles": 13,
-    "conflict_articles": 2,
+    "deployment_articles": 14,
+    "conflict_articles": 4,
     "exercise_articles": 2,
     "total_articles": 50,
-    "computed_at": "2026-12-23T18:17:11.536840+00:00",
+    "computed_at": "2026-12-23T23:34:20.807989+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
       "[Task & Purpose] USS George Bush deployment extended for the third time to support Iran war",
@@ -899,9 +919,9 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-23T18:17:11.536884+00:00",
+    "last_successful_update": "2026-12-23T23:34:20.808031+00:00",
     "article_count": 50,
-    "categorized_count": 16,
+    "categorized_count": 17,
     "freshest_source": "Task & Purpose",
     "freshest_title": "USS George Bush deployment extended for the third time to support Iran war",
     "freshest_published": "Fri, 18 Dec 2026 12:30:48 -0500"
