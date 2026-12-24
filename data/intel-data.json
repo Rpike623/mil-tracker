@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-24T17:32:09Z",
-  "version": 3303,
+  "generated_utc": "2026-12-24T22:15:23Z",
+  "version": 3304,
   "breaking_alert": "Task & Purpose: Iraq War vet who created one of the most authentic portrayals of the Marine Corps is making a movie",
   "naval_deployments": [
     {
@@ -863,16 +863,6 @@
         "deployment",
         "conflict"
       ]
-    },
-    {
-      "title": "Ukraine takes out first Russian target with homegrown ballistic missile",
-      "link": "https://www.militarytimes.com/industry/techwatch/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile/",
-      "published": "Wed, 23 Dec 2026 22:54:56 +0000",
-      "source": "Military Times",
-      "categories": [
-        "deployment",
-        "conflict"
-      ]
     }
   ],
   "_exercise_news_refs": [
@@ -897,11 +887,11 @@
     }
   ],
   "_threat_indicators": {
-    "deployment_articles": 13,
-    "conflict_articles": 4,
+    "deployment_articles": 12,
+    "conflict_articles": 3,
     "exercise_articles": 2,
     "total_articles": 50,
-    "computed_at": "2026-12-24T17:32:07.566873+00:00",
+    "computed_at": "2026-12-24T22:15:21.687760+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
       "[Task & Purpose] Iraq War vet who created one of the most authentic portrayals of the Marine Corps is making a movie",
@@ -919,9 +909,9 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-24T17:32:07.566911+00:00",
+    "last_successful_update": "2026-12-24T22:15:21.687805+00:00",
     "article_count": 50,
-    "categorized_count": 16,
+    "categorized_count": 15,
     "freshest_source": "Task & Purpose",
     "freshest_title": "Iraq War vet who created one of the most authentic portrayals of the Marine Corps is making a movie",
     "freshest_published": "Mon, 21 Dec 2026 12:45:05 -0500"
