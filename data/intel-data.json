@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-25T09:36:45Z",
-  "version": 3306,
-  "breaking_alert": "Task & Purpose: Iraq War vet who created one of the most authentic portrayals of the Marine Corps is making a movie",
+  "generated_utc": "2026-12-25T16:54:54Z",
+  "version": 3307,
+  "breaking_alert": "Naval News: Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
   "naval_deployments": [
     {
       "name": "CSG-3 — USS Abraham Lincoln (CVN-72)",
@@ -594,40 +594,21 @@
   ],
   "_naval_news_refs": [
     {
-      "title": "Iraq War vet who created one of the most authentic portrayals of the Marine Corps is making a movie",
-      "link": "https://taskandpurpose.com/culture/terminal-lance-white-donkey-movie/",
-      "published": "Mon, 21 Dec 2026 12:45:05 -0500",
-      "source": "Task & Purpose",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "Chinese Carrier Liaoning Wraps Record-Breaking Patrol",
-      "link": "https://news.usni.org/2026/12/21/chinese-carrier-liaoning-wraps-record-breaking-patrol",
-      "published": "Mon, 21 Dec 2026 18:47:47 +0000",
-      "source": "USNI News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "Fairbanks Morse Defense’s Truflo Marine Signs MOU with Babcock to Enhance Support for Fleet Availability",
-      "link": "https://www.navalnews.com/naval-news/2026/12/fairbanks-morse-defenses-truflo-marine-signs-mou-with-babcock-to-enhance-support-for-fleet-availability/",
-      "published": "Mon, 21 Dec 2026 21:03:42 +0000",
+      "title": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
+      "link": "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine/",
+      "published": "Fri, 25 Dec 2026 10:36:14 +0000",
       "source": "Naval News",
       "categories": [
         "deployment"
       ]
     },
     {
-      "title": "Skillman Sworn in as Vice Chief of Naval Operations",
-      "link": "https://news.usni.org/2026/12/21/skillman-sworn-in-as-vice-chief-of-naval-operations",
-      "published": "Mon, 21 Dec 2026 23:08:16 +0000",
-      "source": "USNI News",
+      "title": "Iraq War vet who created one of the most authentic portrayals of the Marine Corps is making a movie",
+      "link": "https://taskandpurpose.com/culture/terminal-lance-white-donkey-movie/",
+      "published": "Mon, 21 Dec 2026 12:45:05 -0500",
+      "source": "Task & Purpose",
       "categories": [
-        "deployment",
-        "exercise"
+        "deployment"
       ]
     },
     {
@@ -682,6 +663,25 @@
       "source": "Naval News",
       "categories": [
         "deployment"
+      ]
+    },
+    {
+      "title": "Tracking America’s latest conflict: The Iran war timeline",
+      "link": "https://taskandpurpose.com/news/iran-war-timeline/",
+      "published": "Wed, 23 Dec 2026 08:41:15 -0500",
+      "source": "Task & Purpose",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "Ukraine takes out first Russian target with homegrown ballistic missile",
+      "link": "https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile/",
+      "published": "Wed, 23 Dec 2026 22:54:56 +0000",
+      "source": "Defense News",
+      "categories": [
+        "deployment",
+        "conflict"
       ]
     }
   ],
@@ -867,16 +867,6 @@
   ],
   "_exercise_news_refs": [
     {
-      "title": "Skillman Sworn in as Vice Chief of Naval Operations",
-      "link": "https://news.usni.org/2026/12/21/skillman-sworn-in-as-vice-chief-of-naval-operations",
-      "published": "Mon, 21 Dec 2026 23:08:16 +0000",
-      "source": "USNI News",
-      "categories": [
-        "deployment",
-        "exercise"
-      ]
-    },
-    {
       "title": "Special operations soldier convicted of wire fraud for Maduro raid bet",
       "link": "https://taskandpurpose.com/news/soldier-van-dyke-convicted-polymarket/",
       "published": "Sun, 20 Dec 2026 14:15:58 -0500",
@@ -887,18 +877,18 @@
     }
   ],
   "_threat_indicators": {
-    "deployment_articles": 12,
+    "deployment_articles": 10,
     "conflict_articles": 3,
-    "exercise_articles": 2,
+    "exercise_articles": 1,
     "total_articles": 50,
-    "computed_at": "2026-12-25T09:36:41.565398+00:00",
+    "computed_at": "2026-12-25T16:54:32.698865+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
+      "[Naval News] Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
       "[Task & Purpose] Iraq War vet who created one of the most authentic portrayals of the Marine Corps is making a movie",
-      "[USNI News] Chinese Carrier Liaoning Wraps Record-Breaking Patrol",
-      "[Naval News] Fairbanks Morse Defense’s Truflo Marine Signs MOU with Babcock to Enhance Support for Fleet Availability",
-      "[USNI News] Skillman Sworn in as Vice Chief of Naval Operations",
-      "[Task & Purpose] Special operations soldier convicted of wire fraud for Maduro raid bet"
+      "[Task & Purpose] Special operations soldier convicted of wire fraud for Maduro raid bet",
+      "[Task & Purpose] Navy orders commands to report any injuries from the Iran war",
+      "[Military Times] Military Sealift Command set to deliver 124,971 Christmas meals to deployed sailors and Marines"
     ]
   },
   "ground_intel": {
@@ -909,12 +899,12 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-25T09:36:41.565446+00:00",
+    "last_successful_update": "2026-12-25T16:54:32.698910+00:00",
     "article_count": 50,
-    "categorized_count": 15,
-    "freshest_source": "Task & Purpose",
-    "freshest_title": "Iraq War vet who created one of the most authentic portrayals of the Marine Corps is making a movie",
-    "freshest_published": "Mon, 21 Dec 2026 12:45:05 -0500"
+    "categorized_count": 13,
+    "freshest_source": "Naval News",
+    "freshest_title": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
+    "freshest_published": "Fri, 25 Dec 2026 10:36:14 +0000"
   },
   "_firms_hotspots": []
 }
