@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-24T22:15:23Z",
-  "version": 3304,
+  "generated_utc": "2026-12-25T02:48:52Z",
+  "version": 3305,
   "breaking_alert": "Task & Purpose: Iraq War vet who created one of the most authentic portrayals of the Marine Corps is making a movie",
   "naval_deployments": [
     {
@@ -891,7 +891,7 @@
     "conflict_articles": 3,
     "exercise_articles": 2,
     "total_articles": 50,
-    "computed_at": "2026-12-24T22:15:21.687760+00:00",
+    "computed_at": "2026-12-25T02:48:43.349525+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
       "[Task & Purpose] Iraq War vet who created one of the most authentic portrayals of the Marine Corps is making a movie",
@@ -909,7 +909,7 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-24T22:15:21.687805+00:00",
+    "last_successful_update": "2026-12-25T02:48:43.349570+00:00",
     "article_count": 50,
     "categorized_count": 15,
     "freshest_source": "Task & Purpose",
