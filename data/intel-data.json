@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-26T01:52:43Z",
-  "version": 3309,
-  "breaking_alert": "Naval News: Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
+  "generated_utc": "2026-12-26T07:53:45Z",
+  "version": 3310,
+  "breaking_alert": "Task & Purpose: Iraq War vet who created one of the most authentic portrayals of the Marine Corps is making a movie",
   "naval_deployments": [
     {
       "name": "CSG-3 — USS Abraham Lincoln (CVN-72)",
@@ -594,15 +594,6 @@
   ],
   "_naval_news_refs": [
     {
-      "title": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
-      "link": "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine/",
-      "published": "Fri, 25 Dec 2026 10:36:14 +0000",
-      "source": "Naval News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
       "title": "Iraq War vet who created one of the most authentic portrayals of the Marine Corps is making a movie",
       "link": "https://taskandpurpose.com/culture/terminal-lance-white-donkey-movie/",
       "published": "Mon, 21 Dec 2026 12:45:05 -0500",
@@ -630,15 +621,6 @@
       ]
     },
     {
-      "title": "Vietnam Unveils ASW Corvette and Naval Weapons at VIDEX 2026",
-      "link": "https://www.navalnews.com/naval-news/2026/12/vietnam-asw-corvette-naval-weapons-videx-2026/",
-      "published": "Tue, 22 Dec 2026 09:22:39 +0000",
-      "source": "Naval News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
       "title": "GAO Report on Navy Submarine Construction",
       "link": "https://news.usni.org/2026/12/22/gao-report-on-navy-submarine-construction",
       "published": "Tue, 22 Dec 2026 14:31:24 +0000",
@@ -652,15 +634,6 @@
       "link": "https://www.defensenews.com/industry/techwatch/2026/12/22/us-navys-virginia-class-submarines-are-3-years-behind-schedule/",
       "published": "Tue, 22 Dec 2026 15:31:28 +0000",
       "source": "Defense News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "South Korea Receives 2nd KDX-III Batch-II Aegis Destroyer",
-      "link": "https://www.navalnews.com/naval-news/2026/12/south-korea-kdx-iii-batch-ii-aegis-destroyer-roks-dasan-jeong-yak-yong/",
-      "published": "Tue, 22 Dec 2026 16:36:16 +0000",
-      "source": "Naval News",
       "categories": [
         "deployment"
       ]
@@ -877,18 +850,18 @@
     }
   ],
   "_threat_indicators": {
-    "deployment_articles": 10,
+    "deployment_articles": 7,
     "conflict_articles": 3,
     "exercise_articles": 1,
-    "total_articles": 50,
-    "computed_at": "2026-12-26T01:52:40.393202+00:00",
+    "total_articles": 40,
+    "computed_at": "2026-12-26T07:53:39.199016+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
-      "[Naval News] Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
       "[Task & Purpose] Iraq War vet who created one of the most authentic portrayals of the Marine Corps is making a movie",
       "[Task & Purpose] Special operations soldier convicted of wire fraud for Maduro raid bet",
       "[Task & Purpose] Navy orders commands to report any injuries from the Iran war",
-      "[Military Times] Military Sealift Command set to deliver 124,971 Christmas meals to deployed sailors and Marines"
+      "[Military Times] Military Sealift Command set to deliver 124,971 Christmas meals to deployed sailors and Marines",
+      "[USNI News] GAO Report on Navy Submarine Construction"
     ]
   },
   "ground_intel": {
@@ -899,12 +872,12 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-26T01:52:40.393243+00:00",
-    "article_count": 50,
-    "categorized_count": 13,
-    "freshest_source": "Naval News",
-    "freshest_title": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
-    "freshest_published": "Fri, 25 Dec 2026 10:36:14 +0000"
+    "last_successful_update": "2026-12-26T07:53:39.199053+00:00",
+    "article_count": 40,
+    "categorized_count": 10,
+    "freshest_source": "Task & Purpose",
+    "freshest_title": "Iraq War vet who created one of the most authentic portrayals of the Marine Corps is making a movie",
+    "freshest_published": "Mon, 21 Dec 2026 12:45:05 -0500"
   },
   "_firms_hotspots": []
 }
