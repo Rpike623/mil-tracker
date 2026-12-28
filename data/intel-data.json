@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-28T01:45:20Z",
-  "version": 3318,
+  "generated_utc": "2026-12-28T08:55:12Z",
+  "version": 3319,
   "breaking_alert": "Naval News: Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
   "naval_deployments": [
     {
@@ -819,6 +819,15 @@
   },
   "_conflict_news_refs": [
     {
+      "title": "US forces launch ‘precision strike’ on Cuba, Trump says",
+      "link": "https://taskandpurpose.com/news/us-strikes-cuba-havana/",
+      "published": "Mon, 28 Dec 2026 03:20:11 -0500",
+      "source": "Task & Purpose",
+      "categories": [
+        "conflict"
+      ]
+    },
+    {
       "title": "US Navy ship spotted off Cuba as fears of military strike mount",
       "link": "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/",
       "published": "Sat, 26 Dec 2026 18:58:15 +0000",
@@ -853,16 +862,6 @@
       "categories": [
         "conflict"
       ]
-    },
-    {
-      "title": "Ukraine takes out first Russian target with homegrown ballistic missile",
-      "link": "https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile/",
-      "published": "Wed, 23 Dec 2026 22:54:56 +0000",
-      "source": "Defense News",
-      "categories": [
-        "deployment",
-        "conflict"
-      ]
     }
   ],
   "_exercise_news_refs": [
@@ -878,17 +877,17 @@
   ],
   "_threat_indicators": {
     "deployment_articles": 8,
-    "conflict_articles": 5,
+    "conflict_articles": 6,
     "exercise_articles": 1,
     "total_articles": 50,
-    "computed_at": "2026-12-28T01:45:10.502910+00:00",
+    "computed_at": "2026-12-28T08:55:11.063628+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
       "[Naval News] Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
       "[Task & Purpose] Iraq War vet who created one of the most authentic portrayals of the Marine Corps is making a movie",
+      "[Task & Purpose] US forces launch ‘precision strike’ on Cuba, Trump says",
       "[Defense News] US Navy ship spotted off Cuba as fears of military strike mount",
-      "[Military Times] US Navy ship spotted off Cuba as fears of military strike mount",
-      "[Task & Purpose] Special operations soldier convicted of wire fraud for Maduro raid bet"
+      "[Military Times] US Navy ship spotted off Cuba as fears of military strike mount"
     ]
   },
   "ground_intel": {
@@ -899,9 +898,9 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-28T01:45:10.502952+00:00",
+    "last_successful_update": "2026-12-28T08:55:11.063673+00:00",
     "article_count": 50,
-    "categorized_count": 13,
+    "categorized_count": 14,
     "freshest_source": "Naval News",
     "freshest_title": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
     "freshest_published": "Fri, 25 Dec 2026 10:36:14 +0000"
