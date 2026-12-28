@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-28T08:55:12Z",
-  "version": 3319,
+  "generated_utc": "2026-12-28T19:30:39Z",
+  "version": 3320,
   "breaking_alert": "Naval News: Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
   "naval_deployments": [
     {
@@ -612,6 +612,33 @@
       ]
     },
     {
+      "title": "Trump says US hit military targets in Cuba",
+      "link": "https://www.defensenews.com/global/the-americas/2026/12/28/trump-says-us-hit-military-targets-in-cuba/",
+      "published": "Mon, 28 Dec 2026 10:10:20 +0000",
+      "source": "Defense News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "Trump says US hit military targets in Cuba",
+      "link": "https://www.militarytimes.com/pentagon/2026/12/28/trump-says-us-hit-military-targets-in-cuba/",
+      "published": "Mon, 28 Dec 2026 10:10:20 +0000",
+      "source": "Military Times",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "USNI News Fleet and Marine Tracker: Dec. 28, 2026",
+      "link": "https://news.usni.org/2026/12/28/usni-news-fleet-and-marine-tracker-dec-28-2026",
+      "published": "Mon, 28 Dec 2026 18:58:42 +0000",
+      "source": "USNI News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
       "title": "Navy orders commands to report any injuries from the Iran war",
       "link": "https://taskandpurpose.com/news/navy-iran-war-injury-report/",
       "published": "Sun, 20 Dec 2026 16:23:36 -0500",
@@ -625,15 +652,6 @@
       "link": "https://www.navalnews.com/naval-news/2026/12/taiwan-hai-kun-submarine-first-deep-submergence-trial/",
       "published": "Sun, 27 Dec 2026 09:29:28 +0000",
       "source": "Naval News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "GAO Report on Navy Submarine Construction",
-      "link": "https://news.usni.org/2026/12/22/gao-report-on-navy-submarine-construction",
-      "published": "Tue, 22 Dec 2026 14:31:24 +0000",
-      "source": "USNI News",
       "categories": [
         "deployment"
       ]
@@ -654,16 +672,6 @@
       "source": "Task & Purpose",
       "categories": [
         "deployment"
-      ]
-    },
-    {
-      "title": "Ukraine takes out first Russian target with homegrown ballistic missile",
-      "link": "https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile/",
-      "published": "Wed, 23 Dec 2026 22:54:56 +0000",
-      "source": "Defense News",
-      "categories": [
-        "deployment",
-        "conflict"
       ]
     }
   ],
@@ -828,66 +836,56 @@
       ]
     },
     {
-      "title": "US Navy ship spotted off Cuba as fears of military strike mount",
-      "link": "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/",
-      "published": "Sat, 26 Dec 2026 18:58:15 +0000",
+      "title": "Blasts heard in Havana as US strikes Cuba",
+      "link": "https://www.defensenews.com/video/2026/12/28/blasts-heard-in-havana-as-us-strikes-cuba/",
+      "published": "Mon, 28 Dec 2026 13:44:43 +0000",
       "source": "Defense News",
       "categories": [
         "conflict"
       ]
     },
     {
-      "title": "US Navy ship spotted off Cuba as fears of military strike mount",
-      "link": "https://www.militarytimes.com/news/your-military/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/",
-      "published": "Sat, 26 Dec 2026 18:58:15 +0000",
+      "title": "Blasts heard in Havana as US strikes Cuba",
+      "link": "https://www.militarytimes.com/video/2026/12/28/blasts-heard-in-havana-as-us-strikes-cuba/",
+      "published": "Mon, 28 Dec 2026 13:44:43 +0000",
       "source": "Military Times",
       "categories": [
         "conflict"
       ]
     },
     {
-      "title": "Seven Killed in Three U.S. Strikes on Alleged Drug Boats",
-      "link": "https://news.usni.org/2026/12/22/seven-killed-in-three-u-s-strikes-on-alleged-drug-boats",
-      "published": "Tue, 22 Dec 2026 17:20:08 +0000",
+      "title": "UPDATED: U.S. F-35s Strike Cuban Drone Facilities in Havana",
+      "link": "https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say",
+      "published": "Mon, 28 Dec 2026 14:19:43 +0000",
       "source": "USNI News",
       "categories": [
         "conflict"
       ]
     },
     {
-      "title": "2 Killed in Strike on Alleged Drug Boat",
-      "link": "https://news.usni.org/2026/12/23/2-killed-in-strike-on-alleged-drug-boat",
-      "published": "Wed, 23 Dec 2026 15:57:23 +0000",
-      "source": "USNI News",
+      "title": "Trump, Hegseth post about Cuba strikes",
+      "link": "https://www.defensenews.com/video/2026/12/28/trump-hegseth-post-about-cuba-strikes/",
+      "published": "Mon, 28 Dec 2026 14:49:02 +0000",
+      "source": "Defense News",
       "categories": [
         "conflict"
       ]
     }
   ],
-  "_exercise_news_refs": [
-    {
-      "title": "Special operations soldier convicted of wire fraud for Maduro raid bet",
-      "link": "https://taskandpurpose.com/news/soldier-van-dyke-convicted-polymarket/",
-      "published": "Sun, 20 Dec 2026 14:15:58 -0500",
-      "source": "Task & Purpose",
-      "categories": [
-        "exercise"
-      ]
-    }
-  ],
+  "_exercise_news_refs": [],
   "_threat_indicators": {
-    "deployment_articles": 8,
-    "conflict_articles": 6,
-    "exercise_articles": 1,
+    "deployment_articles": 9,
+    "conflict_articles": 15,
+    "exercise_articles": 0,
     "total_articles": 50,
-    "computed_at": "2026-12-28T08:55:11.063628+00:00",
-    "manual_override": "DEFCON_3",
+    "computed_at": "2026-12-28T19:30:34.717471+00:00",
+    "manual_override": "DEFCON_2",
     "breaking_events": [
       "[Naval News] Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
       "[Task & Purpose] Iraq War vet who created one of the most authentic portrayals of the Marine Corps is making a movie",
       "[Task & Purpose] US forces launch ‘precision strike’ on Cuba, Trump says",
-      "[Defense News] US Navy ship spotted off Cuba as fears of military strike mount",
-      "[Military Times] US Navy ship spotted off Cuba as fears of military strike mount"
+      "[Defense News] Trump says US hit military targets in Cuba",
+      "[Military Times] Trump says US hit military targets in Cuba"
     ]
   },
   "ground_intel": {
@@ -898,9 +896,9 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-28T08:55:11.063673+00:00",
+    "last_successful_update": "2026-12-28T19:30:34.717514+00:00",
     "article_count": 50,
-    "categorized_count": 14,
+    "categorized_count": 24,
     "freshest_source": "Naval News",
     "freshest_title": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
     "freshest_published": "Fri, 25 Dec 2026 10:36:14 +0000"
