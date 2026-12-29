@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-29T18:21:15Z",
-  "version": 3323,
-  "breaking_alert": "Task & Purpose: US forces launch ‘precision strike’ on Cuba, Trump says",
+  "generated_utc": "2026-12-29T23:58:12Z",
+  "version": 3324,
+  "breaking_alert": "Naval News: Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
   "naval_deployments": [
     {
       "name": "CSG-3 — USS Abraham Lincoln (CVN-72)",
@@ -594,10 +594,46 @@
   ],
   "_naval_news_refs": [
     {
+      "title": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
+      "link": "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine/",
+      "published": "Fri, 25 Dec 2026 10:36:14 +0000",
+      "source": "Naval News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
       "title": "USNI News Fleet and Marine Tracker: Dec. 28, 2026",
       "link": "https://news.usni.org/2026/12/28/usni-news-fleet-and-marine-tracker-dec-28-2026",
       "published": "Mon, 28 Dec 2026 18:58:42 +0000",
       "source": "USNI News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "Taiwan’s Hai Kun Submarine Conducts First Deep-Submergence Trial",
+      "link": "https://www.navalnews.com/naval-news/2026/12/taiwan-hai-kun-submarine-first-deep-submergence-trial/",
+      "published": "Sun, 27 Dec 2026 09:29:28 +0000",
+      "source": "Naval News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "Unique Navy warship’s presence around Cuba highlights its value to the fleet",
+      "link": "https://www.militarytimes.com/news/2026/12/29/unique-navy-warships-presence-around-cuba-highlights-its-value-to-the-fleet/",
+      "published": "Tue, 29 Dec 2026 18:54:13 +0000",
+      "source": "Military Times",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "Ousted Army V Corps commander arrested, charged with DWI",
+      "link": "https://www.militarytimes.com/news/2026/12/29/ousted-army-v-corps-commander-arrested-charged-with-dwi/",
+      "published": "Tue, 29 Dec 2026 21:45:42 +0000",
+      "source": "Military Times",
       "categories": [
         "deployment"
       ]
@@ -782,15 +818,6 @@
       ]
     },
     {
-      "title": "Trump, Hegseth post about Cuba strikes",
-      "link": "https://www.defensenews.com/video/2026/12/28/trump-hegseth-post-about-cuba-strikes/",
-      "published": "Mon, 28 Dec 2026 14:49:02 +0000",
-      "source": "Defense News",
-      "categories": [
-        "conflict"
-      ]
-    },
-    {
       "title": "What we know about US strikes on Cuba",
       "link": "https://taskandpurpose.com/news/us-strikes-cuba-what-we-know/",
       "published": "Mon, 28 Dec 2026 15:39:42 -0500",
@@ -807,20 +834,29 @@
       "categories": [
         "conflict"
       ]
+    },
+    {
+      "title": "Pentagon reinforced Guantanamo Bay ahead of US strikes on Cuba",
+      "link": "https://www.defensenews.com/newsletters/daily-news-roundup/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba/",
+      "published": "Mon, 28 Dec 2026 18:29:36 +0000",
+      "source": "Defense News",
+      "categories": [
+        "conflict"
+      ]
     }
   ],
   "_exercise_news_refs": [],
   "_threat_indicators": {
-    "deployment_articles": 2,
-    "conflict_articles": 11,
+    "deployment_articles": 6,
+    "conflict_articles": 8,
     "exercise_articles": 0,
-    "total_articles": 40,
-    "computed_at": "2026-12-29T18:21:09.015176+00:00",
+    "total_articles": 50,
+    "computed_at": "2026-12-29T23:58:10.209549+00:00",
     "manual_override": "DEFCON_2",
     "breaking_events": [
+      "[Naval News] Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
       "[Task & Purpose] US forces launch ‘precision strike’ on Cuba, Trump says",
       "[USNI News] UPDATED: U.S. F-35s Strike Cuban Drone Facilities in Havana",
-      "[Defense News] Trump, Hegseth post about Cuba strikes",
       "[Task & Purpose] What we know about US strikes on Cuba",
       "[Defense News] Trump, officials outline Cuba strikes"
     ]
@@ -833,12 +869,12 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-29T18:21:09.015207+00:00",
-    "article_count": 40,
-    "categorized_count": 13,
-    "freshest_source": "Task & Purpose",
-    "freshest_title": "US forces launch ‘precision strike’ on Cuba, Trump says",
-    "freshest_published": "Mon, 28 Dec 2026 03:20:11 -0500"
+    "last_successful_update": "2026-12-29T23:58:10.209593+00:00",
+    "article_count": 50,
+    "categorized_count": 14,
+    "freshest_source": "Naval News",
+    "freshest_title": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
+    "freshest_published": "Fri, 25 Dec 2026 10:36:14 +0000"
   },
   "_firms_hotspots": []
 }
