@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-29T02:38:51Z",
-  "version": 3321,
+  "generated_utc": "2026-12-29T10:08:23Z",
+  "version": 3322,
   "breaking_alert": "Naval News: Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
   "naval_deployments": [
     {
@@ -639,15 +639,6 @@
       ]
     },
     {
-      "title": "South Korea Receives 2nd KDX-III Batch-II Aegis Destroyer",
-      "link": "https://www.navalnews.com/naval-news/2026/12/south-korea-kdx-iii-batch-ii-aegis-destroyer-roks-dasan-jeong-yak-yong/",
-      "published": "Tue, 22 Dec 2026 16:36:16 +0000",
-      "source": "Naval News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
       "title": "Tracking America’s latest conflict: The Iran war timeline",
       "link": "https://taskandpurpose.com/news/iran-war-timeline/",
       "published": "Wed, 23 Dec 2026 08:41:15 -0500",
@@ -856,11 +847,11 @@
   ],
   "_exercise_news_refs": [],
   "_threat_indicators": {
-    "deployment_articles": 7,
+    "deployment_articles": 6,
     "conflict_articles": 15,
     "exercise_articles": 0,
     "total_articles": 50,
-    "computed_at": "2026-12-29T02:38:50.162738+00:00",
+    "computed_at": "2026-12-29T10:08:17.598402+00:00",
     "manual_override": "DEFCON_2",
     "breaking_events": [
       "[Naval News] Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
@@ -878,9 +869,9 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-29T02:38:50.162767+00:00",
+    "last_successful_update": "2026-12-29T10:08:17.598442+00:00",
     "article_count": 50,
-    "categorized_count": 22,
+    "categorized_count": 21,
     "freshest_source": "Naval News",
     "freshest_title": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
     "freshest_published": "Fri, 25 Dec 2026 10:36:14 +0000"
