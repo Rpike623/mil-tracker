@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-30T04:40:30Z",
-  "version": 3325,
+  "generated_utc": "2026-12-30T12:22:16Z",
+  "version": 3326,
   "breaking_alert": "Naval News: Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
   "naval_deployments": [
     {
@@ -827,18 +827,18 @@
       ]
     },
     {
-      "title": "Trump, officials outline Cuba strikes",
-      "link": "https://www.defensenews.com/video/2026/12/28/trump-officials-outline-cuba-strikes/",
-      "published": "Mon, 28 Dec 2026 16:32:18 +0000",
+      "title": "Pentagon reinforced Guantanamo Bay ahead of US strikes on Cuba",
+      "link": "https://www.defensenews.com/newsletters/daily-news-roundup/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba/",
+      "published": "Mon, 28 Dec 2026 18:29:36 +0000",
       "source": "Defense News",
       "categories": [
         "conflict"
       ]
     },
     {
-      "title": "Pentagon reinforced Guantanamo Bay ahead of US strikes on Cuba",
-      "link": "https://www.defensenews.com/newsletters/daily-news-roundup/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba/",
-      "published": "Mon, 28 Dec 2026 18:29:36 +0000",
+      "title": "US used refueling, intelligence, fighter aircraft in Cuba strikes",
+      "link": "https://www.defensenews.com/air/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes/",
+      "published": "Mon, 28 Dec 2026 19:08:23 +0000",
       "source": "Defense News",
       "categories": [
         "conflict"
@@ -848,17 +848,17 @@
   "_exercise_news_refs": [],
   "_threat_indicators": {
     "deployment_articles": 6,
-    "conflict_articles": 8,
+    "conflict_articles": 7,
     "exercise_articles": 0,
     "total_articles": 50,
-    "computed_at": "2026-12-30T04:40:24.817731+00:00",
-    "manual_override": "DEFCON_2",
+    "computed_at": "2026-12-30T12:22:11.065785+00:00",
+    "manual_override": "DEFCON_3",
     "breaking_events": [
       "[Naval News] Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
       "[Task & Purpose] US forces launch ‘precision strike’ on Cuba, Trump says",
       "[USNI News] UPDATED: U.S. F-35s Strike Cuban Drone Facilities in Havana",
       "[Task & Purpose] What we know about US strikes on Cuba",
-      "[Defense News] Trump, officials outline Cuba strikes"
+      "[Defense News] Pentagon reinforced Guantanamo Bay ahead of US strikes on Cuba"
     ]
   },
   "ground_intel": {
@@ -869,9 +869,9 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-30T04:40:24.817760+00:00",
+    "last_successful_update": "2026-12-30T12:22:11.065822+00:00",
     "article_count": 50,
-    "categorized_count": 14,
+    "categorized_count": 13,
     "freshest_source": "Naval News",
     "freshest_title": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
     "freshest_published": "Fri, 25 Dec 2026 10:36:14 +0000"
