@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-30T12:22:16Z",
-  "version": 3326,
+  "generated_utc": "2026-12-30T19:57:10Z",
+  "version": 3327,
   "breaking_alert": "Naval News: Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
   "naval_deployments": [
     {
@@ -646,6 +646,16 @@
       "categories": [
         "deployment"
       ]
+    },
+    {
+      "title": "‘Tis the season: USS Rafael Peralta sailor asks Trump for more missiles in Christmas call",
+      "link": "https://www.militarytimes.com/news/your-military/2026/12/30/tis-the-season-uss-rafael-peralta-sailor-asks-trump-for-more-missiles-in-christmas-call/",
+      "published": "Wed, 30 Dec 2026 15:44:06 +0000",
+      "source": "Military Times",
+      "categories": [
+        "deployment",
+        "conflict"
+      ]
     }
   ],
   "centcom_assets": {
@@ -827,38 +837,39 @@
       ]
     },
     {
-      "title": "Pentagon reinforced Guantanamo Bay ahead of US strikes on Cuba",
-      "link": "https://www.defensenews.com/newsletters/daily-news-roundup/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba/",
-      "published": "Mon, 28 Dec 2026 18:29:36 +0000",
+      "title": "Polymarket bets placed before US strikes on Cuba, report says",
+      "link": "https://www.defensenews.com/pentagon/2026/12/28/polymarket-bets-placed-before-us-strikes-on-cuba-report-says/",
+      "published": "Mon, 28 Dec 2026 21:12:53 +0000",
       "source": "Defense News",
       "categories": [
         "conflict"
       ]
     },
     {
-      "title": "US used refueling, intelligence, fighter aircraft in Cuba strikes",
-      "link": "https://www.defensenews.com/air/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes/",
-      "published": "Mon, 28 Dec 2026 19:08:23 +0000",
-      "source": "Defense News",
+      "title": "‘Tis the season: USS Rafael Peralta sailor asks Trump for more missiles in Christmas call",
+      "link": "https://www.militarytimes.com/news/your-military/2026/12/30/tis-the-season-uss-rafael-peralta-sailor-asks-trump-for-more-missiles-in-christmas-call/",
+      "published": "Wed, 30 Dec 2026 15:44:06 +0000",
+      "source": "Military Times",
       "categories": [
+        "deployment",
         "conflict"
       ]
     }
   ],
   "_exercise_news_refs": [],
   "_threat_indicators": {
-    "deployment_articles": 6,
-    "conflict_articles": 7,
+    "deployment_articles": 7,
+    "conflict_articles": 5,
     "exercise_articles": 0,
     "total_articles": 50,
-    "computed_at": "2026-12-30T12:22:11.065785+00:00",
+    "computed_at": "2026-12-30T19:57:05.982623+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
       "[Naval News] Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
       "[Task & Purpose] US forces launch ‘precision strike’ on Cuba, Trump says",
       "[USNI News] UPDATED: U.S. F-35s Strike Cuban Drone Facilities in Havana",
       "[Task & Purpose] What we know about US strikes on Cuba",
-      "[Defense News] Pentagon reinforced Guantanamo Bay ahead of US strikes on Cuba"
+      "[USNI News] USNI News Fleet and Marine Tracker: Dec. 28, 2026"
     ]
   },
   "ground_intel": {
@@ -869,9 +880,9 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-30T12:22:11.065822+00:00",
+    "last_successful_update": "2026-12-30T19:57:05.982654+00:00",
     "article_count": 50,
-    "categorized_count": 13,
+    "categorized_count": 11,
     "freshest_source": "Naval News",
     "freshest_title": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
     "freshest_published": "Fri, 25 Dec 2026 10:36:14 +0000"
