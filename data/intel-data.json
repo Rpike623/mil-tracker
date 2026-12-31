@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-31T15:49:45Z",
-  "version": 3330,
+  "generated_utc": "2026-12-31T21:36:56Z",
+  "version": 3331,
   "breaking_alert": "Naval News: Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
   "naval_deployments": [
     {
@@ -621,6 +621,15 @@
       ]
     },
     {
+      "title": "Resiliency training belongs in military transition programs",
+      "link": "https://www.militarytimes.com/opinion/2026/12/31/resiliency-training-belongs-in-military-transition-programs/",
+      "published": "Thu, 31 Dec 2026 17:00:00 +0000",
+      "source": "Military Times",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
       "title": "Tracking America’s latest conflict: The Iran war timeline",
       "link": "https://taskandpurpose.com/news/iran-war-timeline/",
       "published": "Wed, 23 Dec 2026 08:41:15 -0500",
@@ -800,15 +809,6 @@
       ]
     },
     {
-      "title": "UPDATED: U.S. F-35s Strike Cuban Drone Facilities in Havana",
-      "link": "https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say",
-      "published": "Mon, 28 Dec 2026 14:19:43 +0000",
-      "source": "USNI News",
-      "categories": [
-        "conflict"
-      ]
-    },
-    {
       "title": "What we know about US strikes on Cuba",
       "link": "https://taskandpurpose.com/news/us-strikes-cuba-what-we-know/",
       "published": "Mon, 28 Dec 2026 15:39:42 -0500",
@@ -834,22 +834,31 @@
       "categories": [
         "conflict"
       ]
+    },
+    {
+      "title": "Lockheed Martin Tests Ramjet Missile For Army Maritime Strike Program",
+      "link": "https://news.usni.org/2026/12/31/lockheed-martin-tests-ramjet-missile-for-army-maritime-strike-program",
+      "published": "Thu, 31 Dec 2026 15:41:40 +0000",
+      "source": "USNI News",
+      "categories": [
+        "conflict"
+      ]
     }
   ],
   "_exercise_news_refs": [],
   "_threat_indicators": {
-    "deployment_articles": 5,
-    "conflict_articles": 6,
+    "deployment_articles": 6,
+    "conflict_articles": 5,
     "exercise_articles": 0,
     "total_articles": 50,
-    "computed_at": "2026-12-31T15:49:39.889442+00:00",
+    "computed_at": "2026-12-31T21:36:51.548019+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
       "[Naval News] Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
       "[Task & Purpose] US forces launch ‘precision strike’ on Cuba, Trump says",
-      "[USNI News] UPDATED: U.S. F-35s Strike Cuban Drone Facilities in Havana",
       "[Task & Purpose] What we know about US strikes on Cuba",
-      "[USNI News] USNI News Fleet and Marine Tracker: Dec. 28, 2026"
+      "[USNI News] USNI News Fleet and Marine Tracker: Dec. 28, 2026",
+      "[Naval News] Taiwan’s Hai Kun Submarine Conducts First Deep-Submergence Trial"
     ]
   },
   "ground_intel": {
@@ -860,7 +869,7 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-31T15:49:39.889475+00:00",
+    "last_successful_update": "2026-12-31T21:36:51.548046+00:00",
     "article_count": 50,
     "categorized_count": 11,
     "freshest_source": "Naval News",
