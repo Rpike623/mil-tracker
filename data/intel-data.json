@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-31T07:29:51Z",
-  "version": 3329,
+  "generated_utc": "2026-12-31T15:49:45Z",
+  "version": 3330,
   "breaking_alert": "Naval News: Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
   "naval_deployments": [
     {
@@ -630,16 +630,6 @@
       ]
     },
     {
-      "title": "‘Tis the season: USS Rafael Peralta sailor asks Trump for more missiles in Christmas call",
-      "link": "https://www.militarytimes.com/news/your-military/2026/12/30/tis-the-season-uss-rafael-peralta-sailor-asks-trump-for-more-missiles-in-christmas-call/",
-      "published": "Wed, 30 Dec 2026 15:44:06 +0000",
-      "source": "Military Times",
-      "categories": [
-        "deployment",
-        "conflict"
-      ]
-    },
-    {
       "title": "China Studying 6th Generation Carrier Fighter, Says Pentagon",
       "link": "https://news.usni.org/2026/12/30/china-studying-6th-generation-carrier-fighter-says-pentagon",
       "published": "Wed, 30 Dec 2026 22:42:07 +0000",
@@ -848,11 +838,11 @@
   ],
   "_exercise_news_refs": [],
   "_threat_indicators": {
-    "deployment_articles": 6,
+    "deployment_articles": 5,
     "conflict_articles": 6,
     "exercise_articles": 0,
     "total_articles": 50,
-    "computed_at": "2026-12-31T07:29:46.081576+00:00",
+    "computed_at": "2026-12-31T15:49:39.889442+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
       "[Naval News] Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
@@ -870,7 +860,7 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-31T07:29:46.081624+00:00",
+    "last_successful_update": "2026-12-31T15:49:39.889475+00:00",
     "article_count": 50,
     "categorized_count": 11,
     "freshest_source": "Naval News",
