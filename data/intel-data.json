@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-30T19:57:10Z",
-  "version": 3327,
-  "breaking_alert": "Naval News: Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
+  "generated_utc": "2026-12-31T00:46:10Z",
+  "version": 3328,
+  "breaking_alert": "Task & Purpose: US forces launch ‘precision strike’ on Cuba, Trump says",
   "naval_deployments": [
     {
       "name": "CSG-3 — USS Abraham Lincoln (CVN-72)",
@@ -594,37 +594,10 @@
   ],
   "_naval_news_refs": [
     {
-      "title": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
-      "link": "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine/",
-      "published": "Fri, 25 Dec 2026 10:36:14 +0000",
-      "source": "Naval News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
       "title": "USNI News Fleet and Marine Tracker: Dec. 28, 2026",
       "link": "https://news.usni.org/2026/12/28/usni-news-fleet-and-marine-tracker-dec-28-2026",
       "published": "Mon, 28 Dec 2026 18:58:42 +0000",
       "source": "USNI News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "Taiwan’s Hai Kun Submarine Conducts First Deep-Submergence Trial",
-      "link": "https://www.navalnews.com/naval-news/2026/12/taiwan-hai-kun-submarine-first-deep-submergence-trial/",
-      "published": "Sun, 27 Dec 2026 09:29:28 +0000",
-      "source": "Naval News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "Unique Navy warship’s presence around Cuba highlights its value to the fleet",
-      "link": "https://www.militarytimes.com/news/2026/12/29/unique-navy-warships-presence-around-cuba-highlights-its-value-to-the-fleet/",
-      "published": "Tue, 29 Dec 2026 18:54:13 +0000",
-      "source": "Military Times",
       "categories": [
         "deployment"
       ]
@@ -655,6 +628,15 @@
       "categories": [
         "deployment",
         "conflict"
+      ]
+    },
+    {
+      "title": "China Studying 6th Generation Carrier Fighter, Says Pentagon",
+      "link": "https://news.usni.org/2026/12/30/china-studying-6th-generation-carrier-fighter-says-pentagon",
+      "published": "Wed, 30 Dec 2026 22:42:07 +0000",
+      "source": "USNI News",
+      "categories": [
+        "deployment"
       ]
     }
   ],
@@ -858,18 +840,18 @@
   ],
   "_exercise_news_refs": [],
   "_threat_indicators": {
-    "deployment_articles": 7,
+    "deployment_articles": 5,
     "conflict_articles": 5,
     "exercise_articles": 0,
-    "total_articles": 50,
-    "computed_at": "2026-12-30T19:57:05.982623+00:00",
+    "total_articles": 40,
+    "computed_at": "2026-12-31T00:46:04.141699+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
-      "[Naval News] Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
       "[Task & Purpose] US forces launch ‘precision strike’ on Cuba, Trump says",
       "[USNI News] UPDATED: U.S. F-35s Strike Cuban Drone Facilities in Havana",
       "[Task & Purpose] What we know about US strikes on Cuba",
-      "[USNI News] USNI News Fleet and Marine Tracker: Dec. 28, 2026"
+      "[USNI News] USNI News Fleet and Marine Tracker: Dec. 28, 2026",
+      "[Defense News] Polymarket bets placed before US strikes on Cuba, report says"
     ]
   },
   "ground_intel": {
@@ -880,12 +862,12 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-30T19:57:05.982654+00:00",
-    "article_count": 50,
-    "categorized_count": 11,
-    "freshest_source": "Naval News",
-    "freshest_title": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
-    "freshest_published": "Fri, 25 Dec 2026 10:36:14 +0000"
+    "last_successful_update": "2026-12-31T00:46:04.141730+00:00",
+    "article_count": 40,
+    "categorized_count": 9,
+    "freshest_source": "Task & Purpose",
+    "freshest_title": "US forces launch ‘precision strike’ on Cuba, Trump says",
+    "freshest_published": "Mon, 28 Dec 2026 03:20:11 -0500"
   },
   "_firms_hotspots": []
 }
