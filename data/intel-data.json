@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-31T00:46:10Z",
-  "version": 3328,
-  "breaking_alert": "Task & Purpose: US forces launch ‘precision strike’ on Cuba, Trump says",
+  "generated_utc": "2026-12-31T07:29:51Z",
+  "version": 3329,
+  "breaking_alert": "Naval News: Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
   "naval_deployments": [
     {
       "name": "CSG-3 — USS Abraham Lincoln (CVN-72)",
@@ -594,6 +594,15 @@
   ],
   "_naval_news_refs": [
     {
+      "title": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
+      "link": "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine/",
+      "published": "Fri, 25 Dec 2026 10:36:14 +0000",
+      "source": "Naval News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
       "title": "USNI News Fleet and Marine Tracker: Dec. 28, 2026",
       "link": "https://news.usni.org/2026/12/28/usni-news-fleet-and-marine-tracker-dec-28-2026",
       "published": "Mon, 28 Dec 2026 18:58:42 +0000",
@@ -603,10 +612,10 @@
       ]
     },
     {
-      "title": "Ousted Army V Corps commander arrested, charged with DWI",
-      "link": "https://www.militarytimes.com/news/2026/12/29/ousted-army-v-corps-commander-arrested-charged-with-dwi/",
-      "published": "Tue, 29 Dec 2026 21:45:42 +0000",
-      "source": "Military Times",
+      "title": "Taiwan’s Hai Kun Submarine Conducts First Deep-Submergence Trial",
+      "link": "https://www.navalnews.com/naval-news/2026/12/taiwan-hai-kun-submarine-first-deep-submergence-trial/",
+      "published": "Sun, 27 Dec 2026 09:29:28 +0000",
+      "source": "Naval News",
       "categories": [
         "deployment"
       ]
@@ -819,39 +828,38 @@
       ]
     },
     {
-      "title": "Polymarket bets placed before US strikes on Cuba, report says",
-      "link": "https://www.defensenews.com/pentagon/2026/12/28/polymarket-bets-placed-before-us-strikes-on-cuba-report-says/",
-      "published": "Mon, 28 Dec 2026 21:12:53 +0000",
+      "title": "US strike on Cuba gives Russia justification for war in Ukraine, former US ambassador says",
+      "link": "https://www.defensenews.com/global/2026/12/30/us-strike-on-cuba-gives-russia-justification-for-war-in-ukraine-former-us-ambassador-says/",
+      "published": "Thu, 31 Dec 2026 01:47:56 +0000",
       "source": "Defense News",
       "categories": [
         "conflict"
       ]
     },
     {
-      "title": "‘Tis the season: USS Rafael Peralta sailor asks Trump for more missiles in Christmas call",
-      "link": "https://www.militarytimes.com/news/your-military/2026/12/30/tis-the-season-uss-rafael-peralta-sailor-asks-trump-for-more-missiles-in-christmas-call/",
-      "published": "Wed, 30 Dec 2026 15:44:06 +0000",
+      "title": "US strike on Cuba gives Russia justification for war in Ukraine, former US ambassador says",
+      "link": "https://www.militarytimes.com/news/your-military/2026/12/30/us-strike-on-cuba-gives-russia-justification-for-war-in-ukraine-former-us-ambassador-says/",
+      "published": "Thu, 31 Dec 2026 01:47:56 +0000",
       "source": "Military Times",
       "categories": [
-        "deployment",
         "conflict"
       ]
     }
   ],
   "_exercise_news_refs": [],
   "_threat_indicators": {
-    "deployment_articles": 5,
-    "conflict_articles": 5,
+    "deployment_articles": 6,
+    "conflict_articles": 6,
     "exercise_articles": 0,
-    "total_articles": 40,
-    "computed_at": "2026-12-31T00:46:04.141699+00:00",
+    "total_articles": 50,
+    "computed_at": "2026-12-31T07:29:46.081576+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
+      "[Naval News] Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
       "[Task & Purpose] US forces launch ‘precision strike’ on Cuba, Trump says",
       "[USNI News] UPDATED: U.S. F-35s Strike Cuban Drone Facilities in Havana",
       "[Task & Purpose] What we know about US strikes on Cuba",
-      "[USNI News] USNI News Fleet and Marine Tracker: Dec. 28, 2026",
-      "[Defense News] Polymarket bets placed before US strikes on Cuba, report says"
+      "[USNI News] USNI News Fleet and Marine Tracker: Dec. 28, 2026"
     ]
   },
   "ground_intel": {
@@ -862,12 +870,12 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2026-12-31T00:46:04.141730+00:00",
-    "article_count": 40,
-    "categorized_count": 9,
-    "freshest_source": "Task & Purpose",
-    "freshest_title": "US forces launch ‘precision strike’ on Cuba, Trump says",
-    "freshest_published": "Mon, 28 Dec 2026 03:20:11 -0500"
+    "last_successful_update": "2026-12-31T07:29:46.081624+00:00",
+    "article_count": 50,
+    "categorized_count": 11,
+    "freshest_source": "Naval News",
+    "freshest_title": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
+    "freshest_published": "Fri, 25 Dec 2026 10:36:14 +0000"
   },
   "_firms_hotspots": []
 }
