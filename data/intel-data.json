@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2027-01-01T10:22:44Z",
-  "version": 3333,
+  "generated_utc": "2027-01-01T18:36:14Z",
+  "version": 3334,
   "breaking_alert": "Naval News: Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
   "naval_deployments": [
     {
@@ -603,15 +603,6 @@
       ]
     },
     {
-      "title": "USNI News Fleet and Marine Tracker: Dec. 28, 2026",
-      "link": "https://news.usni.org/2026/12/28/usni-news-fleet-and-marine-tracker-dec-28-2026",
-      "published": "Mon, 28 Dec 2026 18:58:42 +0000",
-      "source": "USNI News",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
       "title": "Taiwan’s Hai Kun Submarine Conducts First Deep-Submergence Trial",
       "link": "https://www.navalnews.com/naval-news/2026/12/taiwan-hai-kun-submarine-first-deep-submergence-trial/",
       "published": "Sun, 27 Dec 2026 09:29:28 +0000",
@@ -847,18 +838,18 @@
   ],
   "_exercise_news_refs": [],
   "_threat_indicators": {
-    "deployment_articles": 6,
+    "deployment_articles": 5,
     "conflict_articles": 5,
     "exercise_articles": 0,
-    "total_articles": 50,
-    "computed_at": "2027-01-01T10:22:38.955670+00:00",
+    "total_articles": 48,
+    "computed_at": "2027-01-01T18:36:12.089488+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
       "[Naval News] Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
       "[Task & Purpose] US forces launch ‘precision strike’ on Cuba, Trump says",
       "[Task & Purpose] What we know about US strikes on Cuba",
-      "[USNI News] USNI News Fleet and Marine Tracker: Dec. 28, 2026",
-      "[Naval News] Taiwan’s Hai Kun Submarine Conducts First Deep-Submergence Trial"
+      "[Naval News] Taiwan’s Hai Kun Submarine Conducts First Deep-Submergence Trial",
+      "[Defense News] US strike on Cuba gives Russia justification for war in Ukraine, former US ambassador says"
     ]
   },
   "ground_intel": {
@@ -869,9 +860,9 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2027-01-01T10:22:38.955703+00:00",
-    "article_count": 50,
-    "categorized_count": 11,
+    "last_successful_update": "2027-01-01T18:36:12.089531+00:00",
+    "article_count": 48,
+    "categorized_count": 10,
     "freshest_source": "Naval News",
     "freshest_title": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
     "freshest_published": "Fri, 25 Dec 2026 10:36:14 +0000"
