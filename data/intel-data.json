@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2027-01-01T02:15:48Z",
-  "version": 3332,
+  "generated_utc": "2027-01-01T10:22:44Z",
+  "version": 3333,
   "breaking_alert": "Naval News: Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
   "naval_deployments": [
     {
@@ -851,7 +851,7 @@
     "conflict_articles": 5,
     "exercise_articles": 0,
     "total_articles": 50,
-    "computed_at": "2027-01-01T02:15:45.648326+00:00",
+    "computed_at": "2027-01-01T10:22:38.955670+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
       "[Naval News] Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
@@ -869,7 +869,7 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2027-01-01T02:15:45.648365+00:00",
+    "last_successful_update": "2027-01-01T10:22:38.955703+00:00",
     "article_count": 50,
     "categorized_count": 11,
     "freshest_source": "Naval News",
