@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2027-01-01T18:36:14Z",
-  "version": 3334,
-  "breaking_alert": "Naval News: Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
+  "generated_utc": "2027-01-02T00:19:15Z",
+  "version": 3335,
+  "breaking_alert": "Task & Purpose: US launches fresh airstrikes on Iran",
   "naval_deployments": [
     {
       "name": "CSG-3 — USS Abraham Lincoln (CVN-72)",
@@ -594,6 +594,16 @@
   ],
   "_naval_news_refs": [
     {
+      "title": "US launches fresh airstrikes on Iran",
+      "link": "https://taskandpurpose.com/news/new-us-strikes-iran-tehran-mashhad/",
+      "published": "Fri, 01 Jan 2027 19:05:38 -0500",
+      "source": "Task & Purpose",
+      "categories": [
+        "deployment",
+        "conflict"
+      ]
+    },
+    {
       "title": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
       "link": "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine/",
       "published": "Fri, 25 Dec 2026 10:36:14 +0000",
@@ -791,6 +801,16 @@
   },
   "_conflict_news_refs": [
     {
+      "title": "US launches fresh airstrikes on Iran",
+      "link": "https://taskandpurpose.com/news/new-us-strikes-iran-tehran-mashhad/",
+      "published": "Fri, 01 Jan 2027 19:05:38 -0500",
+      "source": "Task & Purpose",
+      "categories": [
+        "deployment",
+        "conflict"
+      ]
+    },
+    {
       "title": "US forces launch ‘precision strike’ on Cuba, Trump says",
       "link": "https://taskandpurpose.com/news/us-strikes-cuba-havana/",
       "published": "Mon, 28 Dec 2026 03:20:11 -0500",
@@ -825,31 +845,22 @@
       "categories": [
         "conflict"
       ]
-    },
-    {
-      "title": "Lockheed Martin Tests Ramjet Missile For Army Maritime Strike Program",
-      "link": "https://news.usni.org/2026/12/31/lockheed-martin-tests-ramjet-missile-for-army-maritime-strike-program",
-      "published": "Thu, 31 Dec 2026 15:41:40 +0000",
-      "source": "USNI News",
-      "categories": [
-        "conflict"
-      ]
     }
   ],
   "_exercise_news_refs": [],
   "_threat_indicators": {
-    "deployment_articles": 5,
-    "conflict_articles": 5,
+    "deployment_articles": 6,
+    "conflict_articles": 6,
     "exercise_articles": 0,
-    "total_articles": 48,
-    "computed_at": "2027-01-01T18:36:12.089488+00:00",
+    "total_articles": 49,
+    "computed_at": "2027-01-02T00:19:10.462310+00:00",
     "manual_override": "DEFCON_3",
     "breaking_events": [
+      "[Task & Purpose] US launches fresh airstrikes on Iran",
       "[Naval News] Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
       "[Task & Purpose] US forces launch ‘precision strike’ on Cuba, Trump says",
       "[Task & Purpose] What we know about US strikes on Cuba",
-      "[Naval News] Taiwan’s Hai Kun Submarine Conducts First Deep-Submergence Trial",
-      "[Defense News] US strike on Cuba gives Russia justification for war in Ukraine, former US ambassador says"
+      "[Naval News] Taiwan’s Hai Kun Submarine Conducts First Deep-Submergence Trial"
     ]
   },
   "ground_intel": {
@@ -860,12 +871,12 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2027-01-01T18:36:12.089531+00:00",
-    "article_count": 48,
-    "categorized_count": 10,
-    "freshest_source": "Naval News",
-    "freshest_title": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
-    "freshest_published": "Fri, 25 Dec 2026 10:36:14 +0000"
+    "last_successful_update": "2027-01-02T00:19:10.462343+00:00",
+    "article_count": 49,
+    "categorized_count": 11,
+    "freshest_source": "Task & Purpose",
+    "freshest_title": "US launches fresh airstrikes on Iran",
+    "freshest_published": "Fri, 01 Jan 2027 19:05:38 -0500"
   },
   "_firms_hotspots": []
 }
