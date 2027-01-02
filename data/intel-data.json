@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2027-01-02T07:17:27Z",
-  "version": 3336,
+  "generated_utc": "2027-01-02T14:53:20Z",
+  "version": 3337,
   "breaking_alert": "Task & Purpose: US launches fresh airstrikes on Iran, drops ‘Mother of All Bombs’ on island in the Strait of Hormuz",
   "naval_deployments": [
     {
@@ -643,6 +643,33 @@
       ]
     },
     {
+      "title": "US drops ‘Mother of All Bombs’ on target in Iran",
+      "link": "https://www.militarytimes.com/video/2027/01/02/us-drops-mother-of-all-bombs-on-target-in-iran/",
+      "published": "Sat, 02 Jan 2027 14:29:49 +0000",
+      "source": "Military Times",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "US drops ‘Mother of All Bombs’ on target in Iran",
+      "link": "https://www.defensenews.com/video/2027/01/02/us-drops-mother-of-all-bombs-on-target-in-iran-2/",
+      "published": "Sat, 02 Jan 2027 14:43:40 +0000",
+      "source": "Defense News",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
+      "title": "US drops ‘Mother of All Bombs’ on target in Iran",
+      "link": "https://www.militarytimes.com/video/2027/01/02/us-drops-mother-of-all-bombs-on-target-in-iran-2/",
+      "published": "Sat, 02 Jan 2027 14:43:40 +0000",
+      "source": "Military Times",
+      "categories": [
+        "deployment"
+      ]
+    },
+    {
       "title": "Taiwan’s Hai Kun Submarine Conducts First Deep-Submergence Trial",
       "link": "https://www.navalnews.com/naval-news/2026/12/taiwan-hai-kun-submarine-first-deep-submergence-trial/",
       "published": "Sun, 27 Dec 2026 09:29:28 +0000",
@@ -656,24 +683,6 @@
       "link": "https://www.militarytimes.com/opinion/2026/12/31/resiliency-training-belongs-in-military-transition-programs/",
       "published": "Thu, 31 Dec 2026 17:00:00 +0000",
       "source": "Military Times",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "Tracking America’s latest conflict: The Iran war timeline",
-      "link": "https://taskandpurpose.com/news/iran-war-timeline/",
-      "published": "Wed, 23 Dec 2026 08:41:15 -0500",
-      "source": "Task & Purpose",
-      "categories": [
-        "deployment"
-      ]
-    },
-    {
-      "title": "China Studying 6th Generation Carrier Fighter, Says Pentagon",
-      "link": "https://news.usni.org/2026/12/30/china-studying-6th-generation-carrier-fighter-says-pentagon",
-      "published": "Wed, 30 Dec 2026 22:42:07 +0000",
-      "source": "USNI News",
       "categories": [
         "deployment"
       ]
@@ -881,11 +890,11 @@
   ],
   "_exercise_news_refs": [],
   "_threat_indicators": {
-    "deployment_articles": 9,
+    "deployment_articles": 11,
     "conflict_articles": 9,
     "exercise_articles": 0,
-    "total_articles": 49,
-    "computed_at": "2027-01-02T07:17:24.463361+00:00",
+    "total_articles": 47,
+    "computed_at": "2027-01-02T14:53:17.771528+00:00",
     "manual_override": "DEFCON_2",
     "breaking_events": [
       "[Task & Purpose] US launches fresh airstrikes on Iran, drops ‘Mother of All Bombs’ on island in the Strait of Hormuz",
@@ -903,9 +912,9 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2027-01-02T07:17:24.463398+00:00",
-    "article_count": 49,
-    "categorized_count": 14,
+    "last_successful_update": "2027-01-02T14:53:17.771574+00:00",
+    "article_count": 47,
+    "categorized_count": 16,
     "freshest_source": "Task & Purpose",
     "freshest_title": "US launches fresh airstrikes on Iran, drops ‘Mother of All Bombs’ on island in the Strait of Hormuz",
     "freshest_published": "Fri, 01 Jan 2027 19:05:38 -0500"
