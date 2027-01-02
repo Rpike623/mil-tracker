@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2027-01-02T00:19:15Z",
-  "version": 3335,
-  "breaking_alert": "Task & Purpose: US launches fresh airstrikes on Iran",
+  "generated_utc": "2027-01-02T07:17:27Z",
+  "version": 3336,
+  "breaking_alert": "Task & Purpose: US launches fresh airstrikes on Iran, drops ‘Mother of All Bombs’ on island in the Strait of Hormuz",
   "naval_deployments": [
     {
       "name": "CSG-3 — USS Abraham Lincoln (CVN-72)",
@@ -594,7 +594,7 @@
   ],
   "_naval_news_refs": [
     {
-      "title": "US launches fresh airstrikes on Iran",
+      "title": "US launches fresh airstrikes on Iran, drops ‘Mother of All Bombs’ on island in the Strait of Hormuz",
       "link": "https://taskandpurpose.com/news/new-us-strikes-iran-tehran-mashhad/",
       "published": "Fri, 01 Jan 2027 19:05:38 -0500",
       "source": "Task & Purpose",
@@ -610,6 +610,36 @@
       "source": "Naval News",
       "categories": [
         "deployment"
+      ]
+    },
+    {
+      "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+      "link": "https://www.defensenews.com/news/your-marine-corps/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/",
+      "published": "Sat, 02 Jan 2027 01:05:47 +0000",
+      "source": "Defense News",
+      "categories": [
+        "deployment",
+        "conflict"
+      ]
+    },
+    {
+      "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+      "link": "https://www.militarytimes.com/news/your-military/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/",
+      "published": "Sat, 02 Jan 2027 01:05:47 +0000",
+      "source": "Military Times",
+      "categories": [
+        "deployment",
+        "conflict"
+      ]
+    },
+    {
+      "title": "US-Israel attacks raise question over fate of Iran’s new supreme leader",
+      "link": "https://www.militarytimes.com/news/2027/01/01/us-israel-attacks-raise-question-over-fate-of-irans-new-supreme-leader/",
+      "published": "Sat, 02 Jan 2027 01:17:28 +0000",
+      "source": "Military Times",
+      "categories": [
+        "deployment",
+        "conflict"
       ]
     },
     {
@@ -801,7 +831,7 @@
   },
   "_conflict_news_refs": [
     {
-      "title": "US launches fresh airstrikes on Iran",
+      "title": "US launches fresh airstrikes on Iran, drops ‘Mother of All Bombs’ on island in the Strait of Hormuz",
       "link": "https://taskandpurpose.com/news/new-us-strikes-iran-tehran-mashhad/",
       "published": "Fri, 01 Jan 2027 19:05:38 -0500",
       "source": "Task & Purpose",
@@ -829,38 +859,40 @@
       ]
     },
     {
-      "title": "US strike on Cuba gives Russia justification for war in Ukraine, former US ambassador says",
-      "link": "https://www.defensenews.com/global/2026/12/30/us-strike-on-cuba-gives-russia-justification-for-war-in-ukraine-former-us-ambassador-says/",
-      "published": "Thu, 31 Dec 2026 01:47:56 +0000",
+      "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+      "link": "https://www.defensenews.com/news/your-marine-corps/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/",
+      "published": "Sat, 02 Jan 2027 01:05:47 +0000",
       "source": "Defense News",
       "categories": [
+        "deployment",
         "conflict"
       ]
     },
     {
-      "title": "US strike on Cuba gives Russia justification for war in Ukraine, former US ambassador says",
-      "link": "https://www.militarytimes.com/news/your-military/2026/12/30/us-strike-on-cuba-gives-russia-justification-for-war-in-ukraine-former-us-ambassador-says/",
-      "published": "Thu, 31 Dec 2026 01:47:56 +0000",
+      "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+      "link": "https://www.militarytimes.com/news/your-military/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/",
+      "published": "Sat, 02 Jan 2027 01:05:47 +0000",
       "source": "Military Times",
       "categories": [
+        "deployment",
         "conflict"
       ]
     }
   ],
   "_exercise_news_refs": [],
   "_threat_indicators": {
-    "deployment_articles": 6,
-    "conflict_articles": 6,
+    "deployment_articles": 9,
+    "conflict_articles": 9,
     "exercise_articles": 0,
     "total_articles": 49,
-    "computed_at": "2027-01-02T00:19:10.462310+00:00",
-    "manual_override": "DEFCON_3",
+    "computed_at": "2027-01-02T07:17:24.463361+00:00",
+    "manual_override": "DEFCON_2",
     "breaking_events": [
-      "[Task & Purpose] US launches fresh airstrikes on Iran",
+      "[Task & Purpose] US launches fresh airstrikes on Iran, drops ‘Mother of All Bombs’ on island in the Strait of Hormuz",
       "[Naval News] Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
       "[Task & Purpose] US forces launch ‘precision strike’ on Cuba, Trump says",
       "[Task & Purpose] What we know about US strikes on Cuba",
-      "[Naval News] Taiwan’s Hai Kun Submarine Conducts First Deep-Submergence Trial"
+      "[Defense News] US, Israel launch new airstrikes against Iran after months-long lull in fighting"
     ]
   },
   "ground_intel": {
@@ -871,11 +903,11 @@
     "diplomatic_breakdown": 5
   },
   "_pipeline_status": {
-    "last_successful_update": "2027-01-02T00:19:10.462343+00:00",
+    "last_successful_update": "2027-01-02T07:17:24.463398+00:00",
     "article_count": 49,
-    "categorized_count": 11,
+    "categorized_count": 14,
     "freshest_source": "Task & Purpose",
-    "freshest_title": "US launches fresh airstrikes on Iran",
+    "freshest_title": "US launches fresh airstrikes on Iran, drops ‘Mother of All Bombs’ on island in the Strait of Hormuz",
     "freshest_published": "Fri, 01 Jan 2027 19:05:38 -0500"
   },
   "_firms_hotspots": []
